@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="236" viewBox="0 0 360 236" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">로그인 기록 한 건 · 두 결과를 나란히 비교</title>
+  <desc id="desc">실제 결과 · 성공 또는 오류. 개별 정책 평가 · 정책 ID별 상태.</desc>
+  <rect width="360" height="236" rx="16" fill="#111a2a"/>
+  <g fill="none" stroke="#acc7e6" stroke-width="2">
+    <path d="M180 64 v15 H96 v18 M180 79 h84 v18 M96 158 v18 h84 v12 M264 158 v18 h-84"/>
+  </g>
+  <g fill="#fff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="94" y="18" width="172" height="46" rx="9" fill="#263e65"/>
+    <text x="180" y="46" font-size="16" font-weight="700">로그인 기록 한 건</text>
+    <rect x="20" y="97" width="152" height="61" rx="9" fill="#263e65"/>
+    <text x="96" y="121" font-size="15" font-weight="700">실제 결과</text>
+    <text x="96" y="143" font-size="13">성공 또는 오류</text>
+    <rect x="188" y="97" width="152" height="61" rx="9" fill="#245348"/>
+    <text x="264" y="121" font-size="15" font-weight="700">개별 정책 평가</text>
+    <text x="264" y="143" font-size="13">정책 ID별 상태</text>
+    <rect x="65" y="188" width="230" height="32" rx="9" fill="#263e65"/>
+    <text x="180" y="209" font-size="14">두 결과를 나란히 비교</text>
+  </g>
+</svg>

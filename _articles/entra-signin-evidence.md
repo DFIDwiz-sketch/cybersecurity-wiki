@@ -139,3 +139,7 @@ Use [Azure Key Vault secret-read evidence]({{ '/wiki/azure-key-vault-read-eviden
 ## Trace an Azure managed identity
 
 For machine identities, continue with [Azure managed identity evidence]({{ '/wiki/azure-managed-identity-evidence/' | relative_url }}) to connect assignments, sign-ins and resource requests.
+
+## Review a Conditional Access report-only rollout
+
+[Compare policy outcomes and sign-in evidence]({{ '/wiki/entra-conditional-access-report-only-evidence/' | relative_url }}) to distinguish an unmet control, missing policy telemetry and the actual access decision.

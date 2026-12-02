@@ -139,3 +139,7 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 ## Azure 관리 ID의 호출 근거 확인하기
 
 워크로드 신원을 조사할 때는 [Azure 관리 ID 조사]({{ '/ko/wiki/azure-managed-identity-evidence/' | relative_url }})에서 ID 연결, 로그인, 실제 리소스 요청을 대조하세요.
+
+## 조건부 액세스 보고 전용 결과로 배포 영향 검토하기
+
+[정책 평가와 로그인 결과 대조하기]({{ '/ko/wiki/entra-conditional-access-report-only-evidence/' | relative_url }})에서 충족되지 않은 제어, 수집 공백, 실제 접근 결정을 구분하세요.
