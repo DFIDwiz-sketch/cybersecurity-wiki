@@ -1,0 +1,14 @@
+time_utc,source,record_id,event_id,target_sid,target_name,old_name,scope,expected_kind,expected_state
+2026-12-02T09:06:00Z,dc1.example.test,105,4725,S-1-5-21-111-222-333-1501,eva.ops,,domain,disabled,disabled
+2026-12-02T09:00:00Z,dc1.example.test,103,4720,S-1-5-21-111-222-333-1501,eva,,domain,created,unknown
+2026-12-02T09:01:00Z,dc1.example.test,104,4722,S-1-5-21-111-222-333-1501,eva,,domain,enabled,enabled
+2026-12-02T09:03:00Z,dc2.example.test,104,4781,S-1-5-21-111-222-333-1501,eva.ops,eva,domain,rename,enabled
+2026-12-02T09:03:00Z,dc2.example.test,104,4781,S-1-5-21-111-222-333-1501,eva.ops,eva,domain,duplicate,-
+2026-12-02T09:04:00Z,dc2.example.test,105,4740,S-1-5-21-111-222-333-1501,eva.ops,,domain,lockout,enabled
+2026-12-02T09:07:00Z,dc2.example.test,106,4738,S-1-5-21-111-222-333-1501,eva.ops,,domain,attribute-change,disabled
+2026-12-02T09:08:00Z,dc2.example.test,107,4726,S-1-5-21-111-222-333-1501,eva.ops,,domain,deleted,deleted
+2026-12-02T09:09:00Z,dc1.example.test,106,4720,S-1-5-21-111-222-333-1920,eva.ops,,domain,created,unknown
+2026-12-02T09:10:00Z,dc2.example.test,108,4722,S-1-5-21-111-222-333-1920,eva.ops,,domain,enabled,enabled
+2026-12-02T09:11:00Z,ws1.example.test,108,4725,S-1-5-21-444-555-666-1100,eva.ops,,local,local-scope,-
+2026-12-02T09:12:00Z,dc1.example.test,108,4725,,eva.ops,,domain,missing-sid,-
+2026-12-02T09:13:00Z,dc2.example.test,109,4781,S-1-5-21-111-222-333-1920,eva.fin,eva.temp,domain,rename-gap,enabled

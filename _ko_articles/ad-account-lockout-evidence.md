@@ -105,3 +105,5 @@ CSV는 Windows 원본 XML에서 구분할 항목을 설명하기 위해 만든 *
 - Microsoft PowerShell [사용자에게 적용된 정책](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduserresultantpasswordpolicy?view=windowsserver2025-ps) · [도메인 기본 정책](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addefaultdomainpasswordpolicy?view=windowsserver2025-ps) · [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.6)
 
 [이전 · AD 기초]({{ '/ko/wiki/active-directory-fundamentals/' | relative_url }}) · [다음 · Windows 로그 연속성]({{ '/ko/wiki/windows-log-continuity/' | relative_url }})
+
+[SID 이력에서 계정 잠금·비활성화·삭제 구분하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})

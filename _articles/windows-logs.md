@@ -68,3 +68,5 @@ Use [Windows privileged logon evidence]({{ '/wiki/windows-privileged-logon-evide
 ## Follow Defender Antivirus detection and remediation
 
 [Defender Antivirus detection and remediation evidence]({{ '/wiki/windows-defender-remediation-evidence/' | relative_url }}) explains how to find each resource outcome and verify whether the endpoint still needs investigation.
+
+[Investigate the lifecycle of an AD user account]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})

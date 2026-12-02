@@ -105,3 +105,5 @@ Reviewed 2026-11-22. The Windows Security event pages are legacy schema referenc
 - Microsoft PowerShell [User resultant policy](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduserresultantpasswordpolicy?view=windowsserver2025-ps) · [Domain default policy](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addefaultdomainpasswordpolicy?view=windowsserver2025-ps) · [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.6)
 
 [Previous · AD fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · Windows log continuity]({{ '/wiki/windows-log-continuity/' | relative_url }})
+
+[Distinguish account lockout, disablement and deletion in a SID timeline]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})

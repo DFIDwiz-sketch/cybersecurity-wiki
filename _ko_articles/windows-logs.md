@@ -68,3 +68,5 @@ updated: "2026-10-17"
 ## Defender Antivirus의 탐지와 조치 연결하기
 
 [Defender Antivirus 탐지와 조치]({{ '/ko/wiki/windows-defender-remediation-evidence/' | relative_url }})에서 리소스별 조치 결과를 확인하고 기기 전체의 대응 여부를 판단하는 방법을 살펴보세요.
+
+[AD 사용자 계정의 수명 주기 조사하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
