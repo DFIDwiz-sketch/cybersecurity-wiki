@@ -140,3 +140,5 @@ Reviewed **2026-11-27** using the upstream systemd **261** documentation. The di
 - [systemctl(1) · Runtime properties and backing files](https://www.freedesktop.org/software/systemd/man/261/systemctl.html)
 
 [Previous · systemd timer evidence]({{ '/wiki/systemd-timer-evidence/' | relative_url }}) · [Next · Journal collection coverage]({{ '/wiki/linux-journal-coverage/' | relative_url }}) · [Corroborate process identity]({{ '/wiki/linux-process-evidence/' | relative_url }})
+
+[Track live process exit during a service investigation]({{ '/wiki/linux-pidfd-collection-evidence/' | relative_url }})

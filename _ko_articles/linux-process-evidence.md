@@ -141,3 +141,5 @@ p02·p03·p06의 차이를 설명하고, p04에 관점 변환이 필요한 이�
 [관련 글 · cgroup 메모리 압박과 OOM 조사]({{ '/ko/wiki/linux-cgroup-memory-evidence/' | relative_url }})
 
 프로세스 기록을 서비스의 실행 주기와 연결하려면 [systemd 서비스 호출 조사]({{ '/ko/wiki/systemd-service-invocation-evidence/' | relative_url }})를 참고하세요.
+
+[pidfd로 실행 중인 프로세스 수집 검증하기]({{ '/ko/wiki/linux-pidfd-collection-evidence/' | relative_url }})

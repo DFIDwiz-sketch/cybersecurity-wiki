@@ -140,3 +140,5 @@ assert len(cases) == 9, f"Expected nine cases, got {len(cases)}"
 - [systemctl(1) · 실행 속성과 디스크 설정](https://www.freedesktop.org/software/systemd/man/261/systemctl.html)
 
 [이전 · systemd 타이머 조사]({{ '/ko/wiki/systemd-timer-evidence/' | relative_url }}) · [다음 · 저널 수집 범위 조사]({{ '/ko/wiki/linux-journal-coverage/' | relative_url }}) · [프로세스 식별 정보와 대조]({{ '/ko/wiki/linux-process-evidence/' | relative_url }})
+
+[서비스 조사 중 실행 프로세스의 종료 확인하기]({{ '/ko/wiki/linux-pidfd-collection-evidence/' | relative_url }})
