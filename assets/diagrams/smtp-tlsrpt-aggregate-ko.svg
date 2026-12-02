@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="286" viewBox="0 0 360 286" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">관측 범위 확인 → 보고서 식별자 대조 → 집계 비교 후 조사</title>
+  <desc id="desc">관측 범위 확인. 보고 발신자 · UTC 구간. 보고서 식별자 대조. 중복은 한 번 · 충돌은 검토. 집계 비교 후 조사. 정책 요약 · 실패 상세 · MX 증거.</desc>
+  <rect width="360" height="286" rx="16" fill="#111a2a"/>
+  <g fill="#fff" font-family="system-ui, sans-serif">
+    <rect x="20" y="17" width="320" height="66" rx="10" fill="#263e65"/>
+    <text x="35" y="43" font-size="16" font-weight="700">관측 범위 확인</text>
+    <text x="35" y="66" font-size="13">보고 발신자 · UTC 구간</text>
+    <rect x="20" y="110" width="320" height="66" rx="10" fill="#263e65"/>
+    <text x="35" y="136" font-size="16" font-weight="700">보고서 식별자 대조</text>
+    <text x="35" y="159" font-size="13">중복은 한 번 · 충돌은 검토</text>
+    <rect x="20" y="203" width="320" height="66" rx="10" fill="#245348"/>
+    <text x="35" y="229" font-size="16" font-weight="700">집계 비교 후 조사</text>
+    <text x="35" y="252" font-size="13">정책 요약 · 실패 상세 · MX 증거</text>
+  </g>
+  <path d="M180 87 v18 m-5 -5 l5 5 5 -5 M180 180 v18 m-5 -5 l5 5 5 -5" fill="none" stroke="#acc7e6" stroke-width="2"/>
+</svg>

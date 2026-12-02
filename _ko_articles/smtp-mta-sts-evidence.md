@@ -103,3 +103,7 @@ tls_report: failures=3 detail_sum=4
 ## SMTP DANE과 TLSA
 
 [SMTP DANE과 TLSA]({{ '/ko/wiki/smtp-dane-evidence/' | relative_url }})에서 발신 리졸버의 DNSSEC 결과와 수신 MX의 인증서 연결 값을 비교하세요.
+
+## TLS-RPT 집계 보고서 여러 건 대조하기
+
+[SMTP TLS-RPT 집계 읽기]({{ '/ko/wiki/smtp-tlsrpt-aggregate-evidence/' | relative_url }})에서 중복을 확인하고 범위를 정해 실패율을 계산하며 세션 집계와 메시지 배달 결과를 구분하세요.

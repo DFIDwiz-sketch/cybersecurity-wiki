@@ -103,3 +103,7 @@ Reviewed 2026-11-22. RFC 3207 defines the SMTP extension, the 2018 standards def
 ## SMTP DANE and TLSA
 
 Compare the sending resolver’s DNSSEC result with the MX certificate association in [SMTP DANE and TLSA]({{ '/wiki/smtp-dane-evidence/' | relative_url }}).
+
+## Read a stream of TLS-RPT aggregates
+
+[Investigate aggregate session evidence]({{ '/wiki/smtp-tlsrpt-aggregate-evidence/' | relative_url }}) to deduplicate reports, calculate a scoped failure share and distinguish session counts from message outcomes.

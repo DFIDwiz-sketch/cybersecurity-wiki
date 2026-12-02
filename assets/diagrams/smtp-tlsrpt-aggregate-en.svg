@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="286" viewBox="0 0 360 286" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Verify the observation → Resolve report identity → Compare then investigate</title>
+  <desc id="desc">Verify the observation. Reporting sender · UTC interval. Resolve report identity. Duplicate → count once · conflict → review. Compare then investigate. Policy summary · failure detail · MX evidence.</desc>
+  <rect width="360" height="286" rx="16" fill="#111a2a"/>
+  <g fill="#fff" font-family="system-ui, sans-serif">
+    <rect x="20" y="17" width="320" height="66" rx="10" fill="#263e65"/>
+    <text x="35" y="43" font-size="16" font-weight="700">Verify the observation</text>
+    <text x="35" y="66" font-size="13">Reporting sender · UTC interval</text>
+    <rect x="20" y="110" width="320" height="66" rx="10" fill="#263e65"/>
+    <text x="35" y="136" font-size="16" font-weight="700">Resolve report identity</text>
+    <text x="35" y="159" font-size="13">Duplicate → count once · conflict → review</text>
+    <rect x="20" y="203" width="320" height="66" rx="10" fill="#245348"/>
+    <text x="35" y="229" font-size="16" font-weight="700">Compare then investigate</text>
+    <text x="35" y="252" font-size="13">Policy summary · failure detail · MX evidence</text>
+  </g>
+  <path d="M180 87 v18 m-5 -5 l5 5 5 -5 M180 180 v18 m-5 -5 l5 5 5 -5" fill="none" stroke="#acc7e6" stroke-width="2"/>
+</svg>
