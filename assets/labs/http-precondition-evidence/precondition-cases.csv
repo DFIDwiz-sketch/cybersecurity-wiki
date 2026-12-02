@@ -1,0 +1,9 @@
+case,method,header,value,body,status,etag,text
+initial,GET,,,,200,"""v1""",initial
+revalidate,GET,If-None-Match,"W/""v1""",,304,"""v1""",
+missing-guard,PUT,,,oops,428,,Send the current ETag in If-Match.
+weak-write,PUT,If-Match,"W/""v1""",oops,412,,
+update,PUT,If-Match,"""v1""",approved,204,,
+stale-write,PUT,If-Match,"""v1""",oops,412,,
+new-representation,GET,If-None-Match,"""v1""",,200,"""v2""",approved
+verify-current,GET,If-None-Match,"""v2""",,304,"""v2""",

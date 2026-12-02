@@ -112,3 +112,5 @@ Use [HTTP Range Requests and Partial Download Evidence]({{ '/wiki/http-range-evi
 ## Compare digests across representation variants
 
 Continue with [HTTP digest evidence]({{ '/wiki/http-digest-evidence/' | relative_url }}) to distinguish a content-coding or export difference from an actual mismatch at the same observation point.
+
+[Compare cache validation and conditional HTTP writes]({{ '/wiki/http-precondition-evidence/' | relative_url }})

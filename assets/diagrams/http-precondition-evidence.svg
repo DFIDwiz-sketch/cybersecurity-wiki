@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="375" viewBox="0 0 360 375" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Conditional HTTP reads and writes</title><desc id="desc">A matching conditional GET returns 304. For PUT, a required guard missing gives 428, a stale tag gives 412, and a matching tag can permit a write.</desc>
+  <rect x="1" y="1" width="358" height="373" rx="15" fill="#f5f9fc" stroke="#93a9b6" stroke-width="2"/>
+  <g stroke-width="1.5">
+    <rect x="20" y="20" width="320" height="66" rx="9" fill="#deedf8" stroke="#6e97b0"/>
+    <rect x="20" y="117" width="320" height="66" rx="9" fill="#d9eeee" stroke="#609693"/>
+    <rect x="20" y="205" width="320" height="42" rx="9" fill="#fff1d4" stroke="#a38b59"/>
+    <rect x="20" y="258" width="320" height="42" rx="9" fill="#fff1d4" stroke="#a38b59"/>
+    <rect x="20" y="311" width="320" height="42" rx="9" fill="#d9eeee" stroke="#609693"/>
+  </g>
+  <path d="M50 102 H310" stroke="#617287" stroke-dasharray="4 3"/>
+  <path d="M179 183 v21 m-5 -7 5 7 5 -7" fill="none" stroke="#36576a" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#123247">
+    <g font-size="20" font-weight="700">
+      <text x="180" y="47">GET · If-None-Match</text><text x="180" y="144">PUT · If-Match required</text>
+    </g>
+    <g font-size="17">
+      <text x="180" y="72">Weak match → 304</text><text x="180" y="169">Compare tags strongly</text>
+      <text x="37" y="232" text-anchor="start">Missing guard</text><text x="324" y="232" text-anchor="end" font-weight="700">428</text>
+      <text x="37" y="285" text-anchor="start">Tag differs</text><text x="324" y="285" text-anchor="end" font-weight="700">412</text>
+      <text x="37" y="338" text-anchor="start">Strong match</text><text x="324" y="338" text-anchor="end" font-weight="700">Continue write</text>
+    </g>
+  </g>
+</svg>
