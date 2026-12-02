@@ -70,3 +70,7 @@ updated: "2026-10-17"
 [Defender Antivirus 탐지와 조치]({{ '/ko/wiki/windows-defender-remediation-evidence/' | relative_url }})에서 리소스별 조치 결과를 확인하고 기기 전체의 대응 여부를 판단하는 방법을 살펴보세요.
 
 [AD 사용자 계정의 수명 주기 조사하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+## 이동식 저장소 감사 조사
+
+[장치 인식에서 파일 접근까지]({{ '/ko/wiki/windows-removable-storage-evidence/' | relative_url }})에서 6416·4656·4663을 구분하고 드라이브 문자를 사건 시각의 볼륨과 대조하세요.

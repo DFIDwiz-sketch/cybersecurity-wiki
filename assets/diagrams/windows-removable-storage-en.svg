@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Device recognition → Volume mapping at the event time → File right used</title>
+  <desc id="description">6416 · PnP instance. Disk → volume → mount path. 4663 · path, process and mask.</desc>
+  <rect width="360" height="290" rx="16" fill="#101827"/>
+  <g font-family="system-ui, sans-serif" fill="#fff">
+    <rect x="20" y="18" width="320" height="66" rx="9" fill="#263f63"/>
+    <text x="35" y="45" font-size="16" font-weight="bold">Device recognition</text>
+    <text x="35" y="67" font-size="14">6416 · PnP instance</text>
+    <rect x="20" y="112" width="320" height="66" rx="9" fill="#245248"/>
+    <text x="35" y="139" font-size="16" font-weight="bold">Volume mapping at the event time</text>
+    <text x="35" y="161" font-size="14">Disk → volume → mount path</text>
+    <rect x="20" y="206" width="320" height="66" rx="9" fill="#263f63"/>
+    <text x="35" y="233" font-size="16" font-weight="bold">File right used</text>
+    <text x="35" y="255" font-size="14">4663 · path, process and mask</text>
+  </g>
+  <path d="M180 88 v20 m-5 -5 l5 5 5 -5 M180 182 v20 m-5 -5 l5 5 5 -5" fill="none" stroke="#afc4e1" stroke-width="2"/>
+</svg>

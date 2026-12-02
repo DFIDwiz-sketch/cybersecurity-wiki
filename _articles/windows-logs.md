@@ -70,3 +70,7 @@ Use [Windows privileged logon evidence]({{ '/wiki/windows-privileged-logon-evide
 [Defender Antivirus detection and remediation evidence]({{ '/wiki/windows-defender-remediation-evidence/' | relative_url }}) explains how to find each resource outcome and verify whether the endpoint still needs investigation.
 
 [Investigate the lifecycle of an AD user account]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+## Investigate removable storage
+
+[Trace device recognition to file access]({{ '/wiki/windows-removable-storage-evidence/' | relative_url }}) to distinguish 6416, 4656 and 4663 and recover the drive mapping that applied at the time.

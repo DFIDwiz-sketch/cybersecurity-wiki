@@ -1,0 +1,152 @@
+{
+  "notice": "Synthetic UTC minutes from 09:00; mount data and kind are independent normalized context.",
+  "mounts": [
+    {
+      "host": "WS-17",
+      "drive": "E:",
+      "media": "MEDIA-A",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "host": "WS-17",
+      "drive": "E:",
+      "media": "MEDIA-B",
+      "start": 6,
+      "end": 15
+    },
+    {
+      "host": "WS-18",
+      "drive": "E:",
+      "media": "MEDIA-Z",
+      "start": 0,
+      "end": 15
+    },
+    {
+      "host": "WS-17",
+      "drive": "F:",
+      "media": "MEDIA-C",
+      "start": 6,
+      "end": 11
+    },
+    {
+      "host": "WS-17",
+      "drive": "F:",
+      "media": "MEDIA-D",
+      "start": 9,
+      "end": 15
+    }
+  ],
+  "events": [
+    {
+      "label": "recognized",
+      "id": 6416,
+      "minute": 0,
+      "path": null,
+      "mask": null,
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "denied",
+      "id": 4656,
+      "minute": 1,
+      "path": "E:\\export.txt",
+      "mask": "0x2",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "failure"
+    },
+    {
+      "label": "combined",
+      "id": 4663,
+      "minute": 2,
+      "path": "E:\\export.txt",
+      "mask": "0x82",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "read",
+      "id": 4663,
+      "minute": 3,
+      "path": "E:\\export.txt",
+      "mask": "0x1",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "gap",
+      "id": 4663,
+      "minute": 5,
+      "path": "E:\\export.txt",
+      "mask": "0x2",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "reused",
+      "id": 4663,
+      "minute": 7,
+      "path": "e:\\export.txt",
+      "mask": "0x4",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "other-host",
+      "id": 4663,
+      "minute": 7,
+      "path": "E:\\export.txt",
+      "mask": "0x2",
+      "kind": "file",
+      "host": "WS-18",
+      "outcome": "success"
+    },
+    {
+      "label": "metadata",
+      "id": 4663,
+      "minute": 8,
+      "path": "E:\\export.txt",
+      "mask": "0x100",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "directory",
+      "id": 4663,
+      "minute": 8,
+      "path": "E:\\export",
+      "mask": "0x2",
+      "kind": "directory",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "ambiguous",
+      "id": 4663,
+      "minute": 10,
+      "path": "F:\\export.txt",
+      "mask": "0x2",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    },
+    {
+      "label": "unmapped",
+      "id": 4663,
+      "minute": 11,
+      "path": "C:\\export.txt",
+      "mask": "0x2",
+      "kind": "file",
+      "host": "WS-17",
+      "outcome": "success"
+    }
+  ]
+}

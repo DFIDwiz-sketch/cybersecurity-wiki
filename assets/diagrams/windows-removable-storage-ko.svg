@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">장치 인식 → 사건 시각의 볼륨 매핑 → 파일 접근 권한 사용</title>
+  <desc id="description">6416 · PnP 인스턴스. 디스크 → 볼륨 → 마운트 경로. 4663 · 경로, 프로세스, 마스크.</desc>
+  <rect width="360" height="290" rx="16" fill="#101827"/>
+  <g font-family="system-ui, sans-serif" fill="#fff">
+    <rect x="20" y="18" width="320" height="66" rx="9" fill="#263f63"/>
+    <text x="35" y="45" font-size="16" font-weight="bold">장치 인식</text>
+    <text x="35" y="67" font-size="14">6416 · PnP 인스턴스</text>
+    <rect x="20" y="112" width="320" height="66" rx="9" fill="#245248"/>
+    <text x="35" y="139" font-size="16" font-weight="bold">사건 시각의 볼륨 매핑</text>
+    <text x="35" y="161" font-size="14">디스크 → 볼륨 → 마운트 경로</text>
+    <rect x="20" y="206" width="320" height="66" rx="9" fill="#263f63"/>
+    <text x="35" y="233" font-size="16" font-weight="bold">파일 접근 권한 사용</text>
+    <text x="35" y="255" font-size="14">4663 · 경로, 프로세스, 마스크</text>
+  </g>
+  <path d="M180 88 v20 m-5 -5 l5 5 5 -5 M180 182 v20 m-5 -5 l5 5 5 -5" fill="none" stroke="#afc4e1" stroke-width="2"/>
+</svg>
