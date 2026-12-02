@@ -108,3 +108,7 @@ python3 time-correlation.py
 [시각 네 개로 오프셋을 계산하고 선택된 시간원을 확인합니다]({{ '/ko/wiki/ntp-clock-evidence/' | relative_url }})
 
 [Trace Context로 HTTP 요청, 재시도, 감사 증거 연결하기]({{ '/ko/wiki/http-trace-context-evidence/' | relative_url }})
+
+## Windows 시스템 시각 변경 조사하기
+
+[이벤트 4616으로 시각 변경 재구성하기]({{ '/ko/wiki/windows-system-time-change-evidence/' | relative_url }})에서 원본 기록 순서와 변경 전후 시각을 확인하고 독립 관측과 대조하세요.

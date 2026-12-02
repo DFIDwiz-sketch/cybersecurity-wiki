@@ -108,3 +108,7 @@ Reviewed 20 November 2026. Apply protocol dates and product-specific field defin
 [Calculate offset from four timestamps and verify the selected time source]({{ '/wiki/ntp-clock-evidence/' | relative_url }})
 
 [Connect HTTP requests, retries, and audit evidence with Trace Context]({{ '/wiki/http-trace-context-evidence/' | relative_url }})
+
+## Investigate a Windows clock step
+
+[Reconstruct a system clock change]({{ '/wiki/windows-system-time-change-evidence/' | relative_url }}) using event 4616 and original record order before anchoring the timeline to independent observations.
