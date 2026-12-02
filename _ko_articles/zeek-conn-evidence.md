@@ -115,3 +115,7 @@ python3 zeek-conn-review.py
 
 이전 학습 · [TCP 연결과 패킷 증거 입문]({{ '/ko/wiki/tcp-evidence/' | relative_url }})  
 다음 학습 · [Community ID로 Zeek와 Suricata 연결하기]({{ '/ko/wiki/community-id-evidence/' | relative_url }})
+
+## 같은 캡처에서 DNS 트랜잭션 따라가기
+
+[Zeek DNS 증거 읽기]({{ '/ko/wiki/zeek-dns-transaction-evidence/' | relative_url }})에서 흐름 하나의 여러 질의를 보존하고 잘린 UDP 응답을 TCP 후속 후보와 대조하세요.

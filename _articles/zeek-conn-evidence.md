@@ -115,3 +115,7 @@ Reviewed **2026-11-21**. The interpretation and fields use Zeek **9.0.1**, the L
 
 Previous · [TCP Connections and Packet Evidence]({{ '/wiki/tcp-evidence/' | relative_url }})  
 Next · [Correlate Zeek and Suricata with Community ID]({{ '/wiki/community-id-evidence/' | relative_url }})
+
+## Follow DNS transactions in the same capture
+
+[Read Zeek DNS transaction evidence]({{ '/wiki/zeek-dns-transaction-evidence/' | relative_url }}) to keep multiple questions per flow and compare a truncated UDP reply with a possible TCP follow-up.
