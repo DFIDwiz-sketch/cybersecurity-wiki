@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="322" viewBox="0 0 360 322" role="img" aria-labelledby="title description">
+  <title id="title">인증 모델과 요약 범위 비교</title>
+  <desc id="description">고정된 시간과 범위에 원본 로그 23건, 모델 결과 23건이 있고 요약 전용 결과는 0건입니다. 요약 범위를 확인합니다.</desc>
+  <rect width="360" height="322" rx="14" fill="#101b2e"/>
+  <path d="M180 77v17m-5-5 5 5 5-5M180 165v17m-5-5 5 5 5-5" fill="none" stroke="#aac6e7" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke-width="1.5">
+    <rect x="14" y="10" width="332" height="65" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="14" y="98" width="332" height="65" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="14" y="186" width="332" height="65" rx="9" fill="#3c2e1a" stroke="#e5b570"/>
+    <rect x="14" y="267" width="332" height="41" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g fill="#ffffff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="36" font-size="18" font-weight="700">원본 인덱스 · 23건</text>
+    <text x="180" y="59" font-size="15">시험 로그인 이벤트 확인</text>
+    <text x="180" y="124" font-size="18" font-weight="700">현재 모델 · 23건</text>
+    <text x="180" y="147" font-size="15">요약되지 않은 적격 데이터도 조회</text>
+    <text x="180" y="212" font-size="18" font-weight="700">요약 전용 · 0건</text>
+    <text x="180" y="235" font-size="15">조회 가능한 요약 범위 확인</text>
+    <text x="180" y="293" font-size="15" font-weight="600">같은 검색 범위 · 09:10–09:15 UTC</text>
+  </g>
+</svg>

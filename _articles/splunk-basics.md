@@ -33,3 +33,5 @@ Your results depend on access permissions and the environment's indexing configu
 ## Detection Validation · From Event Generation to Alert Delivery
 
 [Evidence and offline detection validation lab]({{ '/wiki/detection-validation/' | relative_url }})
+
+Compare raw, model and summary counts when a detection returns zero in [Splunk data model coverage]({{ '/wiki/splunk-data-model-coverage/' | relative_url }}).

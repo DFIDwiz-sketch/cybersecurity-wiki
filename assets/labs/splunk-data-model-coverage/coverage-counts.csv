@@ -1,0 +1,9 @@
+case,raw_count,model_count,summary_count,context
+covered,24,24,24,completed jobs over a stable window
+summary-gap,23,23,0,raw and model agree while the current summary is empty
+partial-summary,25,25,16,current summary contains only part of the cohort
+mapping-gap,17,0,0,lab events are visible in the raw index only
+both-gaps,20,14,8,model and summary each omit part of the expected cohort
+empty,0,0,0,three completed searches and no hits for the cohort
+unverified,12,,0,model job did not complete so its count is unknown
+scope-mismatch,12,10,13,snapshot counts violate the expected subset relationship

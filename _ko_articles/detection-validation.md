@@ -117,3 +117,5 @@ python3 detection-validation.py
 ## 실제 엔드포인트 격리 확인하기
 
 [엔드포인트 격리 증거]({{ '/ko/wiki/endpoint-isolation-evidence/' | relative_url }})에서 제품의 완료 보고와 실제 통신 차단을 대조합니다.
+
+[Splunk 데이터 모델 가속과 검색 범위]({{ '/ko/wiki/splunk-data-model-coverage/' | relative_url }})에서 원본·모델·요약 건수를 대조해 탐지 공백을 좁히는 방법을 살펴보세요.
