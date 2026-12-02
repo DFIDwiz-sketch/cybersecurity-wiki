@@ -1,0 +1,10 @@
+case,delete_code,dry_run,get_code,old_uid,observed_uid,deletion_timestamp,finalizer_count,external
+blocked,202,no,200,uid-a,uid-a,2026-12-02T08:00:00Z,1,unknown
+grace,202,no,200,uid-b,uid-b,2026-12-02T08:00:00Z,0,unknown
+gone-unverified,202,no,404,uid-c,,,0,unknown
+gone-verified,202,no,404,uid-d,,,0,absent
+recreated,202,no,200,uid-e,uid-new,,0,present
+read-denied,202,no,403,uid-f,,,0,unknown
+preview,202,yes,200,uid-g,uid-g,,1,unknown
+delete-denied,403,no,200,uid-h,uid-h,,0,unknown
+gone-residue,202,no,404,uid-i,,,0,present

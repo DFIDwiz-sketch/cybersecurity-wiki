@@ -143,3 +143,5 @@ Use [Kubernetes RBAC evidence]({{ '/wiki/kubernetes-rbac-evidence/' | relative_u
 If a rollout stalls, use [Kubernetes ResourceQuota]({{ '/wiki/kubernetes-quota-evidence/' | relative_url }}) to locate policy refusals and distinguish them from scheduler fit.
 
 [Distinguish admission webhook denials, transport failures, and fail-open evidence]({{ '/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+Follow an accepted DELETE through object state and external cleanup in [Kubernetes finalizer evidence]({{ '/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }}).

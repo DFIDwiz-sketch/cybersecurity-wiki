@@ -143,3 +143,5 @@ UTC, 호출자, 컨텍스트, 대상과 결과를 기록하세요. 정책이 해
 배포가 멈췄다면 [Kubernetes 리소스 할당량]({{ '/ko/wiki/kubernetes-quota-evidence/' | relative_url }})에서 정책에 따른 생성 거부와 노드 배치 실패를 구분해 보세요.
 
 [어드미션 웹훅의 정책 거부, 호출 오류, Fail-open 증거 구분하기]({{ '/ko/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+[Kubernetes Finalizer와 삭제 증거]({{ '/ko/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }})에서 DELETE 응답 이후의 객체 상태와 외부 리소스 정리를 따로 확인하는 방법을 살펴보세요.

@@ -94,3 +94,5 @@ python3 review_admission.py cases.json
 - Kubernetes v1.36.0 업스트림 [검증 웹훅 디스패처](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/validating/dispatcher.go), [변경 웹훅 디스패처](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/mutating/dispatcher.go), [AdmissionReview API 타입](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/api/admission/v1/types.go).
 
 [이전 · Kubernetes 감사 증거]({{ '/ko/wiki/kubernetes-audit-evidence/' | relative_url }}) · [다음 · 내장 Pod Security Admission과 비교]({{ '/ko/wiki/kubernetes-pod-security-admission-evidence/' | relative_url }}) · [쿼터와 어드미션 거부 비교]({{ '/ko/wiki/kubernetes-quota-evidence/' | relative_url }})
+
+[Kubernetes Finalizer와 삭제 증거]({{ '/ko/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }})에서 DELETE 응답 이후의 객체 상태와 외부 리소스 정리를 따로 확인하는 방법을 살펴보세요.

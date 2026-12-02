@@ -94,3 +94,5 @@ Reviewed 2026-11-27. API and metrics examples target the Kubernetes v1.36 docume
 - Upstream Kubernetes v1.36.0 [validating dispatcher](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/validating/dispatcher.go), [mutating dispatcher](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/mutating/dispatcher.go), and [AdmissionReview API types](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/api/admission/v1/types.go).
 
 [Previous · Kubernetes Audit evidence]({{ '/wiki/kubernetes-audit-evidence/' | relative_url }}) · [Next · Compare built-in Pod Security Admission]({{ '/wiki/kubernetes-pod-security-admission-evidence/' | relative_url }}) · [Compare quota and admission rejections]({{ '/wiki/kubernetes-quota-evidence/' | relative_url }})
+
+Follow an accepted DELETE through object state and external cleanup in [Kubernetes finalizer evidence]({{ '/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }}).
