@@ -1,0 +1,8 @@
+case,transport,phase,dialect,server_policy,client_encrypted,pdu_id,context
+A,tcp445,setup,3.1.1,required,true,fe534d42,session setup captured before the protected file operation
+B,tcp445,operation,3.1.1,required,true,fd534d42,encryption transform decoded in the relevant stream
+C,tcp445,operation,3.1.1,required,false,fe534d42,ordinary SMB2 header on a decoded file operation
+D,tcp445,operation,3.1.1,unknown,unknown,fc534d42,compression transform decoded without an outer encryption transform
+E,quic,operation,3.1.1,required,true,,endpoint-confirmed QUIC transport with no inner PDU available
+F,tcp445,operation,3.0.2,required,true,,capture missed the file operation and endpoint snapshot exists
+G,tcp445,operation,3.1.1,optional,true,fd534d42,encrypted record observed even though server policy did not require it

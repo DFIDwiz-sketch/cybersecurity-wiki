@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="302" viewBox="0 0 360 302" role="img" aria-labelledby="title description">
+  <title id="title">SMB 3 암호화와 증거 가시성</title>
+  <desc id="description">일반 TCP에서는 초기 연결과 암호화 메시지의 바깥 변환 헤더 및 세션 ID를 볼 수 있습니다. 파일 작업은 엔드포인트 자료를 확인합니다.</desc>
+  <rect width="360" height="302" rx="14" fill="#101b2e"/>
+  <g fill="none" stroke="#aac6e7" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 75v19m-5-5 5 5 5-5M180 185v20m-5-5 5 5 5-5"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="14" y="12" width="332" height="63" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="14" y="96" width="332" height="88" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="14" y="207" width="332" height="81" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="39" fill="#fff" font-size="18" font-weight="700">버전 협상과 인증</text>
+    <text x="180" y="61" fill="#e2eefb" font-size="15">프로토콜 버전을 고르고 세션을 설정</text>
+    <text x="180" y="124" fill="#fff" font-size="18" font-weight="700">암호화된 파일 작업 관측</text>
+    <text x="180" y="147" fill="#e2eefb" font-size="15">보이는 정보 · 변환 헤더와 세션 ID</text>
+    <text x="180" y="168" fill="#e2eefb" font-size="15">암호화된 정보 · SMB 명령과 데이터</text>
+    <text x="180" y="239" fill="#fff" font-size="18" font-weight="700">엔드포인트 증거 확인</text>
+    <text x="180" y="262" fill="#e2eefb" font-size="15">공유와 파일 활동 대조</text>
+  </g>
+</svg>

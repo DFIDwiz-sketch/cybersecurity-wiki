@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="302" viewBox="0 0 360 302" role="img" aria-labelledby="title description">
+  <title id="title">How SMB 3 encryption changes visibility</title>
+  <desc id="description">Connection setup can be visible over direct TCP. The outer encryption transform and session ID remain visible. Check endpoint logs to learn about file actions.</desc>
+  <rect width="360" height="302" rx="14" fill="#101b2e"/>
+  <g fill="none" stroke="#aac6e7" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 75v19m-5-5 5 5 5-5M180 185v20m-5-5 5 5 5-5"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="14" y="12" width="332" height="63" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="14" y="96" width="332" height="88" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="14" y="207" width="332" height="81" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="39" fill="#fff" font-size="18" font-weight="700">Negotiate and authenticate</text>
+    <text x="180" y="61" fill="#e2eefb" font-size="15">Select a dialect and establish a session</text>
+    <text x="180" y="124" fill="#fff" font-size="18" font-weight="700">Observe the encrypted operation</text>
+    <text x="180" y="147" fill="#e2eefb" font-size="15">Visible · transform and session ID</text>
+    <text x="180" y="168" fill="#e2eefb" font-size="15">Encrypted · SMB command and data</text>
+    <text x="180" y="239" fill="#fff" font-size="18" font-weight="700">Check endpoint evidence</text>
+    <text x="180" y="262" fill="#e2eefb" font-size="15">Correlate share and file activity</text>
+  </g>
+</svg>
