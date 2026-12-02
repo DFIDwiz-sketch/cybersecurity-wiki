@@ -101,3 +101,5 @@ Reviewed 18 November 2026. The RFCs document TCP behavior and timing. The produc
 ## Trace UDP datagram delivery
 
 Use [UDP datagram evidence]({{ '/wiki/udp-datagram-evidence/' | relative_url }}) to distinguish packet capture from application receipt and verify a short receive buffer on loopback.
+
+Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evidence]({{ '/wiki/tcp-sack-evidence/' | relative_url }}).

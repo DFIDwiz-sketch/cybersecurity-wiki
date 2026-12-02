@@ -101,3 +101,5 @@ Wireshark의 TCP 분석은 파일의 패킷 순서와 시퀀스 번호 분석 �
 ## Arkime 내보내기 파일 확인하기
 
 Arkime에서 받은 파일이라면 [Arkime PCAP 내보내기 조사]({{ '/ko/wiki/arkime-pcap-export-evidence/' | relative_url }})에서 패킷 단위 절삭과 내보내기 파일 손상을 구분하세요.
+
+[TCP ACK와 SACK]({{ '/ko/wiki/tcp-sack-evidence/' | relative_url }})에서 누적 확인과 선택 블록을 함께 읽고, 수신 공백과 캡처 누락을 대조하는 방법을 연습하세요.

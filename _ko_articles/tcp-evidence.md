@@ -101,3 +101,5 @@ python3 tcp-evidence.py
 ## UDP 데이터그램의 송신과 수신 확인하기
 
 [UDP 데이터그램 조사]({{ '/ko/wiki/udp-datagram-evidence/' | relative_url }})에서 패킷 캡처와 실제 수신을 구분하고, 작은 버퍼에서 데이터그램이 잘리는 과정을 루프백으로 확인하세요.
+
+[TCP ACK와 SACK]({{ '/ko/wiki/tcp-sack-evidence/' | relative_url }})에서 누적 확인과 선택 블록을 함께 읽고, 수신 공백과 캡처 누락을 대조하는 방법을 연습하세요.

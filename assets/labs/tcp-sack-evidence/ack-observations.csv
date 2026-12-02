@@ -1,0 +1,8 @@
+case,target_left,target_right,ack,first_left,first_right,bytes_seen
+hole,1100,1200,1100,1200,1300,no
+ack-unseen,1100,1200,1300,,,no
+duplicate,1100,1200,1300,1100,1200,yes
+sack-target,1100,1200,1000,1100,1200,no
+partial,1100,1200,1150,,,yes
+stalled,1100,1200,1100,,,no
+matched,1100,1200,1300,,,yes
