@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">TCP zero-window pause and recovery</title>
+  <desc id="desc">Receiver B stops accepting data. B → A · ACK, advertised window 0. Sender A checks the window. A → B · probe, B replies. Receiver B has room again. B → A · positive window, same ACK. Delivery resumes. A → B · data, B’s ACK advances.</desc>
+  <rect width="360" height="344" rx="16" fill="#111a2a"/>
+  <g fill="#fff" font-family="system-ui, sans-serif">
+    <rect x="20" y="14" width="320" height="64" rx="9" fill="#263e65"/>
+    <text x="35" y="40" font-weight="700" font-size="15">Receiver B stops accepting data</text>
+    <text x="35" y="61" font-size="14">B → A · ACK, advertised window 0</text>
+    <rect x="20" y="98" width="320" height="64" rx="9" fill="#263e65"/>
+    <text x="35" y="124" font-weight="700" font-size="15">Sender A checks the window</text>
+    <text x="35" y="145" font-size="14">A → B · probe, B replies</text>
+    <rect x="20" y="182" width="320" height="64" rx="9" fill="#245348"/>
+    <text x="35" y="208" font-weight="700" font-size="15">Receiver B has room again</text>
+    <text x="35" y="229" font-size="14">B → A · positive window, same ACK</text>
+    <rect x="20" y="266" width="320" height="64" rx="9" fill="#263e65"/>
+    <text x="35" y="292" font-weight="700" font-size="15">Delivery resumes</text>
+    <text x="35" y="313" font-size="14">A → B · data, B’s ACK advances</text>
+  </g>
+  <path d="M180 81 v12 m-4 -4 l4 4 4 -4 M180 165 v12 m-4 -4 l4 4 4 -4 M180 249 v12 m-4 -4 l4 4 4 -4" stroke="#adc5e3" stroke-width="2" fill="none"/>
+</svg>
