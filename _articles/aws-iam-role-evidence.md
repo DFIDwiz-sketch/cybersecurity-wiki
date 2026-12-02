@@ -157,3 +157,5 @@ AWS product documentation reviewed 20 November 2026. Verify collection and reten
 [AWS SCP evaluation evidence]({{ '/wiki/aws-scp-evaluation-evidence/' | relative_url }}) follows the caller's account through the organization and explains how to confirm an SCP denial.
 
 Follow the credential chain and assess the label in [AWS STS SourceIdentity evidence]({{ '/wiki/aws-sts-source-identity-evidence/' | relative_url }}).
+
+[Distinguish an external policy path from a recorded AWS API call]({{ '/wiki/aws-access-analyzer-external-evidence/' | relative_url }})

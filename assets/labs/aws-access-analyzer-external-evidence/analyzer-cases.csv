@@ -1,0 +1,9 @@
+case,coverage,status,analysis_after_change,matching_request,coverage_for_request,expected_policy,expected_request
+allowed_vendor,yes,ACTIVE,yes,success,yes,reported-path,recorded-success
+denied_vendor,yes,ACTIVE,yes,denied,yes,reported-path,recorded-denial
+accepted_exception,yes,ARCHIVED,yes,none,yes,archived-review,no-matching-record
+removed_after_use,yes,RESOLVED,yes,success,yes,resolved-path,recorded-success
+scan_pending,yes,ACTIVE,no,none,no,recheck-scan,request-coverage-gap
+wrong_region,no,NONE,unknown,none,no,analyzer-coverage-gap,request-coverage-gap
+no_matching_finding,yes,NONE,unknown,none,yes,no-matching-finding,no-matching-record
+findings_error,unknown,ERROR,unknown,other,yes,analyzer-coverage-gap,no-matching-record

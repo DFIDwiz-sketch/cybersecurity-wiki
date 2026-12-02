@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="390" viewBox="0 0 360 390" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">외부 권한과 실제 요청 조사</title>
+  <desc id="desc">분석기 범위와 정책으로 외부 경로를 확인하고, CloudTrail에서 요청과 결과를 확인합니다. 시간과 리소스를 대조합니다.</desc>
+  <rect x="1" y="1" width="358" height="388" rx="14" fill="#f5f9fc" stroke="#93a9b6" stroke-width="2"/>
+  <g stroke-width="1.5">
+    <rect x="14" y="23" width="160" height="149" rx="10" fill="#deedf8" stroke="#6e97b0"/>
+    <rect x="186" y="23" width="160" height="149" rx="10" fill="#d9eeee" stroke="#609693"/>
+    <rect x="22" y="247" width="316" height="107" rx="10" fill="#fff1d4" stroke="#a38b59"/>
+  </g>
+  <path d="M94 172 V207 H180 M266 172 V207 H180 V245 m-5 -7 5 7 5 -7" fill="none" stroke="#36576a" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#123247">
+    <g font-size="18" font-weight="700"><text x="94" y="62">정책 경로</text><text x="266" y="62">실제 요청</text></g>
+    <g font-size="13"><text x="94" y="102">분석 범위 · 주체 · 작업</text><text x="94" y="134">파인딩 상태 · 분석 시각</text><text x="266" y="102">로그 범위 · 신원 · 키</text><text x="266" y="134">요청 시각 · 결과</text></g>
+    <text x="180" y="292" font-size="14.5" font-weight="700">동일한 리소스와 조사 구간에서 대조</text><text x="180" y="321" font-size="14">각 출처의 수집 범위를 함께 기록</text>
+  </g>
+</svg>

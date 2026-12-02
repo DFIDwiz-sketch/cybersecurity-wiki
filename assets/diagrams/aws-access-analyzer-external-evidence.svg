@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="390" viewBox="0 0 360 390" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">External policy path and request evidence</title>
+  <desc id="desc">Read the analyzer scope and resource policy, then cross-check resource and time against covered CloudTrail requests.</desc>
+  <rect x="1" y="1" width="358" height="388" rx="14" fill="#f5f9fc" stroke="#93a9b6" stroke-width="2"/>
+  <g stroke-width="1.5">
+    <rect x="14" y="23" width="160" height="149" rx="10" fill="#deedf8" stroke="#6e97b0"/>
+    <rect x="186" y="23" width="160" height="149" rx="10" fill="#d9eeee" stroke="#609693"/>
+    <rect x="22" y="247" width="316" height="107" rx="10" fill="#fff1d4" stroke="#a38b59"/>
+  </g>
+  <path d="M94 172 V207 H180 M266 172 V207 H180 V245 m-5 -7 5 7 5 -7" fill="none" stroke="#36576a" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#123247">
+    <g font-size="18" font-weight="700"><text x="94" y="62">Policy path</text><text x="266" y="62">Recorded request</text></g>
+    <g font-size="13"><text x="94" y="102">Scope · principal · action</text><text x="94" y="134">Status · analysis time</text><text x="266" y="102">Coverage · identity · key</text><text x="266" y="134">Request time · result</text></g>
+    <text x="180" y="292" font-size="14.5" font-weight="700">Compare resource and investigation window</text><text x="180" y="321" font-size="14">Record the coverage of both sources</text>
+  </g>
+</svg>
