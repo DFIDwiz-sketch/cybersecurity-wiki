@@ -97,3 +97,5 @@ JSONL은 조사에 필요한 일부 필드만 담은 가상 내보내기 자료�
 [DMARC 집계 보고서에서 정렬, 발송량, 정책 예외 읽기]({{ '/ko/wiki/dmarc-aggregate-report-evidence/' | relative_url }})
 
 [직접 발송과 전달 구간의 SPF 결과 재현하기]({{ '/ko/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+[DKIM 본문 해시]({{ '/ko/wiki/dkim-body-hash-evidence/' | relative_url }})에서 정규화, 해시 일치와 전체 서명 검증의 차이를 실습하세요.

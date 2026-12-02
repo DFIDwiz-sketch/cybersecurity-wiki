@@ -1,0 +1,51 @@
+[
+  {
+    "case": "relaxed-space",
+    "mode": "relaxed",
+    "body": "Report \tready \t\r\n\r\n",
+    "bh": "haiODSVy6so4mKZadXtjIUvwBz6ATAZzb0pvAYHu6ac=",
+    "length": null
+  },
+  {
+    "case": "simple-space",
+    "mode": "simple",
+    "body": "Report \tready \t\r\n\r\n",
+    "bh": "haiODSVy6so4mKZadXtjIUvwBz6ATAZzb0pvAYHu6ac=",
+    "length": null
+  },
+  {
+    "case": "forward-footer",
+    "mode": "relaxed",
+    "body": "Report ready\r\nTraining footer\r\n",
+    "bh": "haiODSVy6so4mKZadXtjIUvwBz6ATAZzb0pvAYHu6ac=",
+    "length": null
+  },
+  {
+    "case": "relaxed-empty",
+    "mode": "relaxed",
+    "body": " \t\r\n\r\n",
+    "bh": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+    "length": null
+  },
+  {
+    "case": "simple-empty",
+    "mode": "simple",
+    "body": "\r\n\r\n",
+    "bh": "frcCV1k9oG9oKj3dpUqdJg1PxRT2RSN/XKdLCPjaYaY=",
+    "length": null
+  },
+  {
+    "case": "limited-coverage",
+    "mode": "relaxed",
+    "body": "Report ready\r\nTraining note\r\n",
+    "bh": "haiODSVy6so4mKZadXtjIUvwBz6ATAZzb0pvAYHu6ac=",
+    "length": 14
+  },
+  {
+    "case": "simple-extra-blank",
+    "mode": "simple",
+    "body": "Report ready\r\n\r\n",
+    "bh": "haiODSVy6so4mKZadXtjIUvwBz6ATAZzb0pvAYHu6ac=",
+    "length": null
+  }
+]

@@ -97,3 +97,5 @@ Reviewed 2026-11-22. RFC 8617 is an Experimental specification from July 2019. R
 [Read DMARC aggregate reports for alignment, volume, and policy overrides]({{ '/wiki/dmarc-aggregate-report-evidence/' | relative_url }})
 
 [Reproduce SPF outcomes for direct mail and a forwarding hop]({{ '/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+Practice canonicalization and the body comparison in [DKIM body hash evidence]({{ '/wiki/dkim-body-hash-evidence/' | relative_url }}).

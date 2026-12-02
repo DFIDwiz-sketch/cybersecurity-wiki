@@ -188,3 +188,5 @@ Reviewed 19 November 2026. Use standards for protocol behavior and the deployed 
 [Read DMARC aggregate reports for alignment, volume, and policy overrides]({{ '/wiki/dmarc-aggregate-report-evidence/' | relative_url }})
 
 [Follow SPF include terms, DNS errors and the evaluated envelope domain]({{ '/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+Practice canonicalization and the body comparison in [DKIM body hash evidence]({{ '/wiki/dkim-body-hash-evidence/' | relative_url }}).

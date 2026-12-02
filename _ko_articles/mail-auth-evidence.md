@@ -188,3 +188,5 @@ python3 mail-auth.py
 [DMARC 집계 보고서에서 정렬, 발송량, 정책 예외 읽기]({{ '/ko/wiki/dmarc-aggregate-report-evidence/' | relative_url }})
 
 [SPF의 include 평가 경로, DNS 오류와 검사한 봉투 도메인 조사하기]({{ '/ko/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+[DKIM 본문 해시]({{ '/ko/wiki/dkim-body-hash-evidence/' | relative_url }})에서 정규화, 해시 일치와 전체 서명 검증의 차이를 실습하세요.
