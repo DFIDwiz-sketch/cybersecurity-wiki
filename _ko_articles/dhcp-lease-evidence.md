@@ -104,3 +104,5 @@ F02·F03·F08을 손으로 대조해 결과를 확인하세요. 판단의 근거
 - Catalyst 9300의 Cisco IOS XE 17.16.x 기준 DHCP 스누핑과 신뢰 인터페이스. [Cisco IP Addressing Services Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/configuration_guide/ip/b_1716_ip_9300_cg.pdf)
 
 [DHCPv6 임대 이력으로 IPv6 주소와 위임 프리픽스 대조하기]({{ '/ko/wiki/dhcpv6-lease-evidence/' | relative_url }})
+
+릴레이 양쪽에서 같은 DHCP 요청을 따라가는 방법은 [DHCPv4 릴레이와 Option 82]({{ '/ko/wiki/dhcpv4-relay-option-82/' | relative_url }})에서 확인하세요.

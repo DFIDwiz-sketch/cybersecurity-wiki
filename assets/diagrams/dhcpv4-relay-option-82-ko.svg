@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="364" viewBox="0 0 360 364" role="img" aria-labelledby="title description">
+  <title id="title">DHCPv4 릴레이 관측 네 단계</title>
+  <desc id="description">접속망 요청과 응답 사이에 서버 쪽 요청과 응답이 있습니다. Option 82는 서버 쪽에 보이며 접속망 응답 전달 전에 제거됩니다.</desc>
+  <rect width="360" height="364" rx="14" fill="#101b2e"/>
+  <g stroke="#a7c5e8" stroke-width="2" fill="none">
+    <path d="M180 82v14m-5-5 5 5 5-5M180 170v14m-5-5 5 5 5-5M180 258v14m-5-5 5 5 5-5"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="16" y="12" width="328" height="68" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="16" y="100" width="328" height="68" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="16" y="188" width="328" height="68" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="16" y="276" width="328" height="68" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="41" fill="#ffffff" font-size="17" font-weight="700">1. 접속망 · REQUEST</text>
+    <text x="180" y="63" fill="#e2eefb" font-size="15">클라이언트 → 릴레이 · Option 82 없음</text>
+    <text x="180" y="129" fill="#ffffff" font-size="17" font-weight="700">2. 서버 쪽 · REQUEST</text>
+    <text x="180" y="151" fill="#e2eefb" font-size="15">릴레이가 giaddr와 Option 82 추가</text>
+    <text x="180" y="217" fill="#ffffff" font-size="17" font-weight="700">3. 서버 쪽 · ACK</text>
+    <text x="180" y="239" fill="#e2eefb" font-size="15">서버가 Option 82를 그대로 반환</text>
+    <text x="180" y="305" fill="#ffffff" font-size="17" font-weight="700">4. 접속망 · ACK</text>
+    <text x="180" y="327" fill="#e2eefb" font-size="15">릴레이가 Option 82 제거</text>
+  </g>
+</svg>

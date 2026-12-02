@@ -82,3 +82,5 @@ Reviewed **2026-11-26**. The base IEEE standard cited here was published in 2022
 
 Previous · [Capture visibility]({{ '/wiki/capture-visibility/' | relative_url }})  
 Next · [ARP evidence]({{ '/wiki/arp-address-evidence/' | relative_url }}) · [Firewall and NAT evidence]({{ '/wiki/firewall-nat-evidence/' | relative_url }})
+
+Apply the same capture-point reasoning to [DHCPv4 relay and Option 82]({{ '/wiki/dhcpv4-relay-option-82/' | relative_url }}).

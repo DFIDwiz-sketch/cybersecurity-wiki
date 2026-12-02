@@ -102,3 +102,5 @@ Reviewed November 20, 2026. Protocol documents define their respective versions.
 - Catalyst 9300 with Cisco IOS XE 17.16.x, DHCP snooping and trusted interfaces. [Cisco IP Addressing Services Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/configuration_guide/ip/b_1716_ip_9300_cg.pdf)
 
 [Correlate IPv6 addresses and delegated prefixes with DHCPv6 lease history]({{ '/wiki/dhcpv6-lease-evidence/' | relative_url }})
+
+Trace the same DHCP request on both sides of a relay in [DHCPv4 relay and Option 82]({{ '/wiki/dhcpv4-relay-option-82/' | relative_url }}).

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="364" viewBox="0 0 360 364" role="img" aria-labelledby="title description">
+  <title id="title">Four DHCPv4 relay observations</title>
+  <desc id="description">Two access-side observations bracket two server-facing observations. Insertion and echo occur on the server side. The option is removed before access-side delivery.</desc>
+  <rect width="360" height="364" rx="14" fill="#101b2e"/>
+  <g stroke="#a7c5e8" stroke-width="2" fill="none">
+    <path d="M180 82v14m-5-5 5 5 5-5M180 170v14m-5-5 5 5 5-5M180 258v14m-5-5 5 5 5-5"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="16" y="12" width="328" height="68" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="16" y="100" width="328" height="68" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="16" y="188" width="328" height="68" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="16" y="276" width="328" height="68" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="41" fill="#ffffff" font-size="17" font-weight="700">1. Access link · REQUEST</text>
+    <text x="180" y="63" fill="#e2eefb" font-size="15">Client to relay · no Option 82</text>
+    <text x="180" y="129" fill="#ffffff" font-size="17" font-weight="700">2. Server side · REQUEST</text>
+    <text x="180" y="151" fill="#e2eefb" font-size="15">Relay adds giaddr and Option 82</text>
+    <text x="180" y="217" fill="#ffffff" font-size="17" font-weight="700">3. Server side · ACK</text>
+    <text x="180" y="239" fill="#e2eefb" font-size="15">Server echoes Option 82</text>
+    <text x="180" y="305" fill="#ffffff" font-size="17" font-weight="700">4. Access link · ACK</text>
+    <text x="180" y="327" fill="#e2eefb" font-size="15">Relay removes Option 82</text>
+  </g>
+</svg>

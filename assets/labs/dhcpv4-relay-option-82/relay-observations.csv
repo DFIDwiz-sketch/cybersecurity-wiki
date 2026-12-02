@@ -1,0 +1,15 @@
+scope,client,xid,stage,giaddr,option82
+site-a/vlan110,client-1,0x3a71c204,access-request,0.0.0.0,
+site-a/vlan110,client-1,0x3a71c204,server-request,192.0.2.1,0103703137020473772d61
+site-a/vlan110,client-1,0x3a71c204,server-ack,192.0.2.1,0103703137020473772d61
+site-a/vlan110,client-1,0x3a71c204,access-ack,192.0.2.1,
+site-b/vlan110,client-1,0x3a71c204,access-request,0.0.0.0,
+site-b/vlan110,client-1,0x3a71c204,server-request,198.51.100.1,0103703137020473772d62
+site-b/vlan110,client-1,0x3a71c204,server-ack,198.51.100.1,0103703137020473772d62
+site-a/vlan120,client-2,0xf1,access-request,0.0.0.0,
+site-a/vlan120,client-2,0xf1,server-request,203.0.113.1,0103703138020473772d61
+site-a/vlan120,client-2,0xf1,server-ack,203.0.113.1,
+site-a/vlan120,client-2,0xf1,access-ack,203.0.113.1,
+site-a/vlan120,client-3,0xf2,access-request,0.0.0.0,0103703139020473772d61
+local,client-4,0xf3,access-request,0.0.0.0,
+local,client-4,0xf3,access-ack,0.0.0.0,
