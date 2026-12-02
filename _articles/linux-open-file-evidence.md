@@ -110,3 +110,7 @@ Use [Linux mount namespace evidence]({{ '/wiki/linux-mount-view-evidence/' | rel
 [Follow file replacement, renewed watches, and inotify coverage]({{ '/wiki/linux-inotify-watch-evidence/' | relative_url }})
 
 [Compare opened proc directories with numeric PID paths]({{ '/wiki/linux-pidfd-collection-evidence/' | relative_url }})
+
+## Investigate file lock contention next
+
+[Linux file lock evidence]({{ '/wiki/linux-file-lock-evidence/' | relative_url }}) shows how different inodes at one pathname can each be locked, and how a duplicated descriptor can keep a lock active.

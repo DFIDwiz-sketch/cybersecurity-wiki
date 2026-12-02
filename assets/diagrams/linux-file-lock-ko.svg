@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="318" viewBox="0 0 360 318" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">파일 교체 전 / 파일 교체 후</title>
+  <desc id="desc">작업자 A가 queue.lock을 엽니다. inode 64321 · A가 flock 획득. 작업자 A의 디스크립터가 남아 있습니다. inode 64321 · A의 flock 유지. 작업자 B가 queue.lock을 엽니다. inode 64322 · B가 flock 획득.</desc>
+  <rect width="360" height="318" rx="16" fill="#101927"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="20" y="29" fill="#dbe9fc" font-size="16" font-weight="700">파일 교체 전</text>
+    <rect x="20" y="42" width="320" height="60" rx="9" fill="#22416a"/>
+    <text x="34" y="67" fill="#fff" font-size="14">작업자 A가 queue.lock을 엽니다</text>
+    <text x="34" y="88" fill="#fff" font-size="14" font-weight="700">inode 64321 · A가 flock 획득</text>
+    <path d="M 180 112 V 133 M 175 128 L 180 133 L 185 128" stroke="#a6bbda" stroke-width="2" fill="none"/>
+    <text x="20" y="160" fill="#dbe9fc" font-size="16" font-weight="700">파일 교체 후</text>
+    <rect x="20" y="174" width="320" height="59" rx="9" fill="#22416a"/>
+    <text x="34" y="198" fill="#fff" font-size="14">작업자 A의 디스크립터가 남아 있습니다</text>
+    <text x="34" y="218" fill="#fff" font-size="14" font-weight="700">inode 64321 · A의 flock 유지</text>
+    <rect x="20" y="243" width="320" height="59" rx="9" fill="#225145"/>
+    <text x="34" y="267" fill="#fff" font-size="14">작업자 B가 queue.lock을 엽니다</text>
+    <text x="34" y="287" fill="#fff" font-size="14" font-weight="700">inode 64322 · B가 flock 획득</text>
+  </g>
+</svg>

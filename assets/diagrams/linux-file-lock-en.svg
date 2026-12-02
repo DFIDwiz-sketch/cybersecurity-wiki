@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="318" viewBox="0 0 360 318" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Before replacement / After replacement</title>
+  <desc id="desc">Worker A opens queue.lock. Inode 64321 · A holds flock. Worker A retains its descriptor. Inode 64321 · A still holds flock. Worker B opens queue.lock. Inode 64322 · B acquires flock.</desc>
+  <rect width="360" height="318" rx="16" fill="#101927"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="20" y="29" fill="#dbe9fc" font-size="16" font-weight="700">Before replacement</text>
+    <rect x="20" y="42" width="320" height="60" rx="9" fill="#22416a"/>
+    <text x="34" y="67" fill="#fff" font-size="14">Worker A opens queue.lock</text>
+    <text x="34" y="88" fill="#fff" font-size="14" font-weight="700">Inode 64321 · A holds flock</text>
+    <path d="M 180 112 V 133 M 175 128 L 180 133 L 185 128" stroke="#a6bbda" stroke-width="2" fill="none"/>
+    <text x="20" y="160" fill="#dbe9fc" font-size="16" font-weight="700">After replacement</text>
+    <rect x="20" y="174" width="320" height="59" rx="9" fill="#22416a"/>
+    <text x="34" y="198" fill="#fff" font-size="14">Worker A retains its descriptor</text>
+    <text x="34" y="218" fill="#fff" font-size="14" font-weight="700">Inode 64321 · A still holds flock</text>
+    <rect x="20" y="243" width="320" height="59" rx="9" fill="#225145"/>
+    <text x="34" y="267" fill="#fff" font-size="14">Worker B opens queue.lock</text>
+    <text x="34" y="287" fill="#fff" font-size="14" font-weight="700">Inode 64322 · B acquires flock</text>
+  </g>
+</svg>

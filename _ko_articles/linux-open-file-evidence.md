@@ -110,3 +110,7 @@ python3 linux-open-file-lab.py
 [파일 교체와 inotify 감시 재등록, 수집 범위 확인하기]({{ '/ko/wiki/linux-inotify-watch-evidence/' | relative_url }})
 
 [열린 proc 디렉터리와 숫자 PID 경로 비교하기]({{ '/ko/wiki/linux-pidfd-collection-evidence/' | relative_url }})
+
+## 파일 잠금 경합 이어서 조사하기
+
+[Linux 파일 잠금 증거]({{ '/ko/wiki/linux-file-lock-evidence/' | relative_url }})에서 같은 경로에 새 inode가 생겼을 때 두 작업자가 잠금을 얻는 이유와, 복제된 디스크립터가 기존 잠금을 유지하는 조건을 확인하세요.
