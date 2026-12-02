@@ -250,3 +250,7 @@ Use [DNS over HTTPS Evidence]({{ '/wiki/doh-resolution-evidence/' | relative_url
 [Extended DNS Errors evidence]({{ '/wiki/dns-extended-error-evidence/' | relative_url }}) compares optional EDE codes on the same response code and traces reported reasons to resolver policy or client access controls.
 
 For an upstream trace with different names at each hop, continue to [DNS QNAME minimisation]({{ '/wiki/dns-qname-minimisation-evidence/' | relative_url }}).
+
+## Investigate DNS search suffixes
+
+[Follow search suffixes and ndots]({{ '/wiki/dns-search-suffix-evidence/' | relative_url }}) to connect application input to actual QNAMEs and interpret extra NXDOMAIN results.
