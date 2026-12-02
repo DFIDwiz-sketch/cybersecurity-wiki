@@ -118,3 +118,5 @@ N01의 부호를 설명하고 N04와 N05가 서로 반대 방향으로 계산된
 ## 함께 읽기
 
 [NTS로 시간원 인증 확인하기]({{ '/ko/wiki/nts-time-source-evidence/' | relative_url }})에서 키 설정, 인증된 측정값, 실제 시간원 선택을 확인하는 방법을 연습하세요.
+
+[Kerberos 티켓 갱신]({{ '/ko/wiki/kerberos-ticket-renewal-evidence/' | relative_url }})에서 티켓 만료와 갱신 한계를 시계 및 KDC 기록과 대조하는 방법을 살펴보세요.

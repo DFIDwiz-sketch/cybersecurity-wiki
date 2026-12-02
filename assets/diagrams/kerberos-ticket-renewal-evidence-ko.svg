@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="326" viewBox="0 0 360 326" role="img" aria-labelledby="title description">
+  <title id="title">Kerberos 티켓 갱신 한 건</title>
+  <desc id="description">현재 티켓이 만료되기 전에 갱신을 요청합니다. KDC가 발급한 티켓은 기존 갱신 한계를 넘지 않습니다.</desc>
+  <rect width="360" height="326" rx="14" fill="#101b2e"/>
+  <path d="M180 76v17m-5-5 5 5 5-5M180 165v17m-5-5 5 5 5-5" fill="none" stroke="#aac6e7" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke-width="1.5">
+    <rect x="14" y="10" width="332" height="65" rx="9" fill="#172c44" stroke="#72add2"/>
+    <rect x="14" y="98" width="332" height="65" rx="9" fill="#3c2e1a" stroke="#e5b570"/>
+    <rect x="14" y="186" width="332" height="65" rx="9" fill="#18392f" stroke="#79c7a2"/>
+    <rect x="14" y="269" width="332" height="43" rx="9" fill="#172c44" stroke="#72add2"/>
+  </g>
+  <g fill="#ffffff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="36" font-size="18" font-weight="700">최초 TGT</text>
+    <text x="180" y="59" font-size="15">12월 2일 · 08:00–18:00 UTC</text>
+    <text x="180" y="124" font-size="18" font-weight="700">만료 전에 갱신 요청</text>
+    <text x="180" y="147" font-size="15">12월 2일 · 17:00 UTC</text>
+    <text x="180" y="212" font-size="18" font-weight="700">갱신으로 받은 티켓</text>
+    <text x="180" y="235" font-size="15">12월 2일 17:00 → 12월 3일 03:00 UTC</text>
+    <text x="180" y="296" font-size="15" font-weight="600">갱신 한계 · 12월 9일 08:00 UTC</text>
+  </g>
+</svg>

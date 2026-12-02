@@ -118,3 +118,5 @@ Reviewed 20 November 2026. For operational checks, match the version installed o
 ## Related learning
 
 Continue with [Network Time Security and chrony evidence]({{ '/wiki/nts-time-source-evidence/' | relative_url }}) to distinguish key establishment, authenticated measurements and source selection.
+
+Compare ticket expiration and renewal deadlines with clock and KDC records in [Kerberos ticket renewal]({{ '/wiki/kerberos-ticket-renewal-evidence/' | relative_url }}).
