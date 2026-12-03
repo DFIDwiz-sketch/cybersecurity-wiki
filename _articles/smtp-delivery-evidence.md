@@ -102,3 +102,7 @@ Reviewed 21 November 2026. Internet standards below describe the SMTP exchange a
 Use [MTA-STS and TLS-RPT evidence]({{ '/wiki/smtp-mta-sts-evidence/' | relative_url }}) to correlate MX selection, certificate checks and TLS failure reports on an SMTP hop.
 
 [Investigate the SPF decision for the receiving SMTP hop]({{ '/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+## Trace SMTP client submission
+
+[Compare STARTTLS, implicit TLS and AUTH]({{ '/wiki/smtp-submission-tls-evidence/' | relative_url }}) when the sending client may have failed before acceptance into the submission queue.

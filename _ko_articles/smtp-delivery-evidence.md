@@ -102,3 +102,7 @@ translation_url: /wiki/smtp-delivery-evidence/
 [MTA-STS와 TLS-RPT 조사]({{ '/ko/wiki/smtp-mta-sts-evidence/' | relative_url }})에서 SMTP의 MX 선택, 인증서 검사와 TLS 실패 보고를 연결해 보세요.
 
 [수신 SMTP 구간에서 SPF 판정 근거 확인하기]({{ '/ko/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+## SMTP 클라이언트 제출 조사
+
+보내는 앱이 제출 큐에 도달하기 전에 실패했다면 [STARTTLS, 연결 즉시 TLS와 AUTH 비교]({{ '/ko/wiki/smtp-submission-tls-evidence/' | relative_url }})에서 단계별 증거를 확인하세요.

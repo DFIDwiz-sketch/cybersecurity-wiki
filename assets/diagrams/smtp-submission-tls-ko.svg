@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="296" viewBox="0 0 360 296" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">SMTP 제출의 TLS 순서 비교</title><desc id="desc">STARTTLS 경로는 평문 SMTP 인사말과 EHLO, TLS 전환, 다시 EHLO 순서입니다. 즉시 TLS 경로는 TLS를 먼저 연결한 뒤 SMTP 인사말과 EHLO를 교환합니다.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9dccce"/></marker></defs>
+<rect x="1" y="1" width="358" height="294" rx="12" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce">
+<rect x="10" y="50" width="164" height="40" rx="7"/>
+<rect x="186" y="50" width="164" height="40" rx="7"/>
+<rect x="10" y="115" width="164" height="40" rx="7"/>
+<rect x="186" y="115" width="164" height="40" rx="7"/>
+<rect x="10" y="180" width="164" height="40" rx="7"/>
+<rect x="19" y="249" width="322" height="34" rx="7"/>
+</g>
+<g fill="none" stroke="#9dccce" stroke-width="2">
+<path d="M92 90V111M268 90V111M92 155V176" marker-end="url(#a)"/>
+<path d="M92 220V235H180M268 155V235H180V245" marker-end="url(#a)"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f0fbfa" font-size="13">
+<text x="92" y="32" font-weight="700">STARTTLS · 보통 587</text><text x="268" y="32" font-weight="700">즉시 TLS · 보통 465</text>
+<text x="92" y="75">평문 220과 EHLO</text><text x="268" y="75" fill="#aaf2cf">TLS 핸드셰이크</text>
+<text x="92" y="140" fill="#aaf2cf">STARTTLS → TLS</text><text x="268" y="140">보호된 220과 EHLO</text>
+<text x="92" y="205">새 EHLO</text><text x="180" y="271" font-size="12" font-weight="700">공급자 정책에 따라 AUTH와 메시지 제출</text>
+</g>
+</svg>
