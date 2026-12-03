@@ -35,3 +35,7 @@ Your results depend on access permissions and the environment's indexing configu
 [Evidence and offline detection validation lab]({{ '/wiki/detection-validation/' | relative_url }})
 
 Compare raw, model and summary counts when a detection returns zero in [Splunk data model coverage]({{ '/wiki/splunk-data-model-coverage/' | relative_url }}).
+
+## Investigate late and misdated events
+
+[Splunk index-time evidence]({{ '/wiki/splunk-index-time-evidence/' | relative_url }}) compares event time, receipt and index time to explain gaps.

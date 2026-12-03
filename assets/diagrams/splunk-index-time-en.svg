@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Evidence from source to search</title>
+  <desc id="desc">Compare the claimed event time, optional relay receipt, index time and search filters.</desc>
+  <rect width="360" height="336" rx="14" fill="#101e2d"/>
+  <g fill="none" stroke="#91d6d9" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#eefaf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="34" font-size="17" font-weight="700">Source event</text>
+    <text x="180" y="55" font-size="14" fill="#c7efe7">Preserve the raw timestamp</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="116" font-size="17" font-weight="700">Relay receipt</text>
+    <text x="180" y="137" font-size="14" fill="#c7efe7">Collect where available</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="198" font-size="17" font-weight="700">Splunk indexing</text>
+    <text x="180" y="219" font-size="14" fill="#c7efe7">Read assigned _time and _indextime</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="280" font-size="17" font-weight="700">Search evaluation</text>
+    <text x="180" y="301" font-size="14" fill="#c7efe7">Match both time windows</text>
+  </g>
+</svg>

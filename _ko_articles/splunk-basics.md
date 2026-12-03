@@ -35,3 +35,7 @@ updated: "2026-10-17"
 [탐지 증거와 오프라인 검증 실습]({{ '/ko/wiki/detection-validation/' | relative_url }})
 
 [Splunk 데이터 모델 가속과 검색 범위]({{ '/ko/wiki/splunk-data-model-coverage/' | relative_url }})에서 원본·모델·요약 건수를 대조해 탐지 공백을 좁히는 방법을 살펴보세요.
+
+## 늦게 들어온 이벤트와 잘못된 시각 조사하기
+
+[Splunk 색인 시각 조사]({{ '/ko/wiki/splunk-index-time-evidence/' | relative_url }})에서 발생·수신·색인 시각을 대조해 검색 공백을 해석합니다.

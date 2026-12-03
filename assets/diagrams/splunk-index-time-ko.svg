@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">원본에서 검색까지 시각 증거 확인하기</title>
+  <desc id="desc">원본 발생 시각, 수집 가능한 중계기 수신 시각, 색인 시각과 검색 필터를 대조합니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#101e2d"/>
+  <g fill="none" stroke="#91d6d9" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#eefaf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="34" font-size="17" font-weight="700">원본 이벤트</text>
+    <text x="180" y="55" font-size="14" fill="#c7efe7">원본 타임스탬프 보존</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="116" font-size="17" font-weight="700">중계기 수신</text>
+    <text x="180" y="137" font-size="14" fill="#c7efe7">기록이 있다면 별도로 수집</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="198" font-size="17" font-weight="700">Splunk 색인</text>
+    <text x="180" y="219" font-size="14" fill="#c7efe7">_time과 _indextime 확인</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#193842" stroke="#71afa2"/>
+    <text x="180" y="280" font-size="17" font-weight="700">검색 실행</text>
+    <text x="180" y="301" font-size="14" fill="#c7efe7">두 시간 범위를 모두 충족하는지 확인</text>
+  </g>
+</svg>
