@@ -98,3 +98,7 @@ python3 linux-socket-scope-lab.py
 ## systemd 소켓 활성화 조사
 
 서비스가 시작되기 전부터 수신 소켓이 열려 있다면 [리스너와 워커를 따로 추적]({{ '/ko/wiki/systemd-socket-activation-evidence/' | relative_url }})해 보세요.
+
+## 유닉스 소켓의 통신 상대 확인하기
+
+[유닉스 소켓의 상대 프로세스와 SO_PEERCRED]({{ '/ko/wiki/linux-unix-peer-credentials-evidence/' | relative_url }})에서 연결 시점의 커널 정보로 상대를 확인하고 작업별 권한을 판정하는 방법을 살펴봅니다.

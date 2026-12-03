@@ -98,3 +98,7 @@ Reviewed 2026-11-22. The Linux man-pages and kernel documentation describe the i
 ## Follow a systemd socket activation
 
 [Trace the listener and the worker]({{ '/wiki/systemd-socket-activation-evidence/' | relative_url }}) when a socket is listening before its service starts.
+
+## Identify the peer of a Unix socket
+
+[Linux Unix socket peer credentials]({{ '/wiki/linux-unix-peer-credentials-evidence/' | relative_url }}) explains what the kernel records at connection setup and how services apply operation-level authorization.
