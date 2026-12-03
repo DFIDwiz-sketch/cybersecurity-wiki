@@ -1,0 +1,114 @@
+{
+  "selectors": [
+    {
+      "Name": "Management activity",
+      "FieldSelectors": [
+        {
+          "Field": "eventCategory",
+          "Equals": [
+            "Management"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Approved S3 read scope",
+      "FieldSelectors": [
+        {
+          "Field": "eventCategory",
+          "Equals": [
+            "Data"
+          ]
+        },
+        {
+          "Field": "resources.type",
+          "Equals": [
+            "AWS::S3::Object"
+          ]
+        },
+        {
+          "Field": "eventName",
+          "Equals": [
+            "GetObject"
+          ]
+        },
+        {
+          "Field": "readOnly",
+          "Equals": [
+            "true"
+          ]
+        },
+        {
+          "Field": "resources.ARN",
+          "StartsWith": [
+            "arn:aws:s3:::example-audit-lab/reports/"
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "case": "read-in-scope",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true,
+      "resources.ARN": "arn:aws:s3:::example-audit-lab/reports/weekly.csv"
+    },
+    {
+      "case": "reported-denial",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true,
+      "resources.ARN": "arn:aws:s3:::example-audit-lab/reports/weekly.csv",
+      "errorCode": "AccessDenied"
+    },
+    {
+      "case": "same-bucket-other-prefix",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true,
+      "resources.ARN": "arn:aws:s3:::example-audit-lab/private/weekly.csv"
+    },
+    {
+      "case": "similar-prefix",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true,
+      "resources.ARN": "arn:aws:s3:::example-audit-lab/reports-old/weekly.csv"
+    },
+    {
+      "case": "write-in-prefix",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "PutObject",
+      "readOnly": false,
+      "resources.ARN": "arn:aws:s3:::example-audit-lab/reports/weekly.csv"
+    },
+    {
+      "case": "management-event",
+      "eventCategory": "Management",
+      "eventName": "PutBucketPolicy",
+      "readOnly": false
+    },
+    {
+      "case": "missing-arn",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true
+    },
+    {
+      "case": "other-bucket",
+      "eventCategory": "Data",
+      "resources.type": "AWS::S3::Object",
+      "eventName": "GetObject",
+      "readOnly": true,
+      "resources.ARN": "arn:aws:s3:::example-other-lab/reports/weekly.csv"
+    }
+  ]
+}

@@ -114,3 +114,7 @@ AWS general purpose S3 and CloudTrail documentation reviewed on 20 November 2026
 [Follow-up: trace S3 presigned URL issuance, use, and expiry.]({{ '/wiki/s3-presigned-url-evidence/' | relative_url }})
 
 [Match Access Analyzer findings with S3 object read evidence]({{ '/wiki/aws-access-analyzer-external-evidence/' | relative_url }})
+
+## Check whether the trail was collecting the read
+
+[Trace S3 data event selectors]({{ '/wiki/cloudtrail-s3-selector-evidence/' | relative_url }}) to check historical coverage, source delivery and search when a read record is missing.

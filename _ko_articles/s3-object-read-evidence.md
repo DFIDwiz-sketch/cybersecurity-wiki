@@ -114,3 +114,7 @@ python3 s3-read-review.py
 [심화 학습. S3 사전 서명 URL의 발급, 사용, 만료를 추적합니다.]({{ '/ko/wiki/s3-presigned-url-evidence/' | relative_url }})
 
 [Access Analyzer 파인딩과 S3 객체 읽기 기록 대조하기]({{ '/ko/wiki/aws-access-analyzer-external-evidence/' | relative_url }})
+
+## 트레일의 읽기 수집 범위 확인
+
+읽기 기록이 보이지 않으면 [S3 데이터 이벤트 선택기 조사]({{ '/ko/wiki/cloudtrail-s3-selector-evidence/' | relative_url }})에서 당시 수집 범위, 원본 전달과 검색을 각각 확인하세요.
