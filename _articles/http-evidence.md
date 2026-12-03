@@ -132,3 +132,7 @@ Use [HTTP Range Requests and Partial Download Evidence]({{ '/wiki/http-range-evi
 [Connect HTTP requests, retries, and audit evidence with Trace Context]({{ '/wiki/http-trace-context-evidence/' | relative_url }})
 
 [Distinguish HTTP 304, 412 and 428 with conditional requests]({{ '/wiki/http-precondition-evidence/' | relative_url }})
+
+## Reconstruct an HTTP redirect
+
+[Follow the method and body after a redirect]({{ '/wiki/http-redirect-evidence/' | relative_url }}). Compare the first response with the client’s next request and the destination log.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="252" viewBox="0 0 360 252" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">HTTP redirect follow-up comparison</title>
+  <desc id="desc">The first POST sends 11 bytes. When followed, 303 leads to GET without a body and 307 leads to POST with the same body.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#9ac9cc"/></marker></defs>
+  <rect x="1" y="1" width="358" height="250" rx="13" fill="#14232d" stroke="#66848b"/>
+  <g fill="#213946" stroke="#9ac9cc">
+    <rect x="86" y="17" width="188" height="57" rx="8"/>
+    <rect x="13" y="166" width="157" height="64" rx="8"/>
+    <rect x="190" y="166" width="157" height="64" rx="8"/>
+  </g>
+  <g stroke="#9ac9cc" fill="none" stroke-width="2">
+    <path d="M180 74V112"/>
+    <path d="M180 112H91V162" marker-end="url(#arrow)"/>
+    <path d="M180 112H269V162" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f0fbfa" font-size="14">
+    <text x="180" y="39" font-weight="700">POST · first request</text>
+    <text x="180" y="59">11-byte body</text>
+    <text x="180" y="131" font-size="12">Client follows the redirect</text>
+    <text x="68" y="150" fill="#aaf2cf" font-weight="700">303</text>
+    <text x="292" y="150" fill="#aaf2cf" font-weight="700">307</text>
+    <text x="91" y="192" font-weight="700">GET · next request</text>
+    <text x="91" y="213">No body</text>
+    <text x="269" y="192" font-weight="700">POST · next request</text>
+    <text x="269" y="213">Same 11-byte body</text>
+  </g>
+</svg>

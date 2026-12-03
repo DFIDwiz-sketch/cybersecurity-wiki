@@ -132,3 +132,7 @@ PASS와 일곱 사례 출력이 예상 결과입니다. 파일 오류가 나면 
 [Trace Context로 HTTP 요청, 재시도, 감사 증거 연결하기]({{ '/ko/wiki/http-trace-context-evidence/' | relative_url }})
 
 [조건부 요청으로 HTTP 304·412·428 구분하기]({{ '/ko/wiki/http-precondition-evidence/' | relative_url }})
+
+## HTTP 리디렉션 재구성
+
+[리디렉션 이후 메서드와 본문 추적]({{ '/ko/wiki/http-redirect-evidence/' | relative_url }}). 첫 응답과 클라이언트의 다음 요청, 목적지 로그를 대조합니다.
