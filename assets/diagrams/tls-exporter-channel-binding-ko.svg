@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">TLS 종단과 채널 바인딩</title>
+  <desc id="desc">클라이언트와 게이트웨이 사이의 TLS 연결과 게이트웨이와 백엔드 사이의 TLS 연결은 서로 다른 바인딩을 만듭니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#10232d"/>
+  <rect x="26" y="79" width="308" height="63" rx="9" fill="#173e47" stroke="#73c6b8"/>
+  <rect x="26" y="191" width="308" height="63" rx="9" fill="#26394f" stroke="#90b8e7"/>
+  <path d="M180 67v12m0 63v14m0 24v11m0 63v14" stroke="#b9d3df" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f0fbf7">
+    <text x="180" y="56" font-size="18" font-weight="700">클라이언트</text>
+    <text x="180" y="104" font-size="16" font-weight="700">TLS 연결 1</text>
+    <text x="180" y="126" font-size="14">클라이언트와 게이트웨이가 값 A 계산</text>
+    <text x="180" y="174" font-size="18" font-weight="700">TLS 종단 게이트웨이</text>
+    <text x="180" y="216" font-size="16" font-weight="700">TLS 연결 2</text>
+    <text x="180" y="238" font-size="14">게이트웨이와 백엔드가 값 B 계산</text>
+    <text x="180" y="290" font-size="18" font-weight="700">백엔드</text>
+  </g>
+</svg>
