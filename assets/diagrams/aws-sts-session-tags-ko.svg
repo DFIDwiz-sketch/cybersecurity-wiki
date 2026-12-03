@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">AWS STS 세션 태그 추적</title>
+  <desc id="desc">누가 속성을 보냈는지 확인하고 세션 발급을 검증한 뒤 리소스 요청과 기록된 결과를 연결합니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#10242b"/>
+  <g fill="none" stroke="#8bd9c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#effbf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="34" font-size="17" font-weight="700">속성 출처</text>
+    <text x="180" y="55" font-size="14" fill="#bef0e4">호출자 또는 ID 공급자가 전달</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="116" font-size="17" font-weight="700">STS 발급</text>
+    <text x="180" y="137" font-size="14" fill="#bef0e4">신뢰 정책이 세션 요청을 평가</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="198" font-size="17" font-weight="700">리소스 API 호출</text>
+    <text x="180" y="219" font-size="14" fill="#bef0e4">적용되는 정책이 요청을 평가</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="280" font-size="17" font-weight="700">관측한 결과</text>
+    <text x="180" y="301" font-size="14" fill="#bef0e4">작업과 결과를 로그에서 대조</text>
+  </g>
+</svg>

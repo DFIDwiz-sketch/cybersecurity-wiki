@@ -127,3 +127,7 @@ assert len(cases) == 8
 - [AWS IAM Identity Center · ID 정보가 추가된 역할 세션](https://docs.aws.amazon.com/singlesignon/latest/userguide/trustedidentitypropagation-identity-enhanced-iam-role-sessions.html)
 
 [이전 · IAM 역할과 CloudTrail]({{ '/ko/wiki/aws-iam-role-evidence/' | relative_url }}) · [다음 · CloudTrail 전달과 수집 범위]({{ '/ko/wiki/cloudtrail-log-integrity/' | relative_url }}) · [AWS KMS 조사에 적용]({{ '/ko/wiki/aws-kms-evidence/' | relative_url }})
+
+## 역할 연쇄에서 세션 태그 확인하기
+
+[AWS STS 세션 태그와 속성 기반 접근 제어]({{ '/ko/wiki/aws-sts-session-tags-evidence/' | relative_url }})에서 속성의 출처, 태그가 포함된 세션 발급, 리소스 접근을 추적합니다.

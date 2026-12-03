@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Trace AWS STS session tags</title>
+  <desc id="desc">Identify who supplied the attribute, verify session issuance, and match the resource request with its reported outcome.</desc>
+  <rect width="360" height="336" rx="14" fill="#10242b"/>
+  <g fill="none" stroke="#8bd9c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#effbf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="34" font-size="17" font-weight="700">Attribute source</text>
+    <text x="180" y="55" font-size="14" fill="#bef0e4">Caller or IdP supplies an attribute</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="116" font-size="17" font-weight="700">STS issuance</text>
+    <text x="180" y="137" font-size="14" fill="#bef0e4">Trust policy evaluates the session request</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="198" font-size="17" font-weight="700">Resource API call</text>
+    <text x="180" y="219" font-size="14" fill="#bef0e4">Applicable policies evaluate the request</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#173b3e" stroke="#6cab9f"/>
+    <text x="180" y="280" font-size="17" font-weight="700">Observed outcome</text>
+    <text x="180" y="301" font-size="14" fill="#bef0e4">Match the operation and result in the logs</text>
+  </g>
+</svg>

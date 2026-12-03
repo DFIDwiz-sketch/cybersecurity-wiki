@@ -127,3 +127,7 @@ Reviewed **2026-11-27**. Scope includes current AWS IAM, STS and CloudTrail docu
 - [AWS IAM Identity Center · Identity-enhanced roles](https://docs.aws.amazon.com/singlesignon/latest/userguide/trustedidentitypropagation-identity-enhanced-iam-role-sessions.html)
 
 [Previous · IAM roles and CloudTrail]({{ '/wiki/aws-iam-role-evidence/' | relative_url }}) · [Next · Verify CloudTrail delivery and coverage]({{ '/wiki/cloudtrail-log-integrity/' | relative_url }}) · [Apply the evidence to AWS KMS]({{ '/wiki/aws-kms-evidence/' | relative_url }})
+
+## Follow session tags through a role chain
+
+[AWS STS session tags and ABAC evidence]({{ '/wiki/aws-sts-session-tags-evidence/' | relative_url }}) explains how to trace the attribute source, tagged issuance and resource access.
