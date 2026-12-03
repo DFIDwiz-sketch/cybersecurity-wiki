@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="305" viewBox="0 0 360 305" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Orderly TCP half-close</title><desc id="desc">The client sends request data and FIN. The server acknowledges it and can still send a response. The server later sends its own FIN and the client acknowledges it.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9dccce"/></marker></defs>
+<rect x="1" y="1" width="358" height="303" rx="12" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce"><rect x="12" y="16" width="113" height="36" rx="7"/><rect x="235" y="16" width="113" height="36" rx="7"/></g>
+<path d="M68 52V260M292 52V260" stroke="#6f969b" stroke-dasharray="3 4" fill="none"/>
+<g stroke="#9dccce" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M70 87H290"/><path d="M290 124H70"/><path d="M290 165H70"/><path d="M290 206H70"/><path d="M70 244H290"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f0fbfa" font-size="13">
+<text x="68" y="39" font-size="15" font-weight="700">Client</text><text x="292" y="39" font-size="15" font-weight="700">Server</text>
+<text x="180" y="78">Request data, then FIN</text><text x="180" y="115">ACK of first FIN</text>
+<text x="180" y="156" fill="#aaf2cf" font-weight="700">Response after reading EOF</text>
+<text x="180" y="197">Server FIN</text><text x="180" y="235">ACK of second FIN</text>
+<text x="180" y="283" font-size="12">The two sending directions close separately.</text>
+</g>
+</svg>

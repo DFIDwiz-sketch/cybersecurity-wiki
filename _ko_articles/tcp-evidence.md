@@ -107,3 +107,7 @@ python3 tcp-evidence.py
 ## 수신 측 흐름 제어 조사하기
 
 [TCP 수신 윈도와 Zero Window 프로브]({{ '/ko/wiki/tcp-receive-window-evidence/' | relative_url }})에서 어느 쪽이 전송을 제한했는지 확인하고 패킷 손실과 구분하세요.
+
+## TCP 반쪽 종료 추적
+
+[FIN, EOF, 재설정을 방향별로 추적]({{ '/ko/wiki/tcp-half-close-evidence/' | relative_url }})해 클라이언트의 첫 FIN 이후에도 서버가 응답할 수 있는 이유를 확인하세요.

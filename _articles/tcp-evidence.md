@@ -107,3 +107,7 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 ## Investigate receiver backpressure
 
 [Read TCP receive windows and zero-window probes]({{ '/wiki/tcp-receive-window-evidence/' | relative_url }}) to identify the limiting endpoint and distinguish receiver flow control from loss.
+
+## Follow a TCP half-close
+
+[Trace FIN, EOF and reset by direction]({{ '/wiki/tcp-half-close-evidence/' | relative_url }}) to see how a server can send a response after the client's first FIN.
