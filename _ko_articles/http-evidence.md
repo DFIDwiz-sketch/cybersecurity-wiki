@@ -136,3 +136,7 @@ PASS와 일곱 사례 출력이 예상 결과입니다. 파일 오류가 나면 
 ## HTTP 리디렉션 재구성
 
 [리디렉션 이후 메서드와 본문 추적]({{ '/ko/wiki/http-redirect-evidence/' | relative_url }}). 첫 응답과 클라이언트의 다음 요청, 목적지 로그를 대조합니다.
+
+## HTTP 중간 응답 읽기
+
+[100 Continue와 103 Early Hints]({{ '/ko/wiki/http-interim-response-evidence/' | relative_url }})에서 루프백 사례 다섯 건으로 본문 전송과 최종 상태를 구분합니다.

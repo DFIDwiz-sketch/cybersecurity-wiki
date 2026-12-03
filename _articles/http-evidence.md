@@ -136,3 +136,7 @@ Use [HTTP Range Requests and Partial Download Evidence]({{ '/wiki/http-range-evi
 ## Reconstruct an HTTP redirect
 
 [Follow the method and body after a redirect]({{ '/wiki/http-redirect-evidence/' | relative_url }}). Compare the first response with the client’s next request and the destination log.
+
+## Read interim responses
+
+[100 Continue and 103 Early Hints]({{ '/wiki/http-interim-response-evidence/' | relative_url }}) traces request-body transfer and final outcomes with five loopback controls.
