@@ -332,3 +332,7 @@ PID 재사용과 부모 GUID 연결을 설명하고 필터로 제외될 활동 �
 ## 내장형 Sysmon 전환 검증
 
 Windows 선택적 기능을 도입한다면 [내장형 Sysmon 전환]({{ '/ko/wiki/sysmon-built-in-migration-evidence/' | relative_url }})에서 표시 언어가 달라져도 필드 값을 비교하는 방법을 확인하세요.
+
+## 이름 있는 파이프 조사하기
+
+[Sysmon 17과 18을 함께 읽기]({{ '/ko/wiki/windows-named-pipe-evidence/' | relative_url }})에서 생성 후보, 연결 기록과 SMB 접근 단서를 구분합니다.

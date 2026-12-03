@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 254" width="340" height="254" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">이름 있는 파이프의 관측 흐름</title>
+  <desc id="desc">서버가 인스턴스를 만들고 클라이언트가 그중 하나에 연결합니다. 분석가는 호스트와 시각, 프로세스 문맥을 대조해 후보를 찾습니다.</desc>
+  <rect width="340" height="254" rx="12" fill="#f7f9fc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+    <rect x="13" y="12" width="314" height="62" rx="10" fill="#eaf1fd" stroke="#244b85"/>
+    <text x="170" y="37" font-weight="700">서버가 인스턴스를 생성</text>
+    <text x="170" y="58">Sysmon 17에 생성 기록</text>
+    <path d="M170 77v12m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+    <rect x="13" y="92" width="314" height="62" rx="10" fill="#eaf7f0" stroke="#175740"/>
+    <text x="170" y="117" font-weight="700">클라이언트가 인스턴스에 연결</text>
+    <text x="170" y="138">Sysmon 18에 연결 기록</text>
+    <path d="M170 157v12m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+    <rect x="13" y="172" width="314" height="62" rx="10" fill="#f8f0de" stroke="#79501b"/>
+    <text x="170" y="197" font-weight="700">분석가가 두 관측을 대조</text>
+    <text x="170" y="218">호스트, 이름, 프로세스 문맥 확인</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+case,record,host,boot,utc,event_id,pipe,process_guid,image
+normal,N17,ws-01,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-print,PrintStatus.exe
+normal,N18,ws-01,boot-a,2026-11-30T08:01:00+00:00,18,\exampleprint.status,g-ui,Notify.exe
+multiple-instances,M17a,ws-01,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-print,PrintStatus.exe
+multiple-instances,M17b,ws-01,boot-a,2026-11-30T08:00:01+00:00,17,\ExamplePrint.Status,g-print,PrintStatus.exe
+multiple-instances,M18,ws-01,boot-a,2026-11-30T08:00:02+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe
+ended,E17a,ws-01,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-old,PrintStatus.exe
+ended,E05,ws-01,boot-a,2026-11-30T08:00:01+00:00,5,,g-old,PrintStatus.exe
+ended,E17b,ws-01,boot-a,2026-11-30T08:00:02+00:00,17,\ExamplePrint.Status,g-new,PrintStatus.exe
+ended,E18,ws-01,boot-a,2026-11-30T08:00:03+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe
+other-host,H17,ws-02,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-other,PrintStatus.exe
+other-host,H18,ws-01,boot-a,2026-11-30T08:00:01+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe
+other-boot,B17,ws-01,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-print,PrintStatus.exe
+other-boot,B18,ws-01,boot-b,2026-11-30T08:02:00+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe
+connection-only,C18,ws-01,boot-a,2026-11-30T08:01:00+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe
+same-timestamp,T17,ws-01,boot-a,2026-11-30T08:00:00+00:00,17,\ExamplePrint.Status,g-print,PrintStatus.exe
+same-timestamp,T18,ws-01,boot-a,2026-11-30T08:00:00+00:00,18,\ExamplePrint.Status,g-ui,Notify.exe

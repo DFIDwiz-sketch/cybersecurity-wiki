@@ -332,3 +332,7 @@ Use [Windows Mark of the Web evidence]({{ '/wiki/windows-motw-evidence/' | relat
 ## Verify a built-in Sysmon migration
 
 If your estate is adopting the Windows optional feature, [built-in Sysmon migration evidence]({{ '/wiki/sysmon-built-in-migration-evidence/' | relative_url }}) shows how to check field parity despite localized messages.
+
+## Investigate named pipe activity
+
+[Read Sysmon 17 and 18 together]({{ '/wiki/windows-named-pipe-evidence/' | relative_url }}) to distinguish creation candidates, connection records and possible SMB access.
