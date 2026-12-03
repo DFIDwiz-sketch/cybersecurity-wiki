@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="258" viewBox="0 0 360 258" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">그룹 정책 루프백의 사용자 설정 출처</title><desc id="desc">일반은 사용자 목록, 병합은 사용자 목록 뒤에 컴퓨터 범위의 사용자 설정, 바꾸기는 컴퓨터 범위의 사용자 설정만 사용합니다.</desc>
+<rect x="1" y="1" width="358" height="256" rx="13" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce">
+<rect x="13" y="52" width="334" height="45" rx="7"/>
+<rect x="13" y="105" width="334" height="45" rx="7"/>
+<rect x="13" y="158" width="334" height="45" rx="7"/>
+</g>
+<g stroke="#6d969c"><path d="M123 56V93M123 109V146M123 162V199"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f0fbfa">
+<text x="68" y="35" font-size="13" font-weight="700">유효 모드</text>
+<text x="234" y="35" font-size="13" font-weight="700">사용자 설정 처리 순서</text>
+<text x="68" y="80" font-size="15" font-weight="700">일반</text>
+<text x="235" y="80" font-size="14">사용자 목록</text>
+<text x="68" y="133" font-size="15" font-weight="700">병합</text>
+<text x="235" y="133" font-size="14" fill="#aaf2cf">사용자 목록 → 컴퓨터 목록</text>
+<text x="68" y="186" font-size="15" font-weight="700">바꾸기</text>
+<text x="235" y="186" font-size="14">컴퓨터 목록</text>
+<text x="180" y="231" font-size="12">컴퓨터 목록의 사용자 구성 값을 사용합니다.</text>
+</g>
+</svg>

@@ -117,3 +117,7 @@ Next · [AD Group Membership Evidence]({{ '/wiki/ad-group-membership-evidence/' 
 ## Investigate replicated attribute changes
 
 Use [Active Directory replication evidence]({{ '/wiki/ad-replication-change-evidence/' | relative_url }}) to compare an originating change, the observed state of each replica, and the scope of Security event 5136.
+
+## Trace Group Policy loopback
+
+[Prove which user policy won]({{ '/wiki/gpo-loopback-evidence/' | relative_url }}) when a shared computer supplies the user's settings through Merge or Replace.

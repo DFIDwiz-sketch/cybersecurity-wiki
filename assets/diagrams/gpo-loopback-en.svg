@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="258" viewBox="0 0 360 258" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">User policy sources under Group Policy loopback</title><desc id="desc">Normal uses the user list. Merge uses the user list then the computer-derived user list. Replace uses only the computer-derived user list.</desc>
+<rect x="1" y="1" width="358" height="256" rx="13" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce">
+<rect x="13" y="52" width="334" height="45" rx="7"/>
+<rect x="13" y="105" width="334" height="45" rx="7"/>
+<rect x="13" y="158" width="334" height="45" rx="7"/>
+</g>
+<g stroke="#6d969c"><path d="M123 56V93M123 109V146M123 162V199"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f0fbfa">
+<text x="68" y="35" font-size="13" font-weight="700">Effective mode</text>
+<text x="234" y="35" font-size="13" font-weight="700">User settings processing order</text>
+<text x="68" y="80" font-size="15" font-weight="700">Normal</text>
+<text x="235" y="80" font-size="14">User list</text>
+<text x="68" y="133" font-size="15" font-weight="700">Merge</text>
+<text x="235" y="133" font-size="14" fill="#aaf2cf">User list → computer list</text>
+<text x="68" y="186" font-size="15" font-weight="700">Replace</text>
+<text x="235" y="186" font-size="14">Computer list</text>
+<text x="180" y="231" font-size="12">The computer list contributes User Configuration.</text>
+</g>
+</svg>

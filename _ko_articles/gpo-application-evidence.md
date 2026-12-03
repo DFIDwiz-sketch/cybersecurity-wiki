@@ -117,3 +117,7 @@ python3 gpo-evidence-review.py
 ## DC별 속성 변경과 복제 확인
 
 [Active Directory 복제 조사]({{ '/ko/wiki/ad-replication-change-evidence/' | relative_url }})에서 단일값 속성의 원본 변경, DC별 상태, Security 5136의 해석 범위를 비교하세요.
+
+## 그룹 정책 루프백 추적
+
+공용 PC에서 병합 또는 바꾸기를 쓴다면 [최종 사용자 설정의 출처 찾기]({{ '/ko/wiki/gpo-loopback-evidence/' | relative_url }})로 이어서 보세요.
