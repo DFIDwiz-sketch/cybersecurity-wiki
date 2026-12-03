@@ -1,0 +1,8 @@
+case,observation,source,capture_ref,dmarc
+normal,A,mx.receiver.test,cap-01,pass
+external,C,relay.other.test,cap-03,pass
+misattributed,D1,relay.other.test,cap-04,pass
+misattributed,D2,mx.receiver.test,cap-04,fail
+wrong-capture,F,mx.receiver.test,cap-other,pass
+multiple-local,G1,mx.receiver.test,cap-07,pass
+multiple-local,G2,mx.receiver.test,cap-07,fail

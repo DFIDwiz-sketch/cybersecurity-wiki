@@ -87,6 +87,8 @@ The first token in Authentication-Results, before the semicolon, identifies the 
 
 Each receiving hop normally prepends Received, putting recent hops at the top. Start with the first receiving system your organization controls. Read the connecting IP, UTC time and queue ID there. Earlier claims outside that boundary need corroboration.
 
+For a step-by-step exercise in matching each result to independent gateway evidence, see [Verify who wrote Authentication-Results]({{ '/wiki/mail-authentication-results-evidence/' | relative_url }}).
+
 ## 6. Read three synthetic raw headers
 
 Open each download as text. The files are **illustrative excerpts with prewritten results** and carry no live DKIM signature or real delivery. For the exercise, assume your trace confirms mx.receiver.test as your authorized receiving service.

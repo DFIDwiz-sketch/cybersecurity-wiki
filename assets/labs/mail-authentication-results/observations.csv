@@ -1,0 +1,11 @@
+case,observation,field,authserv_id,capture_ref,dmarc
+normal,A,Authentication-Results,mx.receiver.test,cap-01,pass
+duplicate,B1,Authentication-Results,mx.receiver.test,cap-02,pass
+duplicate,B2,Authentication-Results,mx.receiver.test,cap-02,fail
+external,C,Authentication-Results,relay.other.test,cap-03,pass
+misattributed,D1,Authentication-Results,mx.receiver.test,cap-04,pass
+misattributed,D2,Authentication-Results,mx.receiver.test,cap-04,fail
+arc-only,E,ARC-Authentication-Results,relay.other.test,cap-05,pass
+wrong-capture,F,Authentication-Results,mx.receiver.test,cap-06,pass
+multiple-local,G1,Authentication-Results,mx.receiver.test,cap-07,pass
+multiple-local,G2,Authentication-Results,mx.receiver.test,cap-07,fail

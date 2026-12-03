@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 338" width="360" height="338" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">From inbound mail to a confirmed report</title>
+  <desc id="desc">The receiving gateway applies its boundary policy, writes its result, and records the transaction. The analyst joins the report with trusted evidence.</desc>
+  <rect width="360" height="338" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+  <rect x="14" y="12" width="332" height="62" rx="9" fill="#e9f0fc" stroke="#244b85"/>
+  <text x="180" y="36" font-weight="700">Inbound message</text>
+  <text x="180" y="58">May carry earlier reports</text>
+  <path d="M180 76v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="96" width="332" height="62" rx="9" fill="#e9f6f0" stroke="#175740"/>
+  <text x="180" y="120" font-weight="700">Receiving trust boundary</text>
+  <text x="180" y="142">Check the route and apply header policy</text>
+  <path d="M180 160v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="180" width="332" height="62" rx="9" fill="#e9f6f0" stroke="#175740"/>
+  <text x="180" y="204" font-weight="700">Gateway evaluates this hop</text>
+  <text x="180" y="226">Writes a result and records handling</text>
+  <path d="M180 244v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="264" width="332" height="62" rx="9" fill="#fcf0dd" stroke="#79501b"/>
+  <text x="180" y="288" font-weight="700">Analyst correlates evidence</text>
+  <text x="180" y="310">Matches source, message and evaluation</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 338" width="360" height="338" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">외부 메일에서 출처 확인까지</title>
+  <desc id="desc">수신 게이트웨이는 경계 정책을 적용하고 자체 검사 결과와 처리 기록을 남깁니다. 분석가는 결과를 신뢰할 수 있는 기록과 대조합니다.</desc>
+  <rect width="360" height="338" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+  <rect x="14" y="12" width="332" height="62" rx="9" fill="#e9f0fc" stroke="#244b85"/>
+  <text x="180" y="36" font-weight="700">외부에서 들어온 메일</text>
+  <text x="180" y="58">앞선 서버의 결과가 포함될 수 있음</text>
+  <path d="M180 76v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="96" width="332" height="62" rx="9" fill="#e9f6f0" stroke="#175740"/>
+  <text x="180" y="120" font-weight="700">조직의 수신 경계</text>
+  <text x="180" y="142">전달 경로 확인 및 헤더 정책 적용</text>
+  <path d="M180 160v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="180" width="332" height="62" rx="9" fill="#e9f6f0" stroke="#175740"/>
+  <text x="180" y="204" font-weight="700">게이트웨이의 자체 검사</text>
+  <text x="180" y="226">현 구간의 인증 결과와 처리 기록 작성</text>
+  <path d="M180 244v15m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+  <rect x="14" y="264" width="332" height="62" rx="9" fill="#fcf0dd" stroke="#79501b"/>
+  <text x="180" y="288" font-weight="700">분석가의 증거 대조</text>
+  <text x="180" y="310">작성 주체, 메시지, 검사 결과 확인</text>
+  </g>
+</svg>
