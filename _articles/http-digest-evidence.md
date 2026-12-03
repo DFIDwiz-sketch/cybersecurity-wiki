@@ -99,3 +99,7 @@ Reviewed 2026-11-26. RFC 9530 is the standards-track reference for the digest fi
 - Signature coverage and gzip behavior. [RFC 9421, February 2024](https://www.rfc-editor.org/rfc/rfc9421.html#section-7.2.8) · [Python gzip documentation](https://docs.python.org/3/library/gzip.html)
 
 [Previous · HTTP range evidence]({{ '/wiki/http-range-evidence/' | relative_url }}) · [Next · HTTP cache evidence]({{ '/wiki/http-cache-evidence/' | relative_url }})
+
+## Verify an HTTP message signature
+
+[Check coverage, content and freshness]({{ '/wiki/http-message-signature-evidence/' | relative_url }}) to see how a signed digest field is tied to the bytes received by an API.

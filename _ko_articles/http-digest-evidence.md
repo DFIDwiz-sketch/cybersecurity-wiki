@@ -99,3 +99,7 @@ python3 http-digest-evidence.py --negative-control
 - 메시지 서명 범위와 gzip. [RFC 9421, 2024년 2월](https://www.rfc-editor.org/rfc/rfc9421.html#section-7.2.8) · [Python gzip 문서](https://docs.python.org/3/library/gzip.html)
 
 [이전 · HTTP 범위 요청 조사]({{ '/ko/wiki/http-range-evidence/' | relative_url }}) · [다음 · HTTP 캐시 조사]({{ '/ko/wiki/http-cache-evidence/' | relative_url }})
+
+## HTTP 메시지 서명 검증
+
+[서명 범위, 본문, 유효 시간 검증]({{ '/ko/wiki/http-message-signature-evidence/' | relative_url }})에서 서명된 다이제스트와 API가 수신한 바이트를 연결하는 방법을 확인합니다.
