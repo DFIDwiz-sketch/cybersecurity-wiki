@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="320" viewBox="0 0 360 320" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">감사 범위 확인에 필요한 증거</title>
+  <desc id="description">승인된 기준선, 정책 조회 결과, 4719를 대조한 뒤 원본 이벤트가 수집기에 도착했는지 확인합니다.</desc>
+  <rect width="360" height="320" rx="16" fill="#0a192b"/>
+  <g stroke="#88c8fb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 72v12m-4-4 4 4 4-4"/>
+    <path d="M180 152v12m-4-4 4 4 4-4"/>
+    <path d="M180 232v12m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f2f7ff">
+  <rect x="16" y="8" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="32" font-size="17" font-weight="700">승인된 기준선</text>
+  <text x="180" y="53" font-size="13" fill="#c5dbf5">기대하는 성공·실패 감사 설정</text>
+  <rect x="16" y="88" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="112" font-size="17" font-weight="700">실제 정책과 4719</text>
+  <text x="180" y="133" font-size="13" fill="#c5dbf5">조회 시점의 설정과 기록된 변경</text>
+  <rect x="16" y="168" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="192" font-size="17" font-weight="700">원본 Security 로그</text>
+  <text x="180" y="213" font-size="13" fill="#c5dbf5">정상 테스트 이벤트가 생성됐는지 확인</text>
+  <rect x="16" y="248" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="272" font-size="17" font-weight="700">수집기와 SIEM</text>
+  <text x="180" y="293" font-size="13" fill="#c5dbf5">같은 원본 레코드가 도착했는지 확인</text>
+  </g>
+</svg>

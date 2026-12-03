@@ -121,3 +121,7 @@ python3 windows-log-continuity-review.py windows-log-continuity-cases.json --che
 - [Windows 이벤트 전달](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/use-windows-event-forwarding-to-assist-in-intrusion-detection). Windows 호스트와 수집기 동작, System 104, 원본 덮어쓰기.
 - [EventRecordID](https://learn.microsoft.com/en-us/windows/win32/wes/eventschema-eventrecordid-systempropertiestype-element)와 [.NET Framework EventLogMode](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.eventing.reader.eventlogmode?view=netframework-4.8.1). 레코드 스키마와 보존 모드.
 - Windows PowerShell 5.1 [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-5.1)와 지원 Windows 클라이언트·서버의 [auditpol get](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-get).
+
+## 감사 정책 변경 더 살펴보기
+
+[이벤트 4719와 감사 범위]({{ '/ko/wiki/windows-audit-policy-change-evidence/' | relative_url }})에서 변경 내역을 읽고 원본과 수집기에서 감사가 복구됐는지 확인합니다.

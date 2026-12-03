@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="320" viewBox="0 0 360 320" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Audit coverage evidence</title>
+  <desc id="description">Compare the approved baseline, the effective snapshot and 4719. Trace a known event from the source to the collector.</desc>
+  <rect width="360" height="320" rx="16" fill="#0a192b"/>
+  <g stroke="#88c8fb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 72v12m-4-4 4 4 4-4"/>
+    <path d="M180 152v12m-4-4 4 4 4-4"/>
+    <path d="M180 232v12m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f2f7ff">
+  <rect x="16" y="8" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="32" font-size="17" font-weight="700">Approved baseline</text>
+  <text x="180" y="53" font-size="13" fill="#c5dbf5">Expected Success and Failure settings</text>
+  <rect x="16" y="88" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="112" font-size="17" font-weight="700">Effective policy and 4719</text>
+  <text x="180" y="133" font-size="13" fill="#c5dbf5">Snapshot at query time and recorded delta</text>
+  <rect x="16" y="168" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="192" font-size="17" font-weight="700">Source Security log</text>
+  <text x="180" y="213" font-size="13" fill="#c5dbf5">Confirm the known probe event</text>
+  <rect x="16" y="248" width="328" height="62" rx="12" fill="#152a43" stroke="#6c93c1"/>
+  <text x="180" y="272" font-size="17" font-weight="700">Collector and SIEM</text>
+  <text x="180" y="293" font-size="13" fill="#c5dbf5">Match the original source record</text>
+  </g>
+</svg>

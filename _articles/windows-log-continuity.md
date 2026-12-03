@@ -121,3 +121,7 @@ Reviewed 2026-11-21. The event references describe Microsoft event schemas docum
 - [Windows Event Forwarding](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/use-windows-event-forwarding-to-assist-in-intrusion-detection), Windows host and collector behavior, including System 104 and source overwrites.
 - [EventRecordID](https://learn.microsoft.com/en-us/windows/win32/wes/eventschema-eventrecordid-systempropertiestype-element) and [.NET Framework EventLogMode](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.eventing.reader.eventlogmode?view=netframework-4.8.1), record schema and retention modes.
 - [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-5.1) for Windows PowerShell 5.1 and [auditpol get](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-get) for supported Windows client and server releases.
+
+## Follow an audit policy change
+
+[Event 4719 and audit coverage]({{ '/wiki/windows-audit-policy-change-evidence/' | relative_url }}) shows how to read a change and confirm restored coverage at the source and collector.
