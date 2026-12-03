@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Equal event counts, different distinct counts</title><desc id="desc">Both examples have three events. Repeated denials for one principal produce one distinct value. Denials for three principals produce three distinct values.</desc>
+<rect x="1" y="1" width="358" height="288" rx="12" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce"><rect x="15" y="17" width="330" height="115" rx="10"/><rect x="15" y="151" width="330" height="115" rx="10"/></g>
+<g font-family="system-ui,sans-serif" fill="#f0fbfa" text-anchor="middle">
+<text x="180" y="43" font-size="16" font-weight="700">One repeated account</text>
+<text x="180" y="75" font-size="15">A　 ·　 A　 ·　 A</text>
+<text x="103" y="108" font-size="13">Events 3</text>
+<text x="252" y="108" font-size="13" fill="#aaf2cf">Distinct accounts 1</text>
+<text x="180" y="177" font-size="16" font-weight="700">Three different accounts</text>
+<text x="180" y="209" font-size="15">A　 ·　 B　 ·　 C</text>
+<text x="103" y="242" font-size="13">Events 3</text>
+<text x="252" y="242" font-size="13" fill="#aaf2cf">Distinct accounts 3</text>
+</g>
+</svg>

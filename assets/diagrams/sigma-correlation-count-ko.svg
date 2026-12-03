@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">같은 이벤트 수, 다른 고유 계정 수</title><desc id="desc">두 그룹 모두 이벤트 3건입니다. 한 계정의 반복은 고유 값 하나, 서로 다른 세 계정의 실패는 고유 값 셋입니다.</desc>
+<rect x="1" y="1" width="358" height="288" rx="12" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce"><rect x="15" y="17" width="330" height="115" rx="10"/><rect x="15" y="151" width="330" height="115" rx="10"/></g>
+<g font-family="system-ui,sans-serif" fill="#f0fbfa" text-anchor="middle">
+<text x="180" y="43" font-size="16" font-weight="700">한 계정 반복</text>
+<text x="180" y="75" font-size="15">A　 ·　 A　 ·　 A</text>
+<text x="103" y="108" font-size="13">이벤트 3</text>
+<text x="252" y="108" font-size="13" fill="#aaf2cf">고유 계정 1</text>
+<text x="180" y="177" font-size="16" font-weight="700">서로 다른 계정</text>
+<text x="180" y="209" font-size="15">A　 ·　 B　 ·　 C</text>
+<text x="103" y="242" font-size="13">이벤트 3</text>
+<text x="252" y="242" font-size="13" fill="#aaf2cf">고유 계정 3</text>
+</g>
+</svg>

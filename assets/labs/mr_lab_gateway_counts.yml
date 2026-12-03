@@ -1,0 +1,42 @@
+title: Lab Gateway Denied Sign-In
+id: bd1f45ea-bb82-4d27-837b-7783393ef0af
+status: experimental
+description: Selects synthetic, normalized denial records from the lab gateway.
+logsource:
+    product: example_identity_gateway
+    service: sign_in
+detection:
+    selection:
+        Outcome: denied
+    condition: selection
+---
+title: Lab Gateway Denial Event Count
+id: fd57f4b7-2f4d-434a-be9d-93eddb9bec36
+status: experimental
+description: Illustrates repeated denied events within a single tenant and source address.
+correlation:
+    type: event_count
+    rules:
+        - bd1f45ea-bb82-4d27-837b-7783393ef0af
+    group-by:
+        - TenantId
+        - SourceAddress
+    timespan: 5m
+    condition:
+        gte: 3
+---
+title: Lab Gateway Distinct Denied Account Count
+id: 449d3c78-3d95-4d16-b033-7d18ab012f71
+status: experimental
+description: Illustrates denied activity across distinct principal IDs in the same group.
+correlation:
+    type: value_count
+    rules:
+        - bd1f45ea-bb82-4d27-837b-7783393ef0af
+    group-by:
+        - TenantId
+        - SourceAddress
+    timespan: 5m
+    condition:
+        field: PrincipalId
+        gte: 3

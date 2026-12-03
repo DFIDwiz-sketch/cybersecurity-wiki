@@ -119,3 +119,7 @@ Reviewed 20 November 2026. Verify dashboards and scheduled searches against the 
 Use [Endpoint Isolation Evidence]({{ '/wiki/endpoint-isolation-evidence/' | relative_url }}) to compare the product's completion report with what the network actually observed.
 
 Compare raw, model and summary counts when a detection returns zero in [Splunk data model coverage]({{ '/wiki/splunk-data-model-coverage/' | relative_url }}).
+
+## Verify a Sigma correlation count
+
+[Count events and distinct accounts]({{ '/wiki/sigma-correlation-count-evidence/' | relative_url }}) to test grouping, time boundaries, duplicate ingestion and missing fields before evaluating a translated rule.
