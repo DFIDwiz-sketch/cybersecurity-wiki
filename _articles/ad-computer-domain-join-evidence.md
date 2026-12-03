@@ -129,3 +129,7 @@ Reviewed **2026-11-27** for supported Windows domain members and Windows Server 
 - [Microsoft Learn · Test-ComputerSecureChannel](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-computersecurechannel)
 
 [Previous · Active Directory fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · AD replication evidence]({{ '/wiki/ad-replication-change-evidence/' | relative_url }}) · [Compare group change and access evidence]({{ '/wiki/ad-group-membership-evidence/' | relative_url }})
+
+## Investigate trust after domain join
+
+[Active Directory secure channel evidence]({{ '/wiki/ad-secure-channel-evidence/' | relative_url }}) follows DC discovery, machine authentication and changes to the computer account.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">도메인 멤버의 보안 채널 검사</title>
+  <desc id="desc">DC 탐색, 연결 가능 여부 및 Netlogon 장치 인증 결과를 확인합니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#102329"/>
+  <g fill="none" stroke="#8edaca" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#eefaf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="34" font-size="17" font-weight="700">컨트롤러 탐색</text>
+    <text x="180" y="55" font-size="14" fill="#c7efe7">DNS, 사이트와 선택한 DC 확인</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="116" font-size="17" font-weight="700">선택한 DC에 연결</text>
+    <text x="180" y="137" font-size="14" fill="#c7efe7">영향을 받은 단말의 경로 확인</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="198" font-size="17" font-weight="700">장치 인증</text>
+    <text x="180" y="219" font-size="14" fill="#c7efe7">Netlogon이 컴퓨터 계정 사용</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="280" font-size="17" font-weight="700">결과 기록</text>
+    <text x="180" y="301" font-size="14" fill="#c7efe7">시각, 단말과 컨트롤러를 함께 보존</text>
+  </g>
+</svg>

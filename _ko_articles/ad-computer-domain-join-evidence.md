@@ -129,3 +129,7 @@ for name, result in actual.items():
 - [Microsoft Learn · Test-ComputerSecureChannel](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-computersecurechannel)
 
 [이전 · Active Directory 완전 입문]({{ '/ko/wiki/active-directory-fundamentals/' | relative_url }}) · [다음 · AD 복제 증거]({{ '/ko/wiki/ad-replication-change-evidence/' | relative_url }}) · [그룹 변경과 접근 증거 비교]({{ '/ko/wiki/ad-group-membership-evidence/' | relative_url }})
+
+## 도메인 가입 이후 신뢰 오류 조사하기
+
+[Active Directory 보안 채널과 Netlogon 오류]({{ '/ko/wiki/ad-secure-channel-evidence/' | relative_url }})에서 DC 탐색, 장치 인증, 컴퓨터 계정 변경을 대조합니다.
