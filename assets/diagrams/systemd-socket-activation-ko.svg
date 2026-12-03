@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="252" viewBox="0 0 360 252" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">systemd 스트림 소켓 활성화</title><desc id="desc">관리자가 수신 소켓을 보유합니다. Accept=no는 수신 소켓을 서비스에 전달합니다. Accept=yes는 수락한 연결 소켓을 인스턴스에 전달합니다.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9dccce"/></marker></defs>
+<rect x="1" y="1" width="358" height="250" rx="13" fill="#14232d" stroke="#66848b"/>
+<g fill="#213946" stroke="#9dccce">
+<rect x="77" y="18" width="206" height="59" rx="8"/>
+<rect x="11" y="154" width="161" height="73" rx="8"/>
+<rect x="188" y="154" width="161" height="73" rx="8"/>
+</g>
+<g fill="none" stroke="#9dccce" stroke-width="2">
+<path d="M180 77V102H91V149" marker-end="url(#arrow)"/>
+<path d="M180 102H269V149" marker-end="url(#arrow)"/>
+</g>
+<g text-anchor="middle" font-family="system-ui,sans-serif" fill="#f0fbfa">
+<text x="180" y="42" font-size="15" font-weight="700">관리자가 리스너 보유</text>
+<text x="180" y="62" font-size="13">클라이언트 연결 도착</text>
+<text x="91" y="177" font-size="14" font-weight="700" fill="#aaf2cf">Accept=no</text>
+<text x="91" y="196" font-size="12">수신 FD를 넘김</text>
+<text x="91" y="213" font-size="12">서비스가 연결 수락</text>
+<text x="269" y="177" font-size="14" font-weight="700" fill="#aaf2cf">Accept=yes</text>
+<text x="269" y="196" font-size="12">연결 FD를 넘김</text>
+<text x="269" y="213" font-size="12">인스턴스가 요청 처리</text>
+</g>
+</svg>

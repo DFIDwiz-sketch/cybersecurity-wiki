@@ -94,3 +94,7 @@ python3 linux-socket-scope-lab.py
 ## 선언된 의존성과 실제 매핑 비교하기
 
 [Linux ELF와 런타임 조사]({{ '/ko/wiki/linux-elf-runtime-evidence/' | relative_url }})에서 ELF에 선언된 의존성과 실행 중인 프로세스의 매핑을 구분합니다.
+
+## systemd 소켓 활성화 조사
+
+서비스가 시작되기 전부터 수신 소켓이 열려 있다면 [리스너와 워커를 따로 추적]({{ '/ko/wiki/systemd-socket-activation-evidence/' | relative_url }})해 보세요.

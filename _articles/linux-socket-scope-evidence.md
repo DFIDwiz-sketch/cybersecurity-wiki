@@ -94,3 +94,7 @@ Reviewed 2026-11-22. The Linux man-pages and kernel documentation describe the i
 ## Compare declared and mapped libraries
 
 [Linux ELF Runtime Evidence]({{ '/wiki/linux-elf-runtime-evidence/' | relative_url }}) shows how to separate static ELF declarations from live process mappings.
+
+## Follow a systemd socket activation
+
+[Trace the listener and the worker]({{ '/wiki/systemd-socket-activation-evidence/' | relative_url }}) when a socket is listening before its service starts.
