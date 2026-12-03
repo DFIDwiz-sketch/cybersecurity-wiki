@@ -103,3 +103,7 @@ When a router or firewall exports flow records, use [IPFIX export evidence]({{ '
 If a packet file was exported from Arkime, [Arkime PCAP export evidence]({{ '/wiki/arkime-pcap-export-evidence/' | relative_url }}) helps distinguish capture slicing from damage to the exported file.
 
 Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evidence]({{ '/wiki/tcp-sack-evidence/' | relative_url }}).
+
+## Check the bytes saved in each packet record
+
+[Packet capture snaplen evidence]({{ '/wiki/pcap-snaplen-evidence/' | relative_url }}) compares complete records, clipped frame bytes and a file ending inside a record.

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">일부 바이트만 저장된 패킷 레코드</title>
+  <desc id="desc">128바이트 프레임의 앞 64바이트만 저장하고 원래 길이 128을 기록합니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#10232d"/>
+  <g font-family="system-ui,sans-serif" text-anchor="middle" fill="#eefaf7">
+    <text x="180" y="43" font-size="18" font-weight="700">캡처 지점의 보고</text>
+    <rect x="24" y="62" width="312" height="40" rx="8" fill="#28505f" stroke="#85b9c7"/>
+    <text x="180" y="87" font-size="15">프레임 128바이트</text>
+    <path d="M180 113v37m-5-5 5 5 5-5" fill="none" stroke="#8de2c5" stroke-width="2"/>
+    <text x="180" y="183" font-size="18" font-weight="700">snaplen 64로 저장한 레코드</text>
+    <rect x="24" y="202" width="156" height="40" rx="7" fill="#276453" stroke="#88d9bd"/>
+    <rect x="180" y="202" width="156" height="40" rx="7" fill="none" stroke="#acc2cd" stroke-dasharray="5 4"/>
+    <text x="102" y="227" font-size="14">64바이트 저장</text>
+    <text x="258" y="227" font-size="14">64바이트 미저장</text>
+    <text x="180" y="290" font-size="15" fill="#c7efe7">캡처 길이 64 · 원래 길이 128</text>
+  </g>
+</svg>
