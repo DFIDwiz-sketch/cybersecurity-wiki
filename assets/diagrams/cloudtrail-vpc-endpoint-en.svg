@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">API request through a VPC endpoint</title><desc id="desc">The endpoint policy may deny the API request or allow it to proceed to the AWS service. The endpoint denial and service outcome are separate.</desc>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#abd6d5"/></marker></defs>
+<rect x="1" y="1" width="358" height="258" rx="13" fill="#14232d" stroke="#64868b"/>
+<g fill="#213946" stroke="#abd6d5">
+<rect x="85" y="16" width="190" height="39" rx="7"/>
+<rect x="85" y="78" width="190" height="58" rx="7"/>
+<rect x="12" y="173" width="156" height="67" rx="7"/>
+<rect x="192" y="173" width="156" height="67" rx="7"/>
+</g>
+<g stroke="#abd6d5" stroke-width="2" fill="none">
+<path d="M180 55V74" marker-end="url(#arr)"/>
+<path d="M180 136V153H90V169" marker-end="url(#arr)"/>
+<path d="M180 153H270V169" marker-end="url(#arr)"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f4fcfb" font-size="14">
+<text x="180" y="41" font-weight="700">Workload API request</text>
+<text x="180" y="102" font-weight="700">VPC endpoint</text>
+<text x="180" y="121">Endpoint policy</text>
+<text x="90" y="200" font-weight="700">Policy denial</text>
+<text x="90" y="220" fill="#ffd2b3" font-size="12">VpceAccessDenied</text>
+<text x="270" y="200" font-weight="700">Continue to service</text>
+<text x="270" y="220" fill="#a8efcc" font-size="12">Authorize and process</text>
+</g>
+</svg>

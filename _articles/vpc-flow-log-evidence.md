@@ -113,3 +113,7 @@ Next · [Zeek Connection Evidence]({{ '/wiki/zeek-conn-evidence/' | relative_url
 ## AWS security group investigation
 
 [AWS Security Group Evidence · From Rule Change to Traffic]({{ '/wiki/aws-security-group-evidence/' | relative_url }}) shows how to tie the API decision to ENI attachment and corroborate network activity.
+
+## AWS VPC endpoint policy investigation
+
+[Interpret CloudTrail VPC endpoint evidence]({{ '/wiki/cloudtrail-vpc-endpoint-evidence/' | relative_url }}) to distinguish a flow decision, an API denial at the endpoint, and the service outcome.

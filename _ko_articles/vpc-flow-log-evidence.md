@@ -113,3 +113,7 @@ CSV를 찾지 못하면 파일 이름과 저장 위치를 확인합니다. 이�
 ## AWS 보안 그룹 조사
 
 [AWS 보안 그룹 조사 · 규칙 변경부터 실제 통신까지]({{ '/ko/wiki/aws-security-group-evidence/' | relative_url }})에서 규칙 변경, ENI 연결, 실제 트래픽 증거를 대조하는 방법을 실습합니다.
+
+## AWS VPC 엔드포인트 정책 조사
+
+[CloudTrail VPC 엔드포인트 증거 읽기]({{ '/ko/wiki/cloudtrail-vpc-endpoint-evidence/' | relative_url }})에서 흐름 로그의 판단, 엔드포인트 정책에 따른 API 거부, 서비스 처리 결과를 구분합니다.
