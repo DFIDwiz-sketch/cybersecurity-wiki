@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">업스트림 장애 중 리졸버 캐시</title>
+  <desc id="desc">캐시가 만료되면 갱신합니다. 갱신이 실패하면 보관 기간 안의 만료 데이터를 제공할 수 있고 이후 갱신이 성공하면 새 데이터로 교체합니다.</desc>
+  <rect width="360" height="336" rx="14" fill="#102329"/>
+  <g fill="none" stroke="#8edaca" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#eefaf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="34" font-size="17" font-weight="700">권한 서버의 응답을 캐시</text>
+    <text x="180" y="55" font-size="14" fill="#c7efe7">일반 TTL 시작</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="116" font-size="17" font-weight="700">일반 TTL 만료</text>
+    <text x="180" y="137" font-size="14" fill="#c7efe7">리졸버에서 갱신 필요</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="198" font-size="17" font-weight="700">갱신 실패</text>
+    <text x="180" y="219" font-size="14" fill="#c7efe7">제공 가능한 만료 데이터를 짧은 TTL로 응답</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="280" font-size="17" font-weight="700">갱신 성공</text>
+    <text x="180" y="301" font-size="14" fill="#c7efe7">현재 응답을 캐시하고 반환</text>
+  </g>
+</svg>

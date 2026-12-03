@@ -119,3 +119,7 @@ python3 dns-negative-cache-review.py dns-negative-cache-cases.json --check
 ## 확장 DNS 오류로 필터링과 질의 거부 구분하기
 
 [확장 DNS 오류 조사]({{ '/ko/wiki/dns-extended-error-evidence/' | relative_url }})에서는 같은 응답 코드에 담긴 EDE를 비교하고 정책과 클라이언트 접근 제어를 각각 확인합니다.
+
+## DNS 만료 응답 조사하기
+
+[DNS Serve Stale]({{ '/ko/wiki/dns-serve-stale-evidence/' | relative_url }})에서 일반 TTL 만료, 임시 만료 응답, 업스트림 복구를 시간순으로 확인합니다.

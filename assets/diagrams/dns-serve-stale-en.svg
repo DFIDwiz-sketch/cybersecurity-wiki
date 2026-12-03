@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Resolver cache during an upstream outage</title>
+  <desc id="desc">A cached answer expires. When refresh fails, serve eligible stale data. A later successful refresh replaces the stale data.</desc>
+  <rect width="360" height="336" rx="14" fill="#102329"/>
+  <g fill="none" stroke="#8edaca" stroke-width="2" stroke-linejoin="round">
+    <path d="M180 73v14m-4-4 4 4 4-4"/>
+    <path d="M180 155v14m-4-4 4 4 4-4"/>
+    <path d="M180 237v14m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#eefaf7" text-anchor="middle">
+    <rect x="16" y="10" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="34" font-size="17" font-weight="700">Cache the authoritative answer</text>
+    <text x="180" y="55" font-size="14" fill="#c7efe7">Fresh TTL starts</text>
+    <rect x="16" y="92" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="116" font-size="17" font-weight="700">Fresh TTL expires</text>
+    <text x="180" y="137" font-size="14" fill="#c7efe7">Resolver needs a refresh</text>
+    <rect x="16" y="174" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="198" font-size="17" font-weight="700">Refresh fails</text>
+    <text x="180" y="219" font-size="14" fill="#c7efe7">Serve eligible stale data with a short TTL</text>
+    <rect x="16" y="256" width="328" height="60" rx="9" fill="#16393a" stroke="#71afa2"/>
+    <text x="180" y="280" font-size="17" font-weight="700">Refresh succeeds</text>
+    <text x="180" y="301" font-size="14" fill="#c7efe7">Cache and serve the current answer</text>
+  </g>
+</svg>

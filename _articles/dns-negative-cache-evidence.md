@@ -119,3 +119,7 @@ Reviewed 2026-11-21. The standards have different publication dates and scopes. 
 ## Distinguish filtering from request refusal with Extended DNS Errors
 
 [Extended DNS Errors evidence]({{ '/wiki/dns-extended-error-evidence/' | relative_url }}) compares optional EDE codes on the same response code and traces reported reasons to resolver policy or client access controls.
+
+## Investigate expired DNS answers
+
+[DNS Serve Stale]({{ '/wiki/dns-serve-stale-evidence/' | relative_url }}) follows ordinary TTL expiry, temporary stale responses and upstream recovery.
