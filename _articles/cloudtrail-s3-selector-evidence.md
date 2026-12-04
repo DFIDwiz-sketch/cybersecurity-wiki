@@ -106,3 +106,5 @@ Reviewed 2026-12-04 against the AWS CloudTrail documentation available on that d
 - Supported S3 data events and the announced December 2026 change. [Logging data events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html)
 - Selector fields, operators and trail replacement behavior. [AdvancedFieldSelector](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_AdvancedFieldSelector.html) · [PutEventSelectors](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_PutEventSelectors.html)
 - Read-only configuration and delivery checks. [Managing trails with the AWS CLI](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-additional-cli-commands.html) · [GetTrailStatus](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_GetTrailStatus.html) · [Log file examples](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-examples.html)
+
+[Trace which writer committed an S3 conditional update]({{ '/wiki/s3-conditional-write-evidence/' | relative_url }})

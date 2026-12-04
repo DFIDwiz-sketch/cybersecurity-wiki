@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="278" viewBox="0 0 350 278" role="img" aria-labelledby="title desc">
+  <title id="title">두 작업자의 조건부 쓰기</title>
+  <desc id="desc">두 작업자가 ETag A를 읽습니다. 먼저 적용된 쓰기는 C로 바꾸고, A를 보낸 다음 쓰기는 거절됩니다.</desc>
+  <rect width="350" height="278" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="322" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="175" y="41" fill="#fff" font-size="17" font-weight="700">두 작업자 A·B</text>
+    <text x="175" y="65" fill="#e1eef9" font-size="14">둘 다 현재 ETag A를 읽음</text>
+    <path d="M175 87 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="14" y="103" width="322" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="175" y="130" fill="#fff" font-size="17" font-weight="700">작업자 A · If-Match A</text>
+    <text x="175" y="154" fill="#e1eef9" font-size="14">200 · 현재 ETag는 C</text>
+    <path d="M175 176 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="14" y="192" width="322" height="70" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="175" y="219" fill="#fff" font-size="17" font-weight="700">작업자 B · If-Match A</text>
+    <text x="175" y="243" fill="#e1eef9" font-size="14">412 · 현재 ETag C 유지</text>
+  </g>
+</svg>

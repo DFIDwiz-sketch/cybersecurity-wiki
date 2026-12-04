@@ -97,3 +97,5 @@ Reviewed 2026-11-22. The S3 documentation covers general purpose bucket behavior
 - [AWS S3 · Access log format and operations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/LogFormat.html) · [Best-effort log delivery](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ServerLogs.html)
 
 [Follow event-hold release and the retain-until date for an S3 version]({{ '/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
+
+[Trace which writer committed an S3 conditional update]({{ '/wiki/s3-conditional-write-evidence/' | relative_url }})

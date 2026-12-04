@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="278" viewBox="0 0 350 278" role="img" aria-labelledby="title desc">
+  <title id="title">Two writers using conditional updates</title>
+  <desc id="desc">Both writers read ETag A. The first update commits C. The later update with A fails without replacing C.</desc>
+  <rect width="350" height="278" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="322" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="175" y="41" fill="#fff" font-size="17" font-weight="700">Writers A and B</text>
+    <text x="175" y="65" fill="#e1eef9" font-size="14">Both read current ETag A</text>
+    <path d="M175 87 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="14" y="103" width="322" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="175" y="130" fill="#fff" font-size="17" font-weight="700">Writer A · If-Match A</text>
+    <text x="175" y="154" fill="#e1eef9" font-size="14">200 · current ETag becomes C</text>
+    <path d="M175 176 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="14" y="192" width="322" height="70" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="175" y="219" fill="#fff" font-size="17" font-weight="700">Writer B · If-Match A</text>
+    <text x="175" y="243" fill="#e1eef9" font-size="14">412 · current ETag remains C</text>
+  </g>
+</svg>

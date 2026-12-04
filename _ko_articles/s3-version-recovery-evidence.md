@@ -97,3 +97,5 @@ python3 s3-version-recovery.py
 - [AWS S3 · 액세스 로그 형식과 작업 이름](https://docs.aws.amazon.com/AmazonS3/latest/userguide/LogFormat.html) · [최선형 로그 전달](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ServerLogs.html)
 
 [S3 버전의 이벤트 홀드 해제와 보존 종료 시각 확인하기]({{ '/ko/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
+
+[S3 조건부 쓰기에서 어느 갱신이 반영됐는지 확인하기]({{ '/ko/wiki/s3-conditional-write-evidence/' | relative_url }})

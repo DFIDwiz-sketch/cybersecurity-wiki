@@ -106,3 +106,5 @@ JSON 사본에서 선택기가 검사하는 접두사 끝의 슬래시를 빼고
 - 지원하는 S3 데이터 이벤트와 2026년 12월 예정 변경. [데이터 이벤트 로깅](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html)
 - 선택기 필드·연산자와 트레일 설정 대체 동작. [AdvancedFieldSelector](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_AdvancedFieldSelector.html) · [PutEventSelectors](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_PutEventSelectors.html)
 - 읽기 전용 설정 조회와 로그 전달 확인. [AWS CLI로 트레일 관리](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-additional-cli-commands.html) · [GetTrailStatus](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_GetTrailStatus.html) · [로그 파일 예시](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-examples.html)
+
+[S3 조건부 쓰기에서 어느 갱신이 반영됐는지 확인하기]({{ '/ko/wiki/s3-conditional-write-evidence/' | relative_url }})
