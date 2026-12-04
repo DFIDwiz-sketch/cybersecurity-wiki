@@ -195,3 +195,5 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 ## 함께 읽기
 
 인증서 유효기간 검사와 시계 동기화가 서로 영향을 주는 사례는 [NTS와 chrony 증거]({{ '/ko/wiki/nts-time-source-evidence/' | relative_url }})에서 볼 수 있습니다.
+
+중간 CA가 인증할 수 있는 이름의 범위는 [X.509 이름 제약 조사]({{ '/ko/wiki/certificate-name-constraints-evidence/' | relative_url }})에서 호스트명 검증과 비교해 보세요.
