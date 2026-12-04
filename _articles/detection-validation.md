@@ -123,3 +123,5 @@ Compare raw, model and summary counts when a detection returns zero in [Splunk d
 ## Verify a Sigma correlation count
 
 [Count events and distinct accounts]({{ '/wiki/sigma-correlation-count-evidence/' | relative_url }}) to test grouping, time boundaries, duplicate ingestion and missing fields before evaluating a translated rule.
+
+If indexed events are present but individual fields are missing or empty, use [Sigma field presence]({{ '/wiki/sigma-field-presence-evidence/' | relative_url }}) to trace where the representation changes.
