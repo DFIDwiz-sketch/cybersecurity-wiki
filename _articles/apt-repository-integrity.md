@@ -89,3 +89,5 @@ Reviewed 2026-11-21. Product scope is Debian 13 (trixie) and OpenSSL 3.5. Check 
 - [Debian sources.list(5)](https://manpages.debian.org/trixie/apt/sources.list.5.en.html) covers deb822, scoped keys and freshness.
 - [Debian apt-cache(8)](https://manpages.debian.org/trixie/apt/apt-cache.8.en.html) and [dpkg-query(1)](https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html) distinguish cache and local package database queries.
 - [OpenSSL 3.5 pkeyutl](https://docs.openssl.org/3.5/man1/openssl-pkeyutl/) covers the lab's signing and verification operation.
+
+[Compare Linux fs-verity read verification and release identity]({{ '/wiki/linux-fs-verity-evidence/' | relative_url }})

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="280" viewBox="0 0 354 280" role="img" aria-labelledby="title desc">
+  <title id="title">파일 내용 검증과 승인 확인</title>
+  <desc id="desc">파일 블록에서 루트를 계산하고 디스크립터를 해시합니다. 커널 읽기 검증과 별개로 운영 정책에서 승인 값을 대조합니다.</desc>
+  <rect width="354" height="280" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="41" fill="#fff" font-size="17" font-weight="700">파일 내용</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">블록 해시를 묶어 머클 루트 계산</text>
+    <path d="M177 88 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="131" fill="#fff" font-size="17" font-weight="700">fs-verity 디스크립터</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">루트·파일 크기·해시 설정 결합</text>
+    <path d="M177 178 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="72" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="221" fill="#fff" font-size="17" font-weight="700">커널과 운영 정책</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">읽기 검증 결과와 승인 다이제스트 대조</text>
+  </g>
+</svg>

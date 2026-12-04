@@ -89,3 +89,5 @@ translation_url: /wiki/apt-repository-integrity/
 - [Debian sources.list(5)](https://manpages.debian.org/trixie/apt/sources.list.5.en.html)의 deb822 설정, 저장소별 키, 유효기간.
 - [Debian apt-cache(8)](https://manpages.debian.org/trixie/apt/apt-cache.8.en.html)와 [dpkg-query(1)](https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html)의 캐시 및 로컬 패키지 DB 조회.
 - [OpenSSL 3.5 pkeyutl](https://docs.openssl.org/3.5/man1/openssl-pkeyutl/)의 실습 서명과 검증 동작.
+
+[Linux fs-verity 읽기 검증과 릴리스 식별 대조하기]({{ '/ko/wiki/linux-fs-verity-evidence/' | relative_url }})

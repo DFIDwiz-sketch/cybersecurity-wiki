@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="280" viewBox="0 0 354 280" role="img" aria-labelledby="title desc">
+  <title id="title">Content integrity and release trust</title>
+  <desc id="desc">Block hashes form a root and the descriptor is hashed. Compare the result with a separately trusted release value.</desc>
+  <rect width="354" height="280" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="41" fill="#fff" font-size="17" font-weight="700">File content</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">Block hashes build a Merkle root</text>
+    <path d="M177 88 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="131" fill="#fff" font-size="17" font-weight="700">fs-verity descriptor</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">Bind root, file length and hash parameters</text>
+    <path d="M177 178 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="72" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="221" fill="#fff" font-size="17" font-weight="700">Kernel and release policy</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">Verify reads and compare the approved digest</text>
+  </g>
+</svg>

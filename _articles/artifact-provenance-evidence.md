@@ -108,3 +108,5 @@ Reviewed 2026-11-22. The SLSA references are pinned to approved specification v1
 ## Verify a Git commit’s SSH signature
 
 Use [Git SSH commit signature evidence]({{ '/wiki/git-ssh-commit-signature-evidence/' | relative_url }}) to check the commit object, public-key trust, revocation and change approval with real offline signatures.
+
+[Compare Linux fs-verity read verification and release identity]({{ '/wiki/linux-fs-verity-evidence/' | relative_url }})
