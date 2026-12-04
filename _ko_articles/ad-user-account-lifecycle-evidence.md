@@ -168,3 +168,5 @@ SID를 기준으로 이름 변경을 따라가고, 로컬과 도메인 범위를
 - [Microsoft · Kerberos 티켓 수명](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/maximum-lifetime-for-user-ticket)
 
 [이전 · Active Directory 기초]({{ '/ko/wiki/active-directory-fundamentals/' | relative_url }}) · [다음 · 계정 잠금 조사]({{ '/ko/wiki/ad-account-lockout-evidence/' | relative_url }}) · [Windows 보안 로그 안내]({{ '/ko/wiki/windows-logs/' | relative_url }})
+
+[캐시된 도메인 로그온과 계정 상태 대조하기]({{ '/ko/wiki/windows-cached-domain-logon-evidence/' | relative_url }})

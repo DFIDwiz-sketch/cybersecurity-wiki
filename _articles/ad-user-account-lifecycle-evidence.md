@@ -168,3 +168,5 @@ Reviewed **2026-12-02**. Scope is on-premises AD DS and Windows Security auditin
 - [Microsoft · Kerberos ticket lifetime](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/maximum-lifetime-for-user-ticket)
 
 [Previous · Active Directory fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · Account lockout evidence]({{ '/wiki/ad-account-lockout-evidence/' | relative_url }}) · [Windows Security log guide]({{ '/wiki/windows-logs/' | relative_url }})
+
+[Correlate cached domain logon with account state]({{ '/wiki/windows-cached-domain-logon-evidence/' | relative_url }})

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="282" viewBox="0 0 354 282" role="img" aria-labelledby="title desc">
+  <title id="title">캐시 로그온과 도메인 상태</title>
+  <desc id="desc">이전 도메인 인증 뒤에 캐시가 남습니다. 연결이 없는 시점에는 단말의 4624 유형 11을 확인하고, 도메인 계정 변경과 이후 서버 접근을 별도 증거로 대조합니다.</desc>
+  <rect width="354" height="282" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="73" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="42" fill="#fff" font-size="17" font-weight="700">이전 도메인 인증</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">단말에 로그온 정보 저장</text>
+    <path d="M177 89 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="73" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="132" fill="#fff" font-size="17" font-weight="700">이후 캐시 로그온</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">단말 Security · 4624 유형 11</text>
+    <path d="M177 179 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="73" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="222" fill="#fff" font-size="17" font-weight="700">도메인 상태와 서비스 확인</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">DC 변경 기록과 자원 서버 로그</text>
+  </g>
+</svg>

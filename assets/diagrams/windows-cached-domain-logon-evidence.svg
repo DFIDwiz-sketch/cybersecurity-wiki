@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="282" viewBox="0 0 354 282" role="img" aria-labelledby="title desc">
+  <title id="title">Cached logon and domain state</title>
+  <desc id="desc">After earlier domain authentication, the host retains cached logon information. Later, correlate a local type 11 event with independent account-state and resource logs.</desc>
+  <rect width="354" height="282" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="73" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="42" fill="#fff" font-size="16" font-weight="700">Earlier domain authentication</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">Workstation retains logon information</text>
+    <path d="M177 89 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="73" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="132" fill="#fff" font-size="16" font-weight="700">Later cached logon</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">Workstation Security · 4624 type 11</text>
+    <path d="M177 179 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="73" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="222" fill="#fff" font-size="16" font-weight="700">Check domain and resource evidence</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">DC account changes and server logs</text>
+  </g>
+</svg>
