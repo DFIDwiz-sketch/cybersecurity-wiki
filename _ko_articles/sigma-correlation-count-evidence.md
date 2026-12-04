@@ -80,3 +80,7 @@ python3 sigma_count_lab.py
 
 이전 학습 · [탐지 규칙 검증 입문]({{ '/ko/wiki/detection-validation/' | relative_url }})  
 다음 학습 · [사고 타임라인과 시각 불확실성]({{ '/ko/wiki/incident-timeline-evidence/' | relative_url }})
+
+## 이벤트 순서 검증으로 이어가기
+
+[Sigma 시간 상관 분석]({{ '/ko/wiki/sigma-temporal-order-evidence/' | relative_url }})에서 단계 순서, 그룹 키와 시간 경계를 비교합니다.

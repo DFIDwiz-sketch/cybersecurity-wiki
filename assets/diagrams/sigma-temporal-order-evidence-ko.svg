@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">유지보수 작업의 순서 증거</title>
+  <desc id="desc">같은 장비와 작업 ID에서 승인, 적용 성공, 상태 점검 통과가 이 순서로 5분 안에 관측됩니다.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="36" font-weight="700">변경 승인</text>
+    <text x="170" y="57">같은 장비와 작업 ID</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="9" fill="#eaf7ee" stroke="#23593c"/>
+    <text x="170" y="118" font-weight="700">변경 적용</text>
+    <text x="170" y="139">승인보다 뒤의 이벤트 시각</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="9" fill="#fbf0dd" stroke="#79501b"/>
+    <text x="170" y="200" font-weight="700">상태 점검 통과</text>
+    <text x="170" y="221">승인부터 5분 이내</text>
+  </g>
+</svg>

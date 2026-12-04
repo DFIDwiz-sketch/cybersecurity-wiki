@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Ordered maintenance evidence</title>
+  <desc id="desc">The same asset and run had an approval, a successful apply and a healthy check in that order within five minutes.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="36" font-weight="700">Approval</text>
+    <text x="170" y="57">Same asset and change run</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="9" fill="#eaf7ee" stroke="#23593c"/>
+    <text x="170" y="118" font-weight="700">Change applied</text>
+    <text x="170" y="139">Later event time</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="9" fill="#fbf0dd" stroke="#79501b"/>
+    <text x="170" y="200" font-weight="700">Health check passed</text>
+    <text x="170" y="221">Within five minutes of approval</text>
+  </g>
+</svg>

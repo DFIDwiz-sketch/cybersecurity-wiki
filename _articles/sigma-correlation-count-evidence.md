@@ -80,3 +80,7 @@ Reviewed 2026-12-03. SigmaHQ's published correlation specification is version 2.
 
 Previous · [Detection validation]({{ '/wiki/detection-validation/' | relative_url }})  
 Next · [Incident timelines and clock uncertainty]({{ '/wiki/incident-timeline-evidence/' | relative_url }})
+
+## Validate event order next
+
+[Investigate Sigma temporal correlation]({{ '/wiki/sigma-temporal-order-evidence/' | relative_url }}) to compare stage ordering, group keys and time boundaries.
