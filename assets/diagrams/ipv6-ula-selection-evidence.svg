@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="365" viewBox="0 0 352 365" role="img" aria-labelledby="title desc">
+  <title id="title">IPv6 selection and connection evidence</title>
+  <desc id="desc">Compare DNS candidates and policy before validating socket or packet attempts and service outcomes.</desc>
+  <rect width="352" height="365" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="13" y="14" width="326" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="176" y="41" fill="#fff" font-size="17" font-weight="700">1. Destination candidates</text>
+    <text x="176" y="65" fill="#e1eef9" font-size="14">A and AAAA from the same lookup</text>
+    <path d="M176 87 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="13" y="103" width="326" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="176" y="130" fill="#fff" font-size="17" font-weight="700">2. Address pairs and policy</text>
+    <text x="176" y="154" fill="#e1eef9" font-size="14">Source label and destination precedence</text>
+    <path d="M176 176 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="13" y="192" width="326" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="176" y="219" fill="#fff" font-size="17" font-weight="700">3. Connection attempts</text>
+    <text x="176" y="243" fill="#e1eef9" font-size="14">Actual socket and packet addresses</text>
+    <path d="M176 265 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="13" y="281" width="326" height="70" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="176" y="308" fill="#fff" font-size="17" font-weight="700">4. Service outcome</text>
+    <text x="176" y="332" fill="#e1eef9" font-size="14">TLS and application result</text>
+  </g>
+</svg>

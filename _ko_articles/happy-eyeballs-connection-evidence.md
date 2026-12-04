@@ -92,3 +92,5 @@ python3 dual-stack-loopback.py --trace
 - IETF 작업반 2026년 11월 26일 개정본. 검토일에 v3는 진행 중인 Internet-Draft였으므로 발행된 v2 규격과 구분합니다. [Happy Eyeballs v3 초안](https://datatracker.ietf.org/doc/html/draft-ietf-happy-happyeyeballs-v3-06)
 - curl 매뉴얼에서 `--resolve`, `--noproxy`, `--write-out`을 검토했고 curl 8.14.1에서 실습을 실행했습니다. [curl 매뉴얼](https://curl.se/docs/manpage.html)
 - Zeek 9.0.2의 연결 필드와 TCP 상태 문서. [Conn::Info](https://docs.zeek.org/en/v9.0.2/scripts/base/protocols/conn/main.zeek.html)
+
+[IPv6 ULA 주소 선택과 연결 경로 조사]({{ '/ko/wiki/ipv6-ula-selection-evidence/' | relative_url }})

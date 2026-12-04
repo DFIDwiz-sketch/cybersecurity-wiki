@@ -89,3 +89,5 @@ Reviewed 21 November 2026. Match product features to deployed hardware and softw
 [Next · Investigate IPv6 Neighbor Solicitations and Advertisements]({{ '/wiki/ipv6-neighbor-discovery-evidence/' | relative_url }})
 
 [Correlate IPv6 addresses and delegated prefixes with DHCPv6 lease history]({{ '/wiki/dhcpv6-lease-evidence/' | relative_url }})
+
+[Trace IPv6 ULA address selection and connection paths]({{ '/wiki/ipv6-ula-selection-evidence/' | relative_url }})

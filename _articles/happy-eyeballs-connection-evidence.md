@@ -92,3 +92,5 @@ Reviewed 2026-12-04.
 - IETF working group revision dated 2026-11-26. Version 3 was an active Internet-Draft on the review date. Use its status to distinguish proposed changes from the published v2 specification. [Happy Eyeballs v3 draft](https://datatracker.ietf.org/doc/html/draft-ietf-happy-happyeyeballs-v3-06)
 - curl manual, flags `--resolve`, `--noproxy` and `--write-out`, reviewed against published documentation and tested with curl 8.14.1. [curl man page](https://curl.se/docs/manpage.html)
 - Zeek 9.0.2 documentation for connection fields and TCP states. [Conn::Info](https://docs.zeek.org/en/v9.0.2/scripts/base/protocols/conn/main.zeek.html)
+
+[Trace IPv6 ULA address selection and connection paths]({{ '/wiki/ipv6-ula-selection-evidence/' | relative_url }})
