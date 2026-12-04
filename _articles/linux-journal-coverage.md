@@ -110,3 +110,7 @@ Reviewed 21 November 2026 against systemd 257.13 manuals. Distribution defaults,
 [Linux Audit loss evidence]({{ '/wiki/linux-audit-loss-evidence/' | relative_url }}) compares kernel counters, auditd state, and event presence at the local and central checkpoints.
 
 To group records after checking coverage, see [systemd service invocation evidence]({{ '/wiki/systemd-service-invocation-evidence/' | relative_url }}).
+
+## Verify message boundaries at a TCP syslog receiver
+
+[Investigate TCP syslog framing]({{ '/wiki/syslog-tcp-framing-evidence/' | relative_url }}) when a forwarding hop receives bytes but the collector splits, merges or misses events.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">From byte stream to indexed event</title>
+  <desc id="desc">A sender formats a syslog message and adds length framing. The receiver buffers bytes, extracts one complete message and passes it to parsing and indexing.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="9" fill="#ebf2fd" stroke="#284a7a"/>
+    <text x="170" y="36" font-weight="700">Sender frames the message</text>
+    <text x="170" y="57">Prefix gives the payload byte count</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="9" fill="#ebf7ef" stroke="#215540"/>
+    <text x="170" y="118" font-weight="700">Receiver buffers the TCP stream</text>
+    <text x="170" y="139">Read boundaries can fall anywhere</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="9" fill="#faf0df" stroke="#79501b"/>
+    <text x="170" y="200" font-weight="700">Parser receives one complete message</text>
+    <text x="170" y="221">Indexing and search are later stages</text>
+  </g>
+</svg>

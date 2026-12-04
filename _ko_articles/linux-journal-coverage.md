@@ -110,3 +110,7 @@ systemd 257에서 `Storage=volatile`은 `/run/log/journal`에 저장합니다. �
 [Linux Audit 유실 조사]({{ '/ko/wiki/linux-audit-loss-evidence/' | relative_url }})에서 커널 대기열과 auditd 상태를 읽고 로컬 및 수집기의 이벤트를 대조하는 방법을 익힙니다.
 
 수집 범위를 확인한 다음 기록을 실행별로 나누려면 [systemd 서비스 호출 조사]({{ '/ko/wiki/systemd-service-invocation-evidence/' | relative_url }})를 참고하세요.
+
+## TCP syslog 수신기의 메시지 경계 확인
+
+전달된 바이트가 보이지만 기록이 합쳐지거나 빠진다면 [TCP syslog 프레이밍 조사]({{ '/ko/wiki/syslog-tcp-framing-evidence/' | relative_url }})에서 수신 경계를 확인하세요.

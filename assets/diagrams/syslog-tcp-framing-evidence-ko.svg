@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">TCP 바이트에서 검색 가능한 이벤트까지</title>
+  <desc id="desc">송신기가 syslog 메시지에 바이트 길이를 붙입니다. 수신기는 바이트를 모아 완전한 메시지를 하나씩 꺼내고 파싱과 인덱싱 단계로 넘깁니다.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui, sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="9" fill="#ebf2fd" stroke="#284a7a"/>
+    <text x="170" y="36" font-weight="700">송신기가 메시지에 경계를 표시</text>
+    <text x="170" y="57">접두사는 메시지 바이트 길이</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="9" fill="#ebf7ef" stroke="#215540"/>
+    <text x="170" y="118" font-weight="700">수신기가 TCP 데이터를 모음</text>
+    <text x="170" y="139">한 번 읽는 범위는 달라질 수 있음</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="9" fill="#faf0df" stroke="#79501b"/>
+    <text x="170" y="200" font-weight="700">파서가 완전한 메시지를 받음</text>
+    <text x="170" y="221">이후 인덱싱과 검색이 이어짐</text>
+  </g>
+</svg>
