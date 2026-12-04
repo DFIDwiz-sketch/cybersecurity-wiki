@@ -336,3 +336,5 @@ Windows 선택적 기능을 도입한다면 [내장형 Sysmon 전환]({{ '/ko/wi
 ## 이름 있는 파이프 조사하기
 
 [Sysmon 17과 18을 함께 읽기]({{ '/ko/wiki/windows-named-pipe-evidence/' | relative_url }})에서 생성 후보, 연결 기록과 SMB 접근 단서를 구분합니다.
+
+삭제 이벤트와 보관본을 대조하려면 [Sysmon 파일 삭제 조사]({{ '/ko/wiki/sysmon-file-delete-evidence/' | relative_url }})에서 이벤트 23·26을 이어서 살펴보세요.

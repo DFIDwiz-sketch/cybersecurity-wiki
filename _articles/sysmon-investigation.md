@@ -336,3 +336,5 @@ If your estate is adopting the Windows optional feature, [built-in Sysmon migrat
 ## Investigate named pipe activity
 
 [Read Sysmon 17 and 18 together]({{ '/wiki/windows-named-pipe-evidence/' | relative_url }}) to distinguish creation candidates, connection records and possible SMB access.
+
+Use [Sysmon file deletion evidence]({{ '/wiki/sysmon-file-delete-evidence/' | relative_url }}) to distinguish events 23 and 26 and verify a recovered sample.

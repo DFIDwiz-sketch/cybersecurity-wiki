@@ -1,0 +1,55 @@
+[
+  {
+    "id": "A",
+    "local_event_id": 23,
+    "forwarded": true,
+    "archived": true,
+    "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+    "sample_text": "hello\n"
+  },
+  {
+    "id": "B",
+    "local_event_id": 23,
+    "forwarded": true,
+    "archived": true,
+    "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+  },
+  {
+    "id": "C",
+    "local_event_id": 26,
+    "forwarded": true
+  },
+  {
+    "id": "D",
+    "local_event_id": 23,
+    "forwarded": true,
+    "archived": false,
+    "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+  },
+  {
+    "id": "E",
+    "local_event_id": 23,
+    "forwarded": true,
+    "archived": true,
+    "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+    "sample_text": "hello\r\n"
+  },
+  {
+    "id": "F",
+    "local_event_id": 23,
+    "forwarded": true,
+    "archived": true,
+    "sha256": null,
+    "sample_text": "hello\n"
+  },
+  {
+    "id": "G",
+    "local_event_id": 26,
+    "forwarded": false
+  },
+  {
+    "id": "H",
+    "local_event_id": null,
+    "forwarded": false
+  }
+]
