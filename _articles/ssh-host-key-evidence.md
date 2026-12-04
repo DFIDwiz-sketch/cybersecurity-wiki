@@ -105,3 +105,7 @@ Reviewed 20 November 2026. The 2006 RFCs explain the protocol stages. Consult up
 ## Check an OpenSSH User Certificate
 
 Continue with [OpenSSH user certificate evidence]({{ '/wiki/ssh-user-certificate-evidence/' | relative_url }}) to see how the server verifies the client's certificate and local account policy.
+
+## Verify a host CA and certificate
+
+[Investigate OpenSSH host certificates]({{ '/wiki/ssh-host-certificate-evidence/' | relative_url }}) to compare server identity, CA scope, certificate validity and user authorization.

@@ -105,3 +105,7 @@ ssh-keygen -F new.lab.example.test -l -f ssh-lab-known-hosts.txt
 ## OpenSSH 사용자 인증서 확인하기
 
 [OpenSSH 사용자 인증서]({{ '/ko/wiki/ssh-user-certificate-evidence/' | relative_url }})에서 서버가 클라이언트 인증서와 로컬 계정 정책을 확인하는 과정을 살펴보세요.
+
+## 호스트 CA와 인증서 검증하기
+
+[OpenSSH 호스트 인증서 조사]({{ '/ko/wiki/ssh-host-certificate-evidence/' | relative_url }})에서 서버 신원과 CA 범위, 유효기간, 사용자 권한을 구분합니다.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 332" width="340" height="332" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">OpenSSH host certificate trust</title>
+  <desc id="desc">A host CA signs a server public key and allowed names. The server presents the certificate and proves key possession. Client checks precede user authentication.</desc>
+  <rect width="340" height="332" rx="12" fill="#f8fafc"/>
+  <g fill="#172b46" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="12" y="12" width="316" height="62" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="36" font-weight="700">Host CA issues a certificate</text>
+    <text x="170" y="58">Signs the host public key and allowed names</text>
+    <path d="M170 77v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="92" width="316" height="62" rx="9" fill="#eaf7ee" stroke="#23593c"/>
+    <text x="170" y="116" font-weight="700">Server presents the certificate</text>
+    <text x="170" y="138">Proves it holds the matching private key</text>
+    <path d="M170 157v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="172" width="316" height="62" rx="9" fill="#fbf0de" stroke="#79501b"/>
+    <text x="170" y="196" font-weight="700">Client verifies host identity</text>
+    <text x="170" y="218">Checks CA, name, validity and revocation</text>
+    <path d="M170 237v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="252" width="316" height="62" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="276" font-weight="700">User authentication follows</text>
+    <text x="170" y="298">The server evaluates the user separately</text>
+  </g>
+</svg>

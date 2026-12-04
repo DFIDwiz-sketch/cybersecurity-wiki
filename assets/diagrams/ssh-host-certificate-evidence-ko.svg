@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 332" width="340" height="332" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">OpenSSH 호스트 인증서 신뢰 흐름</title>
+  <desc id="desc">호스트 CA가 서버 공개키와 허용 이름을 서명합니다. 서버가 인증서를 제시하고 개인키 보유를 증명하면 클라이언트가 이를 검증합니다. 이후 사용자 인증이 진행됩니다.</desc>
+  <rect width="340" height="332" rx="12" fill="#f8fafc"/>
+  <g fill="#172b46" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="12" y="12" width="316" height="62" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="36" font-weight="700">호스트 CA가 인증서를 발급</text>
+    <text x="170" y="58">서버 공개키와 허용 이름을 서명</text>
+    <path d="M170 77v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="92" width="316" height="62" rx="9" fill="#eaf7ee" stroke="#23593c"/>
+    <text x="170" y="116" font-weight="700">서버가 인증서를 제시</text>
+    <text x="170" y="138">짝이 되는 개인키 보유를 증명</text>
+    <path d="M170 157v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="172" width="316" height="62" rx="9" fill="#fbf0de" stroke="#79501b"/>
+    <text x="170" y="196" font-weight="700">클라이언트가 서버를 검증</text>
+    <text x="170" y="218">CA, 이름, 유효기간과 폐기 여부 확인</text>
+    <path d="M170 237v12m-4-4 4 4 4-4" fill="none" stroke="#344a66" stroke-width="2"/>
+    <rect x="12" y="252" width="316" height="62" rx="9" fill="#eaf1fd" stroke="#285181"/>
+    <text x="170" y="276" font-weight="700">그 다음 사용자 인증</text>
+    <text x="170" y="298">서버가 사용자 신원을 별도로 심사</text>
+  </g>
+</svg>
