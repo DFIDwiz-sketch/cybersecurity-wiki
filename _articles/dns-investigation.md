@@ -254,3 +254,5 @@ For an upstream trace with different names at each hop, continue to [DNS QNAME m
 ## Investigate DNS search suffixes
 
 [Follow search suffixes and ndots]({{ '/wiki/dns-search-suffix-evidence/' | relative_url }}) to connect application input to actual QNAMEs and interpret extra NXDOMAIN results.
+
+If a DNS change is visible only from some vantage points, use [DNS SOA serial evidence]({{ '/wiki/dns-soa-serial-evidence/' | relative_url }}) to distinguish authoritative publication from recursive cache timing.

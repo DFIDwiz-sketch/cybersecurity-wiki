@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="348" viewBox="0 0 336 348" role="img" aria-labelledby="title desc">
+  <title id="title">권한 DNS 존 반영 확인</title>
+  <desc id="desc">변경에서 권한 서버와 재귀 리졸버 검증까지의 흐름입니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#bdd9e7"/></marker></defs>
+  <rect width="336" height="348" rx="14" fill="#112538"/>
+  <g fill="none" stroke="#bdd9e7" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M 168 55 V 71"/>
+    <path d="M 168 110 V 126"/>
+    <path d="M 168 165 V 181"/>
+    <path d="M 168 220 V 236"/>
+    <path d="M 168 275 V 291"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#f2f7fc" text-anchor="middle">
+    <rect x="18" y="16" width="300" height="39" rx="8" fill="#183952" stroke="#8fbedf"/>
+    <text x="168" y="41">주 서버가 변경을 적용</text>
+    <rect x="18" y="71" width="300" height="39" rx="8" fill="#183952" stroke="#8fbedf"/>
+    <text x="168" y="96">NOTIFY 또는 갱신 타이머</text>
+    <rect x="18" y="126" width="300" height="39" rx="8" fill="#183952" stroke="#8fbedf"/>
+    <text x="168" y="151">보조 서버가 SOA 비교</text>
+    <rect x="18" y="181" width="300" height="39" rx="8" fill="#183952" stroke="#8fbedf"/>
+    <text x="168" y="206">앞선 번호라면 전송</text>
+    <rect x="18" y="236" width="300" height="39" rx="8" fill="#16443c" stroke="#88d2b8"/>
+    <text x="168" y="261">권한 서버별 레코드 확인</text>
+    <rect x="18" y="291" width="300" height="39" rx="8" fill="#16443c" stroke="#88d2b8"/>
+    <text x="168" y="316">영향받은 재귀 응답 확인</text>
+  </g>
+</svg>

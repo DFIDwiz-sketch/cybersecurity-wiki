@@ -254,3 +254,5 @@ status·question·answer·authority·flags·응답 서버·시각을 비교합�
 ## DNS 검색 접미사 조사
 
 [검색 접미사와 ndots 따라가기]({{ '/ko/wiki/dns-search-suffix-evidence/' | relative_url }})에서 앱 입력을 실제 QNAME과 연결하고 추가 NXDOMAIN을 해석하세요.
+
+DNS 변경 뒤 일부 관측 지점에만 이전 응답이 남았다면 [DNS SOA 일련번호 조사]({{ '/ko/wiki/dns-soa-serial-evidence/' | relative_url }})에서 권한 서버의 존 반영과 재귀 캐시를 나누어 확인해 보세요.

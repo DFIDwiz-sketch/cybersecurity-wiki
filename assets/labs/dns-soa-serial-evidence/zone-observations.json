@@ -1,0 +1,209 @@
+[
+  {
+    "id": "A",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    }
+  },
+  {
+    "id": "B",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 100,
+      "a_rrset": [
+        "192.0.2.10"
+      ]
+    },
+    "notify_ack": true
+  },
+  {
+    "id": "C",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 0,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 4294967295,
+      "a_rrset": [
+        "192.0.2.10"
+      ]
+    }
+  },
+  {
+    "id": "D",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 2147483648,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 0,
+      "a_rrset": [
+        "192.0.2.10"
+      ]
+    }
+  },
+  {
+    "id": "E",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.10"
+      ]
+    }
+  },
+  {
+    "id": "F",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "internal",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 100,
+      "a_rrset": [
+        "192.0.2.10"
+      ]
+    }
+  },
+  {
+    "id": "G",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": false,
+      "rcode": "SERVFAIL",
+      "serial": null,
+      "a_rrset": []
+    }
+  },
+  {
+    "id": "H",
+    "primary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "secondary": {
+      "zone": "training.example.",
+      "dns_class": "IN",
+      "view": "public",
+      "aa": true,
+      "rcode": "NOERROR",
+      "serial": 101,
+      "a_rrset": [
+        "192.0.2.20"
+      ]
+    },
+    "recursive": {
+      "view": "public",
+      "rcode": "NOERROR",
+      "a_rrset": [
+        "192.0.2.10"
+      ],
+      "ttl_remaining": 40
+    }
+  }
+]
