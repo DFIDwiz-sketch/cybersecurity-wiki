@@ -131,3 +131,5 @@ Continue with [JWT key rotation evidence]({{ '/wiki/jwt-key-rotation-evidence/' 
 ## Verify an Entra session revocation
 
 [Entra session revocation evidence]({{ '/wiki/entra-session-revocation-evidence/' | relative_url }}) separates the administrative action from token service, resource and application-session outcomes.
+
+If token status and the API outcome differ, see the [OAuth token introspection investigation]({{ '/wiki/oauth-token-introspection-evidence/' | relative_url }}) for fresh responses, cache evidence and local policy.

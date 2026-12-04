@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="310" viewBox="0 0 336 310" role="img" aria-labelledby="title desc">
+  <title id="title">OAuth 토큰 상태와 API 판정</title>
+  <desc id="desc">새 상태 조회 또는 유효한 캐시를 사용해 API 정책을 적용하고 실제 작업 결과를 확인합니다.</desc>
+  <defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b4d2e5"/></marker></defs>
+  <rect width="336" height="310" rx="13" fill="#0e2133"/>
+  <g stroke="#b4d2e5" stroke-width="2" fill="none" marker-end="url(#head)">
+    <path d="M 168 62 V 77 H 87 V 97"/>
+    <path d="M 168 62 V 77 H 249 V 97"/>
+    <path d="M 87 157 V 178 H 150 V 191"/>
+    <path d="M 249 157 V 178 H 186 V 191"/>
+    <path d="M 168 234 V 254"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#f0f6fb" text-anchor="middle">
+    <rect x="19" y="19" width="298" height="43" rx="9" fill="#19364d" stroke="#84bddf"/>
+    <text x="168" y="45.5">API가 토큰을 받음</text>
+    <rect x="12" y="97" width="150" height="60" rx="9" fill="#19364d" stroke="#84bddf"/>
+    <text x="87" y="122.5">새 인트로스펙션</text>
+    <text x="87" y="141.5">호출 결과 확인</text>
+    <rect x="174" y="97" width="150" height="60" rx="9" fill="#19364d" stroke="#84bddf"/>
+    <text x="249" y="122.5">캐시된 상태</text>
+    <text x="249" y="141.5">사용 기한 확인</text>
+    <rect x="19" y="191" width="298" height="43" rx="9" fill="#19364d" stroke="#84bddf"/>
+    <text x="168" y="217.5">대상 API · 스코프 · 객체 권한 확인</text>
+    <rect x="19" y="254" width="298" height="43" rx="9" fill="#19364d" stroke="#84bddf"/>
+    <text x="168" y="280.5">애플리케이션 작업 결과 확인</text>
+  </g>
+</svg>

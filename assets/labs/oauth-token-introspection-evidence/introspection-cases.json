@@ -1,0 +1,112 @@
+[
+  {
+    "id": "A",
+    "token_ref": "fixture-A",
+    "request_second": 120,
+    "source": "fresh",
+    "status": 200,
+    "result": {
+      "active": true,
+      "aud": "ledger-api",
+      "scope": "reports.read",
+      "exp": 180
+    },
+    "observed_api_status": 200
+  },
+  {
+    "id": "B",
+    "token_ref": "fixture-B",
+    "request_second": 120,
+    "source": "fresh",
+    "status": 200,
+    "result": {
+      "active": false
+    },
+    "observed_api_status": 401
+  },
+  {
+    "id": "C",
+    "token_ref": "fixture-C",
+    "request_second": 120,
+    "source": "fresh",
+    "status": 401,
+    "result": null,
+    "observed_api_status": 503
+  },
+  {
+    "id": "D",
+    "token_ref": "fixture-D",
+    "request_second": 120,
+    "source": "fresh",
+    "status": 200,
+    "result": {
+      "active": true,
+      "aud": [
+        "exports-api"
+      ],
+      "scope": "reports.read",
+      "exp": 180
+    },
+    "observed_api_status": 401
+  },
+  {
+    "id": "E",
+    "token_ref": "fixture-E",
+    "request_second": 120,
+    "source": "fresh",
+    "status": 200,
+    "result": {
+      "active": true,
+      "aud": "ledger-api",
+      "scope": "reports.read.summary reports.list",
+      "exp": 180
+    },
+    "observed_api_status": 403
+  },
+  {
+    "id": "F",
+    "token_ref": "fixture-F",
+    "request_second": 140,
+    "source": "cache",
+    "status": 200,
+    "result": {
+      "active": true,
+      "aud": "ledger-api",
+      "scope": "reports.read",
+      "exp": 180
+    },
+    "observed_api_status": 200,
+    "cached_at": 100,
+    "cache_until": 160,
+    "revocation": {
+      "token_ref": "fixture-F",
+      "confirmed_at": 130
+    }
+  },
+  {
+    "id": "G",
+    "token_ref": "fixture-G",
+    "request_second": 180,
+    "source": "cache",
+    "status": 200,
+    "result": {
+      "active": true,
+      "aud": "ledger-api",
+      "scope": "reports.read",
+      "exp": 180
+    },
+    "observed_api_status": 503,
+    "cached_at": 140,
+    "cache_until": 190
+  },
+  {
+    "id": "H",
+    "token_ref": "fixture-H",
+    "request_second": 120,
+    "source": "fresh",
+    "status": null,
+    "result": null,
+    "observed_api_status": 503,
+    "transport": "timeout"
+  }
+]

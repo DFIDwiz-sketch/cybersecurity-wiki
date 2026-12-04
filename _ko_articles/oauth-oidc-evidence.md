@@ -131,3 +131,5 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 ## Entra 세션 취소가 적용됐는지 확인하기
 
 [Entra 세션 취소 증거]({{ '/ko/wiki/entra-session-revocation-evidence/' | relative_url }})에서는 관리 작업 기록 이후에 토큰 서비스와 리소스, 앱 세션을 각각 확인합니다.
+
+토큰 상태 조회와 API의 접근 결정이 엇갈렸다면 [OAuth 토큰 인트로스펙션 조사]({{ '/ko/wiki/oauth-token-introspection-evidence/' | relative_url }})에서 새 응답, 캐시, 로컬 정책을 대조해 보세요.
