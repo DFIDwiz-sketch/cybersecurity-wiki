@@ -1,0 +1,98 @@
+[
+  {
+    "id": "A",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": "deadline",
+    "exit_signal": "ABRT",
+    "replacement": {
+      "boot": "boot-one",
+      "invocation": "inv-b"
+    },
+    "workload_check": "success"
+  },
+  {
+    "id": "B",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": "deadline",
+    "exit_signal": "ABRT",
+    "restart_scheduled": true
+  },
+  {
+    "id": "C",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": null,
+    "exit_signal": "ABRT"
+  },
+  {
+    "id": "D",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "core-dump",
+    "manager_path": null,
+    "exit_signal": "ABRT"
+  },
+  {
+    "id": "E",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": "deadline",
+    "exit_signal": "ABRT",
+    "later_manager_result": "start-limit-hit"
+  },
+  {
+    "id": "F",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": "deadline",
+    "exit_signal": "ABRT",
+    "replacement": {
+      "boot": "boot-two",
+      "invocation": "inv-c"
+    }
+  },
+  {
+    "id": "G",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": "deadline",
+    "exit_signal": "ABRT",
+    "replacement": {
+      "boot": "boot-one",
+      "invocation": "inv-b"
+    }
+  },
+  {
+    "id": "H",
+    "failed_run": {
+      "boot": "boot-one",
+      "invocation": "inv-a"
+    },
+    "manager_result": "watchdog",
+    "manager_path": null,
+    "exit_signal": "ABRT",
+    "app_explicit_trigger": true
+  }
+]

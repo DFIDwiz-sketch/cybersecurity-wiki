@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="350" viewBox="0 0 336 350" role="img" aria-labelledby="title desc">
+  <title id="title">systemd service watchdog flow</title>
+  <desc id="desc">Expect heartbeats after start; if a watchdog action occurs, verify restart and useful work.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#bdd9e7"/></marker></defs>
+  <rect width="336" height="350" rx="14" fill="#122537"/>
+  <g fill="none" stroke="#bdd9e7" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M 168 55 V 71"/>
+    <path d="M 168 110 V 126"/>
+    <path d="M 168 165 V 181"/>
+    <path d="M 168 220 V 236"/>
+    <path d="M 168 275 V 291"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#f2f7fc" text-anchor="middle">
+    <rect x="18" y="16" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="41">Startup completes</text>
+    <rect x="18" y="71" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="96">Heartbeat received</text>
+    <rect x="18" y="126" width="300" height="39" rx="8" fill="#513626" stroke="#eab08b"/>
+    <text x="168" y="151">Missed deadline or app trigger</text>
+    <rect x="18" y="181" width="300" height="39" rx="8" fill="#513626" stroke="#eab08b"/>
+    <text x="168" y="206">Watchdog action</text>
+    <rect x="18" y="236" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="261">Check restart and rate limit</text>
+    <rect x="18" y="291" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="316">Verify work on new invocation</text>
+  </g>
+</svg>

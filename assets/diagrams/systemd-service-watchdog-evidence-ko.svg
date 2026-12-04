@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="350" viewBox="0 0 336 350" role="img" aria-labelledby="title desc">
+  <title id="title">systemd 서비스 워치독 흐름</title>
+  <desc id="desc">서비스가 하트비트를 보내고, 조치 뒤 재시작 및 작업 성공을 확인합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#bdd9e7"/></marker></defs>
+  <rect width="336" height="350" rx="14" fill="#122537"/>
+  <g fill="none" stroke="#bdd9e7" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M 168 55 V 71"/>
+    <path d="M 168 110 V 126"/>
+    <path d="M 168 165 V 181"/>
+    <path d="M 168 220 V 236"/>
+    <path d="M 168 275 V 291"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#f2f7fc" text-anchor="middle">
+    <rect x="18" y="16" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="41">시작 완료</text>
+    <rect x="18" y="71" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="96">하트비트 수신</text>
+    <rect x="18" y="126" width="300" height="39" rx="8" fill="#513626" stroke="#eab08b"/>
+    <text x="168" y="151">기한 초과 또는 명시적 요청</text>
+    <rect x="18" y="181" width="300" height="39" rx="8" fill="#513626" stroke="#eab08b"/>
+    <text x="168" y="206">서비스 워치독 조치</text>
+    <rect x="18" y="236" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="261">재시작과 시작 제한 확인</text>
+    <rect x="18" y="291" width="300" height="39" rx="8" fill="#173952" stroke="#8fbedf"/>
+    <text x="168" y="316">새 실행의 작업 성공 확인</text>
+  </g>
+</svg>
