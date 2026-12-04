@@ -111,3 +111,7 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 ## Follow a TCP half-close
 
 [Trace FIN, EOF and reset by direction]({{ '/wiki/tcp-half-close-evidence/' | relative_url }}) to see how a server can send a response after the client's first FIN.
+
+## Trace IPv4 and IPv6 connection selection
+
+[Read Happy Eyeballs evidence]({{ '/wiki/happy-eyeballs-connection-evidence/' | relative_url }}) to distinguish parallel address attempts from the connection that carried a request.

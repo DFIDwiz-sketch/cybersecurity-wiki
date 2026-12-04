@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 332" width="340" height="332" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Illustrative dual-stack connection selection</title>
+  <desc id="desc">The client obtains candidates, tries IPv6, then starts IPv4 while IPv6 is still pending. In this example IPv4 connects first and carries the request.</desc>
+  <rect width="340" height="332" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui,sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="62" rx="9" fill="#e9f1fd" stroke="#244d80"/>
+    <text x="170" y="37" font-weight="700">One service name</text>
+    <text x="170" y="58">Client obtains IPv6 and IPv4 candidates</text>
+    <path d="M170 77v12m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+    <rect x="12" y="92" width="316" height="62" rx="9" fill="#e9f7ee" stroke="#24573f"/>
+    <text x="170" y="117" font-weight="700">IPv6 attempt starts</text>
+    <text x="170" y="138">No reply has been seen yet</text>
+    <path d="M170 157v12m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+    <rect x="12" y="172" width="316" height="62" rx="9" fill="#f8f0de" stroke="#79501b"/>
+    <text x="170" y="197" font-weight="700">IPv4 attempt starts after a delay</text>
+    <text x="170" y="218">IPv4 completes the TCP handshake first</text>
+    <path d="M170 237v12m-4-4 4 4 4-4" fill="none" stroke="#35465c" stroke-width="2"/>
+    <rect x="12" y="252" width="316" height="62" rx="9" fill="#e9f1fd" stroke="#244d80"/>
+    <text x="170" y="277" font-weight="700">Client uses the IPv4 connection</text>
+    <text x="170" y="298">Pending IPv6 attempt is canceled</text>
+  </g>
+</svg>

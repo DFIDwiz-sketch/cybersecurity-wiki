@@ -111,3 +111,7 @@ python3 tcp-evidence.py
 ## TCP 반쪽 종료 추적
 
 [FIN, EOF, 재설정을 방향별로 추적]({{ '/ko/wiki/tcp-half-close-evidence/' | relative_url }})해 클라이언트의 첫 FIN 이후에도 서버가 응답할 수 있는 이유를 확인하세요.
+
+## IPv4·IPv6 연결 선택 조사
+
+[Happy Eyeballs 증거 읽기]({{ '/ko/wiki/happy-eyeballs-connection-evidence/' | relative_url }})에서 여러 주소로 시도한 연결과 실제 요청을 처리한 연결을 구분합니다.
