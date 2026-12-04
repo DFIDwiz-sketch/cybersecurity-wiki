@@ -1,0 +1,275 @@
+[
+  {
+    "id": "A",
+    "audit": {
+      "auditID": "fixture-A",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:00:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction",
+      "responseStatus": {
+        "code": 200
+      }
+    },
+    "pdb": {
+      "time": "2026-12-03T09:59:58Z",
+      "namespace": "store",
+      "name": "checkout",
+      "metadata": {
+        "generation": 4
+      },
+      "status": {
+        "observedGeneration": 4,
+        "expectedPods": 3,
+        "currentHealthy": 3,
+        "desiredHealthy": 2,
+        "disruptionsAllowed": 1
+      }
+    },
+    "laterPodState": {
+      "time": "2026-12-03T10:00:22Z",
+      "targetUID": "fictional-old-a",
+      "targetDeleting": true,
+      "replacementUID": "fictional-new-a",
+      "replacementReady": false
+    }
+  },
+  {
+    "id": "B",
+    "audit": {
+      "auditID": "fixture-B",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:01:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction",
+      "responseStatus": {
+        "code": 429,
+        "reason": "TooManyRequests",
+        "details": {
+          "causes": [
+            {
+              "reason": "DisruptionBudget",
+              "message": "Budget checkout requires two healthy Pods and currently has two."
+            }
+          ]
+        }
+      }
+    },
+    "pdb": {
+      "time": "2026-12-03T10:00:58Z",
+      "namespace": "store",
+      "name": "checkout",
+      "metadata": {
+        "generation": 4
+      },
+      "status": {
+        "observedGeneration": 4,
+        "expectedPods": 3,
+        "currentHealthy": 2,
+        "desiredHealthy": 2,
+        "disruptionsAllowed": 0
+      }
+    }
+  },
+  {
+    "id": "C",
+    "audit": {
+      "auditID": "fixture-C",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:02:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction",
+      "responseStatus": {
+        "code": 429,
+        "reason": "TooManyRequests"
+      }
+    }
+  },
+  {
+    "id": "D",
+    "audit": {
+      "auditID": "fixture-D",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:03:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction",
+      "responseStatus": {
+        "code": 429,
+        "reason": "TooManyRequests",
+        "details": {
+          "causes": [
+            {
+              "reason": "DisruptionBudget",
+              "message": "Budget checkout is still being processed."
+            }
+          ]
+        }
+      }
+    },
+    "pdb": {
+      "time": "2026-12-03T10:02:58Z",
+      "namespace": "store",
+      "name": "checkout",
+      "metadata": {
+        "generation": 5
+      },
+      "status": {
+        "observedGeneration": 4,
+        "expectedPods": 3,
+        "currentHealthy": 3,
+        "desiredHealthy": 2,
+        "disruptionsAllowed": 1
+      }
+    }
+  },
+  {
+    "id": "E",
+    "audit": {
+      "auditID": "fixture-E",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:04:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction?dryRun=All",
+      "responseStatus": {
+        "code": 200
+      }
+    },
+    "pdb": {
+      "time": "2026-12-03T10:03:58Z",
+      "namespace": "store",
+      "name": "checkout",
+      "metadata": {
+        "generation": 4
+      },
+      "status": {
+        "observedGeneration": 4,
+        "expectedPods": 3,
+        "currentHealthy": 3,
+        "desiredHealthy": 2,
+        "disruptionsAllowed": 1
+      }
+    }
+  },
+  {
+    "id": "F",
+    "audit": {
+      "auditID": "fixture-F",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:05:00Z",
+      "verb": "delete",
+      "objectRef": {
+        "resource": "pods",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "fictional-operator"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a",
+      "responseStatus": {
+        "code": 200
+      }
+    },
+    "pdb": {
+      "time": "2026-12-03T10:04:58Z",
+      "namespace": "store",
+      "name": "checkout",
+      "metadata": {
+        "generation": 4
+      },
+      "status": {
+        "observedGeneration": 4,
+        "expectedPods": 3,
+        "currentHealthy": 2,
+        "desiredHealthy": 2,
+        "disruptionsAllowed": 0
+      }
+    }
+  },
+  {
+    "id": "G",
+    "audit": {
+      "auditID": "fixture-G",
+      "stage": "ResponseComplete",
+      "stageTimestamp": "2026-12-03T10:06:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction",
+      "responseStatus": {
+        "code": 500
+      }
+    }
+  },
+  {
+    "id": "H",
+    "audit": {
+      "auditID": "fixture-H",
+      "stage": "RequestReceived",
+      "stageTimestamp": "2026-12-03T10:07:00Z",
+      "verb": "create",
+      "objectRef": {
+        "resource": "pods",
+        "subresource": "eviction",
+        "namespace": "store",
+        "name": "checkout-a"
+      },
+      "user": {
+        "username": "system:serviceaccount:maintenance:upgrade-agent"
+      },
+      "requestURI": "/api/v1/namespaces/store/pods/checkout-a/eviction"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="316" viewBox="0 0 336 316" role="img" aria-labelledby="title desc">
+  <title id="title">Kubernetes Pod 퇴거 조사</title>
+  <desc id="desc">예산에 따른 퇴거 거부와 API 허용 뒤의 확인 지점을 표시합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a7bed2"/></marker></defs>
+  <rect width="336" height="316" rx="14" fill="#102235"/>
+  <g fill="none" stroke="#a7bed2" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M 168 75 V 99 H 88 V 123"/>
+    <path d="M 168 75 V 99 H 248 V 123"/>
+    <path d="M 248 192 V 228"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+  <rect x="22" y="24" width="292" height="51" rx="10" fill="#17334c" stroke="#87bbeb" />
+  <text x="168" y="54.5" fill="#f4f8fc">API가 퇴거 요청을 받음</text>
+  <rect x="12" y="123" width="152" height="69" rx="10" fill="#442722" stroke="#f2a789" />
+  <text x="88" y="152.5" fill="#f4f8fc">예산 관련 429</text>
+  <text x="88" y="172.5" fill="#f4f8fc">원인과 예산 확인</text>
+  <rect x="172" y="123" width="152" height="69" rx="10" fill="#13372e" stroke="#86d7b9" />
+  <text x="248" y="152.5" fill="#f4f8fc">실제 요청 허용</text>
+  <text x="248" y="172.5" fill="#f4f8fc">기존 Pod UID 추적</text>
+  <rect x="22" y="228" width="292" height="60" rx="10" fill="#17334c" stroke="#87bbeb" />
+  <text x="168" y="263" fill="#f4f8fc">대체 Pod Ready 및 서비스 지표 확인</text>
+  </g>
+</svg>
