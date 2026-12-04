@@ -115,3 +115,5 @@ python3 interpret.py
 - IETF RFC 9989, 2026년 5월. DMARC 정렬과 수신 평가. RFC 7489 및 9091을 대체합니다. [RFC 9989](https://www.rfc-editor.org/rfc/rfc9989.html)
 - IETF RFC 8617, 2019년 7월. 실험적 ARC 프로토콜, §4–5의 ARC 세트와 체인 검증. [RFC 8617](https://www.rfc-editor.org/rfc/rfc8617.html)
 - Microsoft Learn, 검토일 기준 클라우드 사서함 제품 문서. 복합 인증 결과와 이유 코드. [클라우드 조직의 스팸 방지 메시지 헤더](https://learn.microsoft.com/en-us/defender-office-365/message-headers-eop-mdo)
+
+[DSN 원본에서 수신자별 배달 결과 확인하기]({{ '/ko/wiki/smtp-dsn-recipient-evidence/' | relative_url }})

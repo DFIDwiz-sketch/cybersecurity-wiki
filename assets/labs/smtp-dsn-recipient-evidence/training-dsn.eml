@@ -1,0 +1,41 @@
+From: Mail Delivery Subsystem <postmaster@relay.training.invalid>
+To: returns@sender.training.invalid
+Date: Sat, 05 Dec 2026 10:15:00 +0000
+Message-ID: <report-42@relay.training.invalid>
+Subject: Training delivery status notice
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=delivery-status;
+ boundary="wiki-dsn-training"
+
+--wiki-dsn-training
+Content-Type: text/plain; charset=us-ascii
+
+Synthetic training notice. Read the machine-readable part for each recipient.
+
+--wiki-dsn-training
+Content-Type: message/delivery-status
+
+Original-Envelope-Id: training-tx-42
+Reporting-MTA: dns; relay.training.invalid
+Arrival-Date: Sat, 05 Dec 2026 09:05:00 +0000
+
+Final-Recipient: rfc822; accepted@receiver.training.invalid
+Action: delivered
+Status: 2.0.0
+
+Original-Recipient: rfc822; help@receiver.training.invalid
+Final-Recipient: rfc822; team@receiver.training.invalid
+Action: delayed
+Status: 4.2.0
+Remote-MTA: dns; mx.receiver.training.invalid
+Diagnostic-Code: smtp; 451 4.2.0
+ temporary mailbox issue
+Last-Attempt-Date: Sat, 05 Dec 2026 10:14:00 +0000
+Will-Retry-Until: Sun, 06 Dec 2026 09:05:00 +0000
+
+Final-Recipient: rfc822; expired@receiver.training.invalid
+Action: failed
+Status: 4.4.7
+Last-Attempt-Date: Sat, 05 Dec 2026 10:10:00 +0000
+
+--wiki-dsn-training--

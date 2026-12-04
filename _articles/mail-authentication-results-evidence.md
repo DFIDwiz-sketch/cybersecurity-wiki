@@ -115,3 +115,5 @@ Reviewed 2026-12-04.
 - IETF RFC 9989, May 2026. DMARC alignment and receiver evaluation. It supersedes RFCs 7489 and 9091. [RFC 9989](https://www.rfc-editor.org/rfc/rfc9989.html)
 - IETF RFC 8617, July 2019. Experimental ARC protocol, ARC sets and chain validation in §§4–5. [RFC 8617](https://www.rfc-editor.org/rfc/rfc8617.html)
 - Microsoft Learn, cloud mailbox product documentation as viewed on the review date. Composite authentication results and reason codes. [Anti-spam message headers in cloud organizations](https://learn.microsoft.com/en-us/defender-office-365/message-headers-eop-mdo)
+
+[Correlate per-recipient results in the original DSN]({{ '/wiki/smtp-dsn-recipient-evidence/' | relative_url }})

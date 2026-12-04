@@ -106,3 +106,5 @@ translation_url: /wiki/smtp-delivery-evidence/
 ## SMTP 클라이언트 제출 조사
 
 보내는 앱이 제출 큐에 도달하기 전에 실패했다면 [STARTTLS, 연결 즉시 TLS와 AUTH 비교]({{ '/ko/wiki/smtp-submission-tls-evidence/' | relative_url }})에서 단계별 증거를 확인하세요.
+
+[DSN 원본에서 수신자별 배달 결과 확인하기]({{ '/ko/wiki/smtp-dsn-recipient-evidence/' | relative_url }})

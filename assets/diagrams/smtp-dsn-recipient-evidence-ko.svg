@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="280" viewBox="0 0 354 280" role="img" aria-labelledby="title desc">
+  <title id="title">DSN 수신자별 조사 흐름</title>
+  <desc id="desc">최상위 MIME 보고서에서 수신자별 결과를 읽고 신뢰하는 전송 기록과 대조합니다.</desc>
+  <rect width="354" height="280" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="41" fill="#fff" font-size="17" font-weight="700">원본 보고서</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">multipart/report 최상위 구조 확인</text>
+    <path d="M177 88 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="131" fill="#fff" font-size="17" font-weight="700">수신자별 결과 읽기</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">Action과 Status를 각각 기록</text>
+    <path d="M177 178 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="72" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="221" fill="#fff" font-size="17" font-weight="700">독립 기록과 대조</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">승인된 메시지 추적·큐 기록 확인</text>
+  </g>
+</svg>

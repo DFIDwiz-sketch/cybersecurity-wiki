@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="280" viewBox="0 0 354 280" role="img" aria-labelledby="title desc">
+  <title id="title">Review DSN claims per recipient</title>
+  <desc id="desc">Read recipient claims from the outer MIME report, then corroborate them with trusted transport evidence.</desc>
+  <rect width="354" height="280" rx="14" fill="#101b2d"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="12" y="14" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="41" fill="#fff" font-size="17" font-weight="700">Original report</text>
+    <text x="177" y="66" fill="#e1eef9" font-size="14">Check the outer multipart/report</text>
+    <path d="M177 88 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="104" width="330" height="72" rx="10" fill="#20374e" stroke="#78c7ff"/>
+    <text x="177" y="131" fill="#fff" font-size="17" font-weight="700">Per-recipient results</text>
+    <text x="177" y="156" fill="#e1eef9" font-size="14">Record both Action and Status</text>
+    <path d="M177 178 v12 m-4 -4 l4 4 4 -4" stroke="#78c7ff" stroke-width="2" fill="none"/>
+    <rect x="12" y="194" width="330" height="72" rx="10" fill="#20374e" stroke="#ffd495"/>
+    <text x="177" y="221" fill="#fff" font-size="17" font-weight="700">Independent evidence</text>
+    <text x="177" y="246" fill="#e1eef9" font-size="14">Compare trusted trace and queue history</text>
+  </g>
+</svg>

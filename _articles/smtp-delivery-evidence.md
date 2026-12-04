@@ -106,3 +106,5 @@ Use [MTA-STS and TLS-RPT evidence]({{ '/wiki/smtp-mta-sts-evidence/' | relative_
 ## Trace SMTP client submission
 
 [Compare STARTTLS, implicit TLS and AUTH]({{ '/wiki/smtp-submission-tls-evidence/' | relative_url }}) when the sending client may have failed before acceptance into the submission queue.
+
+[Correlate per-recipient results in the original DSN]({{ '/wiki/smtp-dsn-recipient-evidence/' | relative_url }})
