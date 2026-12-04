@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">로그 회전과 수집 연속성</title>
+  <desc id="desc">프로세스가 로그를 쓰면 회전이 경로가 가리키는 파일을 바꾸거나 같은 파일의 크기를 줄입니다. 파일 식별자와 수집 위치를 비교하고 적재 기록을 확인합니다.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui,sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="8" fill="#eaf1fc" stroke="#234980"/>
+    <text x="170" y="36" font-weight="700">프로세스가 로그를 기록</text>
+    <text x="170" y="57">열린 파일에는 장치 번호와 inode가 있음</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#38516c" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="8" fill="#e9f6ec" stroke="#23583a"/>
+    <text x="170" y="118" font-weight="700">로그 회전으로 파일 상태가 바뀜</text>
+    <text x="170" y="139">파일 식별자가 바뀌거나 크기가 줄어듦</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#38516c" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="8" fill="#f8efdd" stroke="#78541f"/>
+    <text x="170" y="200" font-weight="700">수집기가 읽기를 이어감</text>
+    <text x="170" y="221">오프셋과 최종 적재 기록 대조</text>
+  </g>
+</svg>

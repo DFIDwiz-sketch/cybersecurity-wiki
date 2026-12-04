@@ -114,3 +114,7 @@ Use [Linux mount namespace evidence]({{ '/wiki/linux-mount-view-evidence/' | rel
 ## Investigate file lock contention next
 
 [Linux file lock evidence]({{ '/wiki/linux-file-lock-evidence/' | relative_url }}) shows how different inodes at one pathname can each be locked, and how a duplicated descriptor can keep a lock active.
+
+## Follow collector continuity across rotation
+
+[Investigate missing and duplicate log events]({{ '/wiki/linux-log-rotation-collection-evidence/' | relative_url }}) by comparing rename-and-reopen, copytruncate, reader checkpoints and destination records.

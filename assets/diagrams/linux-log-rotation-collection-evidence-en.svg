@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Log rotation and collection continuity</title>
+  <desc id="desc">The writer appends to a file. Rotation can change the pathname binding or shrink the same file. Compare file identity and the reader checkpoint, then check delivered records.</desc>
+  <rect width="340" height="250" rx="12" fill="#f8fafc"/>
+  <g text-anchor="middle" fill="#172b46" font-family="system-ui,sans-serif" font-size="13">
+    <rect x="12" y="12" width="316" height="60" rx="8" fill="#eaf1fc" stroke="#234980"/>
+    <text x="170" y="36" font-weight="700">Writer appends events</text>
+    <text x="170" y="57">The open file has a device and inode</text>
+    <path d="M170 76v14m-4-4 4 4 4-4" fill="none" stroke="#38516c" stroke-width="2"/>
+    <rect x="12" y="94" width="316" height="60" rx="8" fill="#e9f6ec" stroke="#23583a"/>
+    <text x="170" y="118" font-weight="700">Rotation changes the file view</text>
+    <text x="170" y="139">New identity or smaller size</text>
+    <path d="M170 158v14m-4-4 4 4 4-4" fill="none" stroke="#38516c" stroke-width="2"/>
+    <rect x="12" y="176" width="316" height="60" rx="8" fill="#f8efdd" stroke="#78541f"/>
+    <text x="170" y="200" font-weight="700">Collector resumes reading</text>
+    <text x="170" y="221">Compare offset and downstream records</text>
+  </g>
+</svg>

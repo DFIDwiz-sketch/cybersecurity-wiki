@@ -114,3 +114,7 @@ python3 linux-open-file-lab.py
 ## 파일 잠금 경합 이어서 조사하기
 
 [Linux 파일 잠금 증거]({{ '/ko/wiki/linux-file-lock-evidence/' | relative_url }})에서 같은 경로에 새 inode가 생겼을 때 두 작업자가 잠금을 얻는 이유와, 복제된 디스크립터가 기존 잠금을 유지하는 조건을 확인하세요.
+
+## 회전 전후의 수집 연속성 확인
+
+[Linux 로그 회전 누락과 중복 조사]({{ '/ko/wiki/linux-log-rotation-collection-evidence/' | relative_url }})에서 파일 교체, copytruncate, 체크포인트와 적재 기록을 대조합니다.
