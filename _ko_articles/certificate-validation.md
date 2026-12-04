@@ -197,3 +197,5 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 인증서 유효기간 검사와 시계 동기화가 서로 영향을 주는 사례는 [NTS와 chrony 증거]({{ '/ko/wiki/nts-time-source-evidence/' | relative_url }})에서 볼 수 있습니다.
 
 중간 CA가 인증할 수 있는 이름의 범위는 [X.509 이름 제약 조사]({{ '/ko/wiki/certificate-name-constraints-evidence/' | relative_url }})에서 호스트명 검증과 비교해 보세요.
+
+- [RFC 3161 타임스탬프]({{ '/ko/wiki/rfc3161-timestamp-evidence/' | relative_url }})로 TSA 인증서의 용도와 토큰의 서명·시각·해시를 대조합니다.

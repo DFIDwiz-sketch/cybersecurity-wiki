@@ -197,3 +197,5 @@ Complete the chapter when you can draw issuance versus verification direction, i
 For an example of how certificate time checks interact with clock synchronization, see [Network Time Security and chrony evidence]({{ '/wiki/nts-time-source-evidence/' | relative_url }}).
 
 For a closer look at which identities an intermediate can certify, see [X.509 name constraints]({{ '/wiki/certificate-name-constraints-evidence/' | relative_url }}).
+
+- [RFC 3161 time-stamp evidence]({{ '/wiki/rfc3161-timestamp-evidence/' | relative_url }}) applies certificate purpose and trust checks to a signed time and imprint.
