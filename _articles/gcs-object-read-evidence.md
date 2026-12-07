@@ -104,3 +104,5 @@ Reviewed November 23, 2026. These references describe the current Google Cloud s
 [Compare · Amazon S3 object reads]({{ '/wiki/s3-object-read-evidence/' | relative_url }}) · [Related · Investigate audit log gaps]({{ '/wiki/cloudtrail-log-integrity/' | relative_url }})
 
 [Previous · Investigate service account impersonation]({{ '/wiki/gcp-service-account-impersonation-evidence/' | relative_url }})
+
+**Related reading** · [Investigate a blocked permission with IAM Deny]({{ '/wiki/gcp-iam-deny-evidence/' | relative_url }}).

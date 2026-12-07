@@ -106,3 +106,5 @@ Reviewed November 26, 2026. Scope is the Google Cloud IAM Credentials v1 access-
 - Detection and containment. [Security Command Center finding](https://docs.cloud.google.com/security-command-center/docs/findings/threats/anomalous-sa-delegation-impersonator-data-access) · [Compromised-credential response](https://docs.cloud.google.com/docs/security/compromised-credentials) · [Disable a service account](https://docs.cloud.google.com/iam/docs/reference/rest/v1/projects.serviceAccounts/disable)
 
 [Next · Investigate a Cloud Storage object read]({{ '/wiki/gcs-object-read-evidence/' | relative_url }}) · [Compare · AWS IAM roles and CloudTrail]({{ '/wiki/aws-iam-role-evidence/' | relative_url }})
+
+**Related reading** · [Investigate a blocked permission with IAM Deny]({{ '/wiki/gcp-iam-deny-evidence/' | relative_url }}).

@@ -106,3 +106,5 @@ python3 gcp-service-account-impersonation.py gcp-service-account-impersonation-c
 - 탐지와 차단. [Security Command Center 탐지](https://docs.cloud.google.com/security-command-center/docs/findings/threats/anomalous-sa-delegation-impersonator-data-access) · [자격 증명 노출 대응](https://docs.cloud.google.com/docs/security/compromised-credentials) · [서비스 계정 비활성화](https://docs.cloud.google.com/iam/docs/reference/rest/v1/projects.serviceAccounts/disable)
 
 [다음 글 · Cloud Storage 객체 읽기 조사]({{ '/ko/wiki/gcs-object-read-evidence/' | relative_url }}) · [비교 · AWS IAM 역할과 CloudTrail]({{ '/ko/wiki/aws-iam-role-evidence/' | relative_url }})
+
+**이어 읽기** · [IAM Deny로 권한 거부 원인 찾기]({{ '/ko/wiki/gcp-iam-deny-evidence/' | relative_url }}).

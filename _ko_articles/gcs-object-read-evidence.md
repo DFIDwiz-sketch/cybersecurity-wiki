@@ -104,3 +104,5 @@ no_matching_entry: no_event_observed
 [비교 · Amazon S3 객체 읽기]({{ '/ko/wiki/s3-object-read-evidence/' | relative_url }}) · [관련 · 감사 로그 공백 조사]({{ '/ko/wiki/cloudtrail-log-integrity/' | relative_url }})
 
 [이전 글 · 서비스 계정 위임 조사]({{ '/ko/wiki/gcp-service-account-impersonation-evidence/' | relative_url }})
+
+**이어 읽기** · [IAM Deny로 권한 거부 원인 찾기]({{ '/ko/wiki/gcp-iam-deny-evidence/' | relative_url }}).

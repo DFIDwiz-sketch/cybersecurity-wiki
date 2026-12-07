@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ko" viewBox="0 0 520 370" role="img" aria-labelledby="title desc">
+  <title id="title">대상 리소스에서 Google Cloud IAM 거부 평가하기</title>
+  <desc id="desc">대상 리소스의 계층을 찾습니다. 상속된 거부 규칙이 적용되면 차단됩니다. 적용되는 거부가 없으면 허용과 나머지 제어를 확인합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker>
+  </defs>
+  <rect x="1" y="1" width="518" height="368" rx="14" fill="#f8fafc" stroke="#94a3b8"/>
+  <g stroke-width="2">
+    <rect x="28" y="22" width="464" height="72" rx="10" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="28" y="126" width="464" height="72" rx="10" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="18" y="250" width="230" height="89" rx="10" fill="#fff1f2" stroke="#be123c"/>
+    <rect x="272" y="250" width="230" height="89" rx="10" fill="#ecfdf5" stroke="#047857"/>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M260 95V122"/>
+    <path d="M260 199V222H133V246"/>
+    <path d="M260 199V222H387V246"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#0f172a" text-anchor="middle">
+    <g font-size="22" font-weight="700">
+      <text x="260" y="52">대상 리소스</text>
+      <text x="260" y="156">상속된 규칙 확인</text>
+      <text x="133" y="283">거부 규칙 적용</text>
+      <text x="387" y="283">적용되는 거부 없음</text>
+    </g>
+    <g font-size="16">
+      <text x="260" y="77">객체 → 프로젝트 → 폴더 → 조직</text>
+      <text x="260" y="181">주체와 권한 → 예외 → 조건</text>
+      <text x="133" y="313">해당 권한 사용 차단</text>
+      <text x="387" y="313">허용과 다른 접근 제어 확인</text>
+    </g>
+  </g>
+</svg>
