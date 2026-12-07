@@ -107,3 +107,5 @@ CSV는 Windows 원본 XML에서 구분할 항목을 설명하기 위해 만든 *
 [이전 · AD 기초]({{ '/ko/wiki/active-directory-fundamentals/' | relative_url }}) · [다음 · Windows 로그 연속성]({{ '/ko/wiki/windows-log-continuity/' | relative_url }})
 
 [SID 이력에서 계정 잠금·비활성화·삭제 구분하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+[세분화 암호 정책으로 실제 적용된 PSO 확인하기]({{ '/ko/wiki/ad-fine-grained-password-policy-evidence/' | relative_url }}).

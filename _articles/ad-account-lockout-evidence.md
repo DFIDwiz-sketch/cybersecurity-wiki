@@ -107,3 +107,5 @@ Reviewed 2026-11-22. The Windows Security event pages are legacy schema referenc
 [Previous · AD fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · Windows log continuity]({{ '/wiki/windows-log-continuity/' | relative_url }})
 
 [Distinguish account lockout, disablement and deletion in a SID timeline]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+[Find the effective fine-grained password policy]({{ '/wiki/ad-fine-grained-password-policy-evidence/' | relative_url }}).
