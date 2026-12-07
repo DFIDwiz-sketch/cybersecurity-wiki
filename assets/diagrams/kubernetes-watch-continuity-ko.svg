@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" role="img" aria-labelledby="title desc">
+<title id="title">Kubernetes watch 복구</title>
+<desc id="desc">목록으로 watch를 시작합니다. 연결이 끊기면 체크포인트부터 재개를 시도하고, 410이면 목록을 다시 읽고 공백을 기록합니다.</desc>
+<rect x="1" y="1" width="418" height="338" rx="18" fill="#0f172a" stroke="#475569"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#94a3b8"/></marker></defs>
+<g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)">
+<path d="M210 72V91"/><path d="M210 136V155"/>
+<path d="M210 202V217H110V235"/><path d="M210 202V217H310V235"/>
+<path d="M110 274V290"/><path d="M310 274V290"/></g>
+<rect x="72" y="27" width="276" height="45" rx="9" fill="#1e293b" stroke="#6ed3ea"/>
+<text x="210" y="49.5" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">목록 전체 가져오기</text>
+<rect x="72" y="92" width="276" height="44" rx="9" fill="#1e293b" stroke="#6ed3ea"/>
+<text x="210" y="114" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">watch 이벤트 반영</text>
+<rect x="72" y="156" width="276" height="46" rx="9" fill="#1e293b" stroke="#6ed3ea"/>
+<text x="210" y="179" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">저장한 위치로 재연결</text>
+<rect x="19" y="236" width="182" height="38" rx="9" fill="#1e293b" stroke="#6ed3ea"/>
+<text x="110" y="255" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">커서 수락</text>
+<rect x="19" y="291" width="182" height="35" rx="9" fill="#1e293b" stroke="#6ed3ea"/>
+<text x="110" y="308.5" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">감시 재개</text>
+<rect x="219" y="236" width="182" height="38" rx="9" fill="#1e293b" stroke="#f2bd67"/>
+<text x="310" y="255" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">HTTP 또는 스트림 410</text>
+<rect x="219" y="291" width="182" height="35" rx="9" fill="#1e293b" stroke="#f2bd67"/>
+<text x="310" y="308.5" dominant-baseline="central" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16">재조회 후 공백 기록</text>
+</svg>

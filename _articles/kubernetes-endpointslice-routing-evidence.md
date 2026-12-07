@@ -98,3 +98,5 @@ Reviewed **2026-11-27** against Kubernetes v1.36 documentation. Consult the vers
 - [Kubernetes EndpointSlice v1 API · fields and omitted condition values](https://v1-36.docs.kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1/)
 - [Kubernetes v1.36 Services · ports, selectorless and headless Services](https://v1-36.docs.kubernetes.io/docs/concepts/services-networking/service/)
 - [Kubernetes v1.36 Service proxies · sync, Local policies and terminating endpoints](https://v1-36.docs.kubernetes.io/docs/reference/networking/virtual-ips/)
+
+Use [Kubernetes API watch continuity]({{ '/wiki/kubernetes-watch-continuity-evidence/' | relative_url }}) to determine whether changes between two snapshots can be observed after reconnecting.

@@ -98,3 +98,5 @@ python3 inspect_slices.py slice_cases.json
 - [Kubernetes EndpointSlice v1 API · 필드와 생략된 상태 값](https://v1-36.docs.kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1/)
 - [Kubernetes v1.36 Services · 포트, 선택자 없는 Service와 헤드리스 Service](https://v1-36.docs.kubernetes.io/docs/concepts/services-networking/service/)
 - [Kubernetes v1.36 Service 프록시 · 동기화, Local 정책 및 종료 중인 엔드포인트](https://v1-36.docs.kubernetes.io/docs/reference/networking/virtual-ips/)
+
+[Kubernetes API watch 연속성]({{ '/ko/wiki/kubernetes-watch-continuity-evidence/' | relative_url }})에서 재연결 뒤 두 스냅샷 사이의 변경을 확인할 수 있는 조건을 살펴보세요.

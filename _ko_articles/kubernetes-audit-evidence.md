@@ -149,3 +149,5 @@ UTC, 호출자, 컨텍스트, 대상과 결과를 기록하세요. 정책이 해
 노드 점검 중 퇴거가 지연되면 [PodDisruptionBudget에 따른 퇴거 조사]({{ '/ko/wiki/kubernetes-pdb-eviction-evidence/' | relative_url }})에서 감사 응답의 원인과 예산 상태를 대조해 보세요.
 
 [쿠버네티스에서 승인된 이미지와 실제 실행 매니페스트 대조하기]({{ '/ko/wiki/kubernetes-image-digest-evidence/' | relative_url }})
+
+장시간 요청을 조사하려면 [Kubernetes API watch 연속성]({{ '/ko/wiki/kubernetes-watch-continuity-evidence/' | relative_url }})에서 응답 시작과 실제 이벤트 수집을 구분하는 방법을 확인하세요.

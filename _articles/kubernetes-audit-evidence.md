@@ -149,3 +149,5 @@ Follow an accepted DELETE through object state and external cleanup in [Kubernet
 For a stalled node drain, see [PodDisruptionBudget eviction evidence]({{ '/wiki/kubernetes-pdb-eviction-evidence/' | relative_url }}) to correlate the audit result with the budget controller's status.
 
 [Compare an approved Kubernetes image with the manifest reported at runtime]({{ '/wiki/kubernetes-image-digest-evidence/' | relative_url }})
+
+For long-running requests, see [Kubernetes API watch continuity]({{ '/wiki/kubernetes-watch-continuity-evidence/' | relative_url }}) to distinguish response start from observed stream delivery.
