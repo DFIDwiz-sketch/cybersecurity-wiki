@@ -78,3 +78,5 @@ python3 pcap_snaplen_lab.py
 
 - [IETF OPSAWG · PCAP 파일 형식](https://datatracker.ietf.org/doc/draft-ietf-opsawg-pcap/), [PCAPNG 형식](https://datatracker.ietf.org/doc/draft-ietf-opsawg-pcapng/).
 - [Wireshark · 프레임 표시 필드](https://www.wireshark.org/docs/dfref/f/frame.html), [표시 필터 구문](https://www.wireshark.org/docs/man-pages/wireshark-filter.html), [TShark 매뉴얼](https://www.wireshark.org/docs/man-pages/tshark.html).
+
+캡처 길이가 짧을 때는 [패킷 체크섬 증거]({{ '/ko/wiki/packet-checksum-offload-evidence/' | relative_url }})에서 체크섬을 검증할 수 없는 경우와 완전한 패킷의 불일치를 구분하세요.

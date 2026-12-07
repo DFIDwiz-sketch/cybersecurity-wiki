@@ -87,3 +87,5 @@ Reviewed November 23, 2026. RFC 768 defines the wire header (1980). RFC 8085 pro
 ## Investigate ICMP errors that quote a datagram
 
 Continue with [Traceroute and ICMP evidence]({{ '/wiki/icmp-hop-evidence/' | relative_url }}) to compare original and quoted UDP packets in an IPv4 and IPv6 capture.
+
+Use [Packet checksum evidence]({{ '/wiki/packet-checksum-offload-evidence/' | relative_url }}) to compare IPv4 and IPv6 UDP checksums and account for sender-side offload.

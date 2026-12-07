@@ -87,3 +87,5 @@ python3 udp-datagram-evidence.py
 ## 데이터그램을 인용한 ICMP 오류 조사하기
 
 [Traceroute와 ICMP 조사]({{ '/ko/wiki/icmp-hop-evidence/' | relative_url }})에서 IPv4·IPv6 캡처의 UDP 원본과 인용 패킷을 대조합니다.
+
+[패킷 체크섬 증거]({{ '/ko/wiki/packet-checksum-offload-evidence/' | relative_url }})에서 IPv4·IPv6의 체크섬 규칙과 송신 오프로딩의 영향을 비교해 보세요.

@@ -78,3 +78,5 @@ Reviewed 2026-12-04. The IETF OPSAWG PCAP and PCAPNG documents are Internet-Draf
 
 - [IETF OPSAWG · PCAP capture file format](https://datatracker.ietf.org/doc/draft-ietf-opsawg-pcap/) and [PCAPNG format](https://datatracker.ietf.org/doc/draft-ietf-opsawg-pcapng/).
 - [Wireshark · Frame display fields](https://www.wireshark.org/docs/dfref/f/frame.html), [display filter syntax](https://www.wireshark.org/docs/man-pages/wireshark-filter.html) and [TShark manual](https://www.wireshark.org/docs/man-pages/tshark.html).
+
+When bytes are missing, use [Packet checksum evidence]({{ '/wiki/packet-checksum-offload-evidence/' | relative_url }}) to distinguish incomplete validation from a mismatch on a complete datagram.
