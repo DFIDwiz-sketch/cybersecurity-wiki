@@ -94,3 +94,5 @@ incomplete_binding: insufficient_evidence
 ## RBAC 권한이 생긴 경로 확인
 
 [Kubernetes RBAC 조사]({{ '/ko/wiki/kubernetes-rbac-evidence/' | relative_url }})에서 네임스페이스의 바인딩, 하위 리소스 규칙, 과거 사용 증거를 대조합니다.
+
+[EKS 서비스 계정의 AWS 웹 자격 증명 발급과 사용 연결하기]({{ '/ko/wiki/aws-web-identity-evidence/' | relative_url }})

@@ -159,3 +159,5 @@ lab-04와 lab-06의 발급 주체를 각각 찾고, lab-07을 왜 연결하지 �
 발급 연쇄와 출처 식별 값을 더 자세히 조사하려면 [AWS STS SourceIdentity 문서]({{ '/ko/wiki/aws-sts-source-identity-evidence/' | relative_url }})를 참고하세요.
 
 [외부 정책 경로와 AWS API 호출 기록 구분하기]({{ '/ko/wiki/aws-access-analyzer-external-evidence/' | relative_url }})
+
+[EKS 서비스 계정의 AWS 웹 자격 증명 발급과 사용 연결하기]({{ '/ko/wiki/aws-web-identity-evidence/' | relative_url }})

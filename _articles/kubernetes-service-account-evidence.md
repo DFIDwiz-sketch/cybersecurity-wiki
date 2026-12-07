@@ -94,3 +94,5 @@ Reviewed 2026-11-22. The projected bound token mechanism has been stable since v
 ## Trace the RBAC grant
 
 Use [Kubernetes RBAC evidence]({{ '/wiki/kubernetes-rbac-evidence/' | relative_url }}) to trace binding scope, subresource rules, and historical evidence of use.
+
+[Link EKS web identity issuance to downstream AWS API use]({{ '/wiki/aws-web-identity-evidence/' | relative_url }})
