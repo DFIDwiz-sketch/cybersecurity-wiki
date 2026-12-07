@@ -1,0 +1,91 @@
+[
+  {
+    "id": "explicit-with-backup",
+    "recipient_domain": "mail.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[10, "mx1.example.test."], [20, "mx2.example.test."]],
+    "addresses": {"mx1.example.test.": "address", "mx2.example.test.": "address"},
+    "expected": "explicit-candidate"
+  },
+  {
+    "id": "implicit-address",
+    "recipient_domain": "direct.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [],
+    "addresses": {"direct.example.test.": "address"},
+    "expected": "implicit-candidate"
+  },
+  {
+    "id": "null-with-web-address",
+    "recipient_domain": "web.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[0, "."]],
+    "addresses": {"web.example.test.": "address"},
+    "expected": "null-mx"
+  },
+  {
+    "id": "nonexistent-domain",
+    "recipient_domain": "absent.example.test.",
+    "mx_rcode": "NXDOMAIN",
+    "mx_records": [],
+    "addresses": {},
+    "expected": "domain-not-found"
+  },
+  {
+    "id": "resolver-failure",
+    "recipient_domain": "lookup.example.test.",
+    "mx_rcode": "SERVFAIL",
+    "mx_records": [],
+    "addresses": {},
+    "expected": "mx-lookup-temporary"
+  },
+  {
+    "id": "resolver-timeout",
+    "recipient_domain": "lookup.example.test.",
+    "mx_rcode": "timeout",
+    "mx_records": [],
+    "addresses": {},
+    "expected": "mx-lookup-temporary"
+  },
+  {
+    "id": "broken-explicit",
+    "recipient_domain": "broken.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[10, "missing-mx.example.test."]],
+    "addresses": {"broken.example.test.": "address", "missing-mx.example.test.": "no-address"},
+    "expected": "explicit-no-usable-address"
+  },
+  {
+    "id": "exchange-lookup-failure",
+    "recipient_domain": "pending.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[10, "pending-mx.example.test."]],
+    "addresses": {"pending-mx.example.test.": "temporary-error"},
+    "expected": "explicit-lookup-temporary"
+  },
+  {
+    "id": "mixed-root-exchange",
+    "recipient_domain": "mixed.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[0, "."], [10, "mx1.example.test."]],
+    "addresses": {"mx1.example.test.": "address"},
+    "expected": "invalid-root-exchange"
+  },
+  {
+    "id": "implicit-followup-missing",
+    "recipient_domain": "gap.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [],
+    "addresses": {},
+    "expected": "implicit-address-unknown"
+  },
+  {
+    "id": "configured-relay",
+    "via_relay": true,
+    "recipient_domain": "route.example.test.",
+    "mx_rcode": "NOERROR",
+    "mx_records": [[0, "."]],
+    "addresses": {},
+    "expected": "relay-route-check-next-hop"
+  }
+]

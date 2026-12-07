@@ -96,3 +96,5 @@ python3 review-dsn.py training-dsn.eml --self-test
 - IETF 2012년 2월 국제화 DSN과 검토일의 IANA 등록부. [RFC 6533](https://www.rfc-editor.org/rfc/rfc6533.html) · [SMTP 확장 상태 코드](https://www.iana.org/assignments/smtp-enhanced-status-codes/smtp-enhanced-status-codes.xhtml)
 - Microsoft Exchange Online. [NDR과 SMTP 오류](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/non-delivery-reports-in-exchange-online/non-delivery-reports-in-exchange-online) · [메시지 추적과 Extended 보고서](https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac)
 - Python 3.12 표준 라이브러리. [email.parser](https://docs.python.org/3.12/library/email.parser.html)
+
+[MX 조회와 Null MX로 SMTP 경로 조사하기]({{ '/ko/wiki/smtp-mx-routing-evidence/' | relative_url }}).

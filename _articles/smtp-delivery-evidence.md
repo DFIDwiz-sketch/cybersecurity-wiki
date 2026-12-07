@@ -108,3 +108,5 @@ Use [MTA-STS and TLS-RPT evidence]({{ '/wiki/smtp-mta-sts-evidence/' | relative_
 [Compare STARTTLS, implicit TLS and AUTH]({{ '/wiki/smtp-submission-tls-evidence/' | relative_url }}) when the sending client may have failed before acceptance into the submission queue.
 
 [Correlate per-recipient results in the original DSN]({{ '/wiki/smtp-dsn-recipient-evidence/' | relative_url }})
+
+[Investigate SMTP routing with MX and Null MX evidence]({{ '/wiki/smtp-mx-routing-evidence/' | relative_url }}).

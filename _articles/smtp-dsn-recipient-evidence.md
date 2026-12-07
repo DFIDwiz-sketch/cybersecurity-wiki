@@ -96,3 +96,5 @@ Reviewed 2026-12-05. The RFC publication dates describe the standards. The regis
 - IETF, February 2012, and the current IANA registry. [RFC 6533 internationalized DSNs](https://www.rfc-editor.org/rfc/rfc6533.html) · [SMTP enhanced status codes](https://www.iana.org/assignments/smtp-enhanced-status-codes/smtp-enhanced-status-codes.xhtml)
 - Microsoft Exchange Online documentation. [NDRs and SMTP errors](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/non-delivery-reports-in-exchange-online/non-delivery-reports-in-exchange-online) · [Message trace and Extended reports](https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac)
 - Python 3.12 standard library. [email.parser](https://docs.python.org/3.12/library/email.parser.html)
+
+[Investigate SMTP routing with MX and Null MX evidence]({{ '/wiki/smtp-mx-routing-evidence/' | relative_url }}).
