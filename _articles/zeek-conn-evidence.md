@@ -119,3 +119,5 @@ Next · [Correlate Zeek and Suricata with Community ID]({{ '/wiki/community-id-e
 ## Follow DNS transactions in the same capture
 
 [Read Zeek DNS transaction evidence]({{ '/wiki/zeek-dns-transaction-evidence/' | relative_url }}) to keep multiple questions per flow and compare a truncated UDP reply with a possible TCP follow-up.
+
+When several HTTP requests share a connection, use [Zeek HTTP file evidence]({{ '/wiki/zeek-http-file-evidence/' | relative_url }}) to narrow file observations by transaction depth and directional FUID.

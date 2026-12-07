@@ -1,0 +1,32 @@
+{
+  "provenance": "Synthetic HTTP and Files evidence. stream is a training-only source label.",
+  "http": [
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":1,"method":"GET","uri":"/manual.txt","status_code":200,"resp_fuids":["F-guide"]},
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":2,"method":"POST","uri":"/form","status_code":200,"orig_fuids":["F-form"],"resp_fuids":["F-ack"]},
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":3,"method":"GET","uri":"/large.txt","status_code":200,"resp_fuids":["F-limit"]},
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":4,"method":"GET","uri":"/part.txt","status_code":206,"resp_fuids":["F-range"]},
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":5,"method":"GET","uri":"/gap.txt","status_code":200,"resp_fuids":["F-gap"]},
+    {"stream":"sensor-demo-A","uid":"C-demo","trans_depth":6,"method":"GET","uri":"/unknown.txt","status_code":200,"resp_fuids":["F-unknown"]},
+    {"stream":"sensor-demo-B","uid":"C-demo","trans_depth":1,"method":"GET","uri":"/manual.txt","status_code":200,"resp_fuids":["F-guide"]}
+  ],
+  "files": [
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-guide","source":"HTTP","is_orig":false,"seen_bytes":18,"total_bytes":18,"missing_bytes":0,"overflow_bytes":0,"timedout":false,"extracted":"demo-guide.txt","extracted_cutoff":false},
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-form","source":"HTTP","is_orig":true,"seen_bytes":12,"total_bytes":12,"missing_bytes":0,"overflow_bytes":0,"timedout":false},
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-limit","source":"HTTP","is_orig":false,"seen_bytes":200,"total_bytes":200,"missing_bytes":0,"overflow_bytes":0,"timedout":false,"extracted":"demo-limit.txt","extracted_cutoff":true},
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-range","source":"HTTP","is_orig":false,"seen_bytes":10,"total_bytes":10,"missing_bytes":0,"overflow_bytes":0,"timedout":false},
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-gap","source":"HTTP","is_orig":false,"seen_bytes":12,"total_bytes":18,"missing_bytes":6,"overflow_bytes":0,"timedout":false},
+    {"stream":"sensor-demo-A","uid":"C-demo","fuid":"F-unknown","source":"HTTP","is_orig":false,"seen_bytes":18,"missing_bytes":0,"overflow_bytes":0,"timedout":false},
+    {"stream":"sensor-demo-B","uid":"C-demo","fuid":"F-guide","source":"HTTP","is_orig":true,"seen_bytes":18,"total_bytes":18,"missing_bytes":0,"overflow_bytes":0,"timedout":false}
+  ],
+  "cases": [
+    {"name":"response-extraction","stream":"sensor-demo-A","uid":"C-demo","trans_depth":1,"direction":"resp","fuid":"F-guide","expected":"extraction-reported-verify-storage"},
+    {"name":"request-metadata","stream":"sensor-demo-A","uid":"C-demo","trans_depth":2,"direction":"orig","fuid":"F-form","expected":"file-metadata-only"},
+    {"name":"wrong-direction","stream":"sensor-demo-A","uid":"C-demo","trans_depth":2,"direction":"resp","fuid":"F-form","expected":"file-not-referenced-in-direction"},
+    {"name":"missing-file-row","stream":"sensor-demo-A","uid":"C-demo","trans_depth":2,"direction":"resp","fuid":"F-ack","expected":"file-row-missing"},
+    {"name":"cutoff","stream":"sensor-demo-A","uid":"C-demo","trans_depth":3,"direction":"resp","fuid":"F-limit","expected":"extraction-cutoff-reported"},
+    {"name":"range","stream":"sensor-demo-A","uid":"C-demo","trans_depth":4,"direction":"resp","fuid":"F-range","expected":"range-response-review"},
+    {"name":"byte-gap","stream":"sensor-demo-A","uid":"C-demo","trans_depth":5,"direction":"resp","fuid":"F-gap","expected":"analysis-gap-reported"},
+    {"name":"unknown-total","stream":"sensor-demo-A","uid":"C-demo","trans_depth":6,"direction":"resp","fuid":"F-unknown","expected":"completeness-unverified"},
+    {"name":"conflict-in-other-stream","stream":"sensor-demo-B","uid":"C-demo","trans_depth":1,"direction":"resp","fuid":"F-guide","expected":"file-context-conflict"}
+  ]
+}

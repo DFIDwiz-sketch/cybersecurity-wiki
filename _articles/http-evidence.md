@@ -140,3 +140,5 @@ Use [HTTP Range Requests and Partial Download Evidence]({{ '/wiki/http-range-evi
 ## Read interim responses
 
 [100 Continue and 103 Early Hints]({{ '/wiki/http-interim-response-evidence/' | relative_url }}) traces request-body transfer and final outcomes with five loopback controls.
+
+For uploads and downloads, use [Zeek HTTP file evidence]({{ '/wiki/zeek-http-file-evidence/' | relative_url }}) to distinguish observed file content from an extracted copy.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="328" viewBox="0 0 416 328" role="img" aria-labelledby="name details">
+<title id="name">Trace a Zeek HTTP file observation</title>
+<desc id="details">Select a transaction by connection UID and depth. Choose a request or response FUID, match files.log, and verify any reported artifact separately.</desc>
+<rect x="1" y="1" width="414" height="326" rx="15" fill="#111d2e" stroke="#637c98"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a6bbd0"/></marker></defs>
+<g fill="none" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)">
+<path d="M208 60V74"/><path d="M208 116V127H106V142"/><path d="M208 116V127H310V142"/>
+<path d="M106 184V195H208V215"/><path d="M310 184V195H208V215"/><path d="M208 257V273"/></g>
+<rect x="69" y="18" width="278" height="42" rx="9" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="208" y="45" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">conn.log · scope and UID</text>
+<rect x="69" y="75" width="278" height="42" rx="9" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="208" y="102" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">http.log · transaction depth</text>
+<rect x="17" y="143" width="178" height="42" rx="9" fill="#1c2c42" stroke="#f2bf6d"/>
+<text x="106" y="170" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Request · orig_fuids</text>
+<rect x="221" y="143" width="178" height="42" rx="9" fill="#1c2c42" stroke="#f2bf6d"/>
+<text x="310" y="170" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Response · resp_fuids</text>
+<rect x="69" y="216" width="278" height="42" rx="9" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="208" y="243" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">files.log · match FUID</text>
+<rect x="69" y="274" width="278" height="42" rx="9" fill="#1c2c42" stroke="#f2bf6d"/>
+<text x="208" y="301" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Verify any stored artifact</text>
+</svg>
