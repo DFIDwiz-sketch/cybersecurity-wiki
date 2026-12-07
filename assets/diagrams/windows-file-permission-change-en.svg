@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="248" viewBox="0 0 378 248" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Windows file permission evidence</title>
+  <desc id="desc">A change event and a later access observation answer different questions.</desc>
+  <rect x="1" y="1" width="376" height="246" rx="14" fill="#12232f" stroke="#5f8192"/>
+  <g fill="#19394a" stroke="#6d9bae">
+    <rect x="43" y="16" width="292" height="62" rx="8"/>
+    <rect x="12" y="130" width="170" height="92" rx="8"/>
+    <rect x="196" y="130" width="170" height="92" rx="8"/>
+  </g>
+  <path d="M189 82v21H97v23m-4-5 4 5 4-5M189 103h92v23m-4-5 4 5 4-5" fill="none" stroke="#85efc4" stroke-width="2"/>
+  <g text-anchor="middle" font-family="system-ui,'Noto Sans KR',sans-serif" fill="#f3fbff">
+    <text x="189" y="40" font-size="15" font-weight="700">Audit coverage</text>
+    <text x="189" y="61" font-size="13">Effective audit policy and matching SACL</text>
+    <text x="97" y="156" font-size="14" fill="#a5f4d3">Permission change · 4670</text>
+    <text x="97" y="177" font-size="11.5">Who changed which object?</text>
+    <text x="97" y="198" font-size="12">Compare OldSd and NewSd</text>
+    <text x="281" y="156" font-size="14" fill="#a5f4d3">Access right used · 4663</text>
+    <text x="281" y="177" font-size="11.5">Which audited right was used?</text>
+    <text x="281" y="198" font-size="12">Check actor, file and time</text>
+  </g>
+</svg>

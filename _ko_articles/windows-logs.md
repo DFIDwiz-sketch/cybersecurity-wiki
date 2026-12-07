@@ -76,3 +76,5 @@ updated: "2026-10-17"
 [장치 인식에서 파일 접근까지]({{ '/ko/wiki/windows-removable-storage-evidence/' | relative_url }})에서 6416·4656·4663을 구분하고 드라이브 문자를 사건 시각의 볼륨과 대조하세요.
 
 [캐시된 도메인 로그온과 계정 상태 대조하기]({{ '/ko/wiki/windows-cached-domain-logon-evidence/' | relative_url }})
+
+[보안 이벤트 4670으로 NTFS 파일 권한 변경 조사하기]({{ '/ko/wiki/windows-file-permission-change-evidence/' | relative_url }})

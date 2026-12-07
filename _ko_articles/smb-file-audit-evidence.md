@@ -94,3 +94,5 @@ SMB는 이름이 붙은 **공유**를 네트워크에 제공합니다. 클라이
 [NTFS USN 변경 저널 조사]({{ '/ko/wiki/ntfs-usn-evidence/' | relative_url }}). 파일 이름 변경을 추적하고 저널 공백과 미관측을 구분합니다.
 
 [SMB 3 암호화 증거]({{ '/ko/wiki/smb3-encryption-evidence/' | relative_url }})에서 네트워크 캡처에 보이는 정보와 호스트에서 더 확인할 정보를 비교하세요.
+
+[보안 이벤트 4670으로 NTFS 파일 권한 변경 조사하기]({{ '/ko/wiki/windows-file-permission-change-evidence/' | relative_url }})

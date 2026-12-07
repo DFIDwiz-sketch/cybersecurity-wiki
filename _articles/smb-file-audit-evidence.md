@@ -94,3 +94,5 @@ Reviewed 21 November 2026. Microsoft's individual event schemas are Windows 10-e
 [Investigate the NTFS USN Journal]({{ '/wiki/ntfs-usn-evidence/' | relative_url }}). Follow file renames and distinguish journal gaps from missing changes.
 
 Compare what the capture can show with what you need from endpoint records in [SMB 3 encryption evidence]({{ '/wiki/smb3-encryption-evidence/' | relative_url }}).
+
+[Investigate NTFS file permission changes with Security event 4670]({{ '/wiki/windows-file-permission-change-evidence/' | relative_url }})

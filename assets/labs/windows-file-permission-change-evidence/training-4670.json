@@ -1,0 +1,11 @@
+[
+  {"case":"allow-added","OldSd":"D:(A;;FA;;;BA)","NewSd":"D:(A;;FA;;;BA)(A;;FR;;;AU)","expected":"ace-delta"},
+  {"case":"deny-removed","OldSd":"D:(D;;FW;;;AU)(A;;FA;;;BA)","NewSd":"D:(A;;FA;;;BA)","expected":"ace-delta"},
+  {"case":"inherited-entry","OldSd":"D:AI(A;;FA;;;BA)","NewSd":"D:AI(A;;FA;;;BA)(A;ID;FR;;;AU)","expected":"ace-delta"},
+  {"case":"protected-and-added","OldSd":"D:(A;;FA;;;BA)","NewSd":"D:P(A;;FA;;;BA)(A;;FR;;;AU)","expected":"dacl-flags-changed+ace-delta"},
+  {"case":"order-only","OldSd":"D:(D;;FW;;;AU)(A;;FA;;;BA)","NewSd":"D:(A;;FA;;;BA)(D;;FW;;;AU)","expected":"order-changed"},
+  {"case":"duplicate-count","OldSd":"D:(A;;FR;;;AU)(A;;FR;;;AU)","NewSd":"D:(A;;FR;;;AU)","expected":"ace-delta"},
+  {"case":"missing-old","OldSd":null,"NewSd":"D:(A;;FR;;;AU)","expected":"missing-descriptor"},
+  {"case":"unsupported-owner-segment","OldSd":"O:BUD:(A;;FR;;;AU)","NewSd":"O:BAD:(A;;FR;;;AU)","expected":"unsupported-descriptor"},
+  {"case":"empty-unchanged","OldSd":"D:","NewSd":"D:","expected":"no-delta-in-subset"}
+]

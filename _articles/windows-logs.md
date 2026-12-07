@@ -76,3 +76,5 @@ Use [Windows privileged logon evidence]({{ '/wiki/windows-privileged-logon-evide
 [Trace device recognition to file access]({{ '/wiki/windows-removable-storage-evidence/' | relative_url }}) to distinguish 6416, 4656 and 4663 and recover the drive mapping that applied at the time.
 
 [Correlate cached domain logon with account state]({{ '/wiki/windows-cached-domain-logon-evidence/' | relative_url }})
+
+[Investigate NTFS file permission changes with Security event 4670]({{ '/wiki/windows-file-permission-change-evidence/' | relative_url }})
