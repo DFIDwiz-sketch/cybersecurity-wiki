@@ -102,3 +102,5 @@ Reviewed 21 November 2026. Microsoft lists Windows 10, Windows 11 and Windows Se
 [Investigate Authenticode signature, exact file hash, and App Control evidence]({{ '/wiki/windows-authenticode-evidence/' | relative_url }})
 
 For a separate control that evaluates selected risky behaviors, see [Defender ASR rule evidence]({{ '/wiki/windows-asr-rule-evidence/' | relative_url }}).
+
+For driver investigations, see [Windows kernel driver evidence]({{ '/wiki/windows-driver-load-evidence/' | relative_url }}) to correlate audit or block decisions with independent Sysmon load observations.

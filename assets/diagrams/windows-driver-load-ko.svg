@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="365" viewBox="0 0 400 365" role="img" aria-labelledby="heading description">
+<title id="heading">Windows 커널 드라이버 활동 증거</title>
+<desc id="description">드라이버 등록, 코드 무결성 정책 판정, Sysmon 로드 관측, 현재 인벤토리를 각각 확인하세요.</desc>
+<rect x="1" y="1" width="398" height="363" rx="18" fill="#0f172a" stroke="#475569"/>
+<path d="M33 44V317" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="33" cy="50" r="14" fill="#104a56" stroke="#78dcdf"/>
+<text x="33" y="50" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="system-ui, sans-serif" font-size="15">1</text>
+<rect x="57" y="16" width="323" height="68" rx="10" fill="#1e293b" stroke="#5abaa2"/>
+<text x="73" y="42" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">서비스 등록</text>
+<text x="73" y="65" fill="#cfdeef" font-family="system-ui, sans-serif" font-size="15">드라이버 서비스 항목과 설정 경로</text>
+<circle cx="33" cy="136" r="14" fill="#104a56" stroke="#78dcdf"/>
+<text x="33" y="136" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="system-ui, sans-serif" font-size="15">2</text>
+<rect x="57" y="102" width="323" height="68" rx="10" fill="#1e293b" stroke="#5abaa2"/>
+<text x="73" y="128" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">시도에 대한 정책 판정</text>
+<text x="73" y="151" fill="#cfdeef" font-family="system-ui, sans-serif" font-size="15">코드 무결성 감사 또는 차단</text>
+<circle cx="33" cy="222" r="14" fill="#104a56" stroke="#78dcdf"/>
+<text x="33" y="222" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="system-ui, sans-serif" font-size="15">3</text>
+<rect x="57" y="188" width="323" height="68" rx="10" fill="#1e293b" stroke="#5abaa2"/>
+<text x="73" y="214" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">로드 관측</text>
+<text x="73" y="237" fill="#cfdeef" font-family="system-ui, sans-serif" font-size="15">Sysmon 이벤트 6</text>
+<circle cx="33" cy="308" r="14" fill="#104a56" stroke="#78dcdf"/>
+<text x="33" y="308" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="system-ui, sans-serif" font-size="15">4</text>
+<rect x="57" y="274" width="323" height="68" rx="10" fill="#1e293b" stroke="#5abaa2"/>
+<text x="73" y="300" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">현재 인벤토리</text>
+<text x="73" y="323" fill="#cfdeef" font-family="system-ui, sans-serif" font-size="15">조회 시점의 드라이버 서비스 상태</text>
+</svg>

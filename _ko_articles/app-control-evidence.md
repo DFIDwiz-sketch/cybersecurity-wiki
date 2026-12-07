@@ -102,3 +102,5 @@ $events | ForEach-Object { $_.ToXml() }
 [Authenticode 서명, 전체 파일 해시, App Control 증거 대조하기]({{ '/ko/wiki/windows-authenticode-evidence/' | relative_url }})
 
 위험 행동을 평가하는 별도 통제의 사례는 [Defender ASR 규칙 기록]({{ '/ko/wiki/windows-asr-rule-evidence/' | relative_url }})에서 확인하세요.
+
+드라이버를 조사할 때는 [Windows 커널 드라이버 증거]({{ '/ko/wiki/windows-driver-load-evidence/' | relative_url }})에서 감사·차단 판정과 Sysmon 로드 증거를 구분하세요.
