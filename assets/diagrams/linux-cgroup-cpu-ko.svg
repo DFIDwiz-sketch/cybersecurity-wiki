@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="300" viewBox="0 0 374 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Linux cgroup CPU 증거</title>
+  <desc id="desc">상위 그룹과 서비스 그룹의 설정·카운터를 읽고 CPU 대기와 애플리케이션 응답 시각을 대조합니다.</desc>
+  <rect x="1" y="1" width="372" height="298" rx="14" fill="#10222f" stroke="#698c9f"/>
+  <g fill="#193947" stroke="#78a0b2">
+    <rect x="25" y="15" width="324" height="65" rx="8"/>
+    <rect x="25" y="111" width="324" height="65" rx="8"/>
+    <rect x="25" y="207" width="324" height="65" rx="8"/>
+  </g>
+  <path d="M187 83v25m-4-5 4 5 4-5M187 179v25m-4-5 4 5 4-5" fill="none" stroke="#8df4ce" stroke-width="2"/>
+  <g text-anchor="middle" font-family="system-ui,'Noto Sans KR',sans-serif" fill="#f2fbff">
+    <text x="187" y="40" font-size="16" font-weight="700" fill="#a3f2d3">상위 cgroup</text>
+    <text x="187" y="63" font-size="13">할당량과 상위 제한 카운터</text>
+    <text x="187" y="136" font-size="16" font-weight="700" fill="#a3f2d3">서비스 cgroup</text>
+    <text x="187" y="159" font-size="13">로컬 할당량·사용량·제한 카운터</text>
+    <text x="187" y="232" font-size="16" font-weight="700" fill="#a3f2d3">서비스 타임라인</text>
+    <text x="187" y="255" font-size="13">CPU PSI와 요청 지연 대조</text>
+  </g>
+</svg>

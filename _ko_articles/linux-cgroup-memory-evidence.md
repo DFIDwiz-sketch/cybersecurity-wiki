@@ -115,3 +115,5 @@ python3 linux-cgroup-memory-evidence.py linux-cgroup-memory-cases.json
 ## Kubernetes 재시작에서 OOM 대조하기
 
 [Kubernetes 프로브 조사]({{ '/ko/wiki/kubernetes-probe-evidence/' | relative_url }})에서 같은 컨테이너 인스턴스의 OOM 종료 기록과 kubelet 종료 조치를 대조하는 방법을 확인하세요.
+
+[cgroup v2에서 CPU 할당량 제한과 CPU 대기 구분하기]({{ '/ko/wiki/linux-cgroup-cpu-evidence/' | relative_url }})

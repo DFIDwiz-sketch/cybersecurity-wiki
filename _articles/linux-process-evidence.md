@@ -143,3 +143,5 @@ Reviewed November 20, 2026. Source versions below describe the documented covera
 To connect process evidence to a supervised runtime cycle, see [systemd service invocation evidence]({{ '/wiki/systemd-service-invocation-evidence/' | relative_url }}).
 
 [Verify a live process collection with pidfd]({{ '/wiki/linux-pidfd-collection-evidence/' | relative_url }})
+
+[Separate cgroup v2 CPU bandwidth throttling from CPU pressure]({{ '/wiki/linux-cgroup-cpu-evidence/' | relative_url }})

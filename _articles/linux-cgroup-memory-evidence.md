@@ -115,3 +115,5 @@ Reviewed November 26, 2026. The chapter covers the current documented cgroup v2 
 ## Correlate OOM with Kubernetes restarts
 
 Use [Kubernetes probe evidence]({{ '/wiki/kubernetes-probe-evidence/' | relative_url }}) to compare an OOM termination with a kubelet stop on the same container instance.
+
+[Separate cgroup v2 CPU bandwidth throttling from CPU pressure]({{ '/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
