@@ -108,3 +108,5 @@ Reviewed 2026-11-22. The RFC dates identify the specification versions. The Open
 ## Investigate CAA issuance policy
 
 [DNS CAA Issuance Evidence]({{ '/wiki/dns-caa-issuance-evidence/' | relative_url }}) traces which DNS record set a certificate authority evaluates during issuance.
+
+[Verify the certificate and edge signing key in TLS delegated credentials]({{ '/wiki/tls-delegated-credential-evidence/' | relative_url }})

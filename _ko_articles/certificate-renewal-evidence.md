@@ -108,3 +108,5 @@ python3 certificate-renewal-lab.py
 ## DNS CAA 발급 정책 확인하기
 
 [DNS CAA 발급 조사]({{ '/ko/wiki/dns-caa-issuance-evidence/' | relative_url }})에서 인증기관이 어느 DNS 레코드 집합을 발급 정책으로 보는지 확인합니다.
+
+[TLS 위임 자격 증명에서 인증서와 엣지 서명 키 검증하기]({{ '/ko/wiki/tls-delegated-credential-evidence/' | relative_url }})

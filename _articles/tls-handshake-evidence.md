@@ -143,3 +143,5 @@ Continue with [TLS ALPN evidence]({{ '/wiki/tls-alpn-evidence/' | relative_url }
 ## Trace application channel binding
 
 [TLS 1.3 channel-binding evidence]({{ '/wiki/tls-exporter-channel-binding-evidence/' | relative_url }}) follows exporter values across TLS termination and shows why handshake and application authentication results can differ.
+
+[Verify the certificate and edge signing key in TLS delegated credentials]({{ '/wiki/tls-delegated-credential-evidence/' | relative_url }})
