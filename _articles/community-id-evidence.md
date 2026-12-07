@@ -99,3 +99,5 @@ Reviewed November 20, 2026. The baseline is the Community ID v1 public reference
 ## Investigate the HTTP Transaction Behind an EVE Alert
 
 [Trace a Suricata EVE alert]({{ '/wiki/suricata-eve-transaction-evidence/' | relative_url }}) · Compare scoped flow and transaction IDs, then inspect packet verdicts.
+
+[Compare passive observations with endpoint evidence for a QUIC path change]({{ '/wiki/quic-path-change-evidence/' | relative_url }})

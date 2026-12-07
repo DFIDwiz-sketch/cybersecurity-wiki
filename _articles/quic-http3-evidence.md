@@ -119,3 +119,5 @@ Use [UDP datagram evidence]({{ '/wiki/udp-datagram-evidence/' | relative_url }})
 ## Follow ALPN negotiation evidence
 
 Compare the TLS negotiation evidence across transports in [TLS ALPN evidence]({{ '/wiki/tls-alpn-evidence/' | relative_url }}). Its loopback covers TCP-based TLS.
+
+[Compare passive observations with endpoint evidence for a QUIC path change]({{ '/wiki/quic-path-change-evidence/' | relative_url }})

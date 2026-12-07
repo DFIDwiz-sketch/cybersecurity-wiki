@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="288" viewBox="0 0 378 288" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">QUIC path change evidence</title>
+  <desc id="desc">The endpoint trace links two address pairs to one transport connection and reports validation for the candidate path.</desc>
+  <rect x="1" y="1" width="376" height="286" rx="14" fill="#10232e" stroke="#5e8192"/>
+  <g fill="#193949" stroke="#76a1b5">
+    <rect x="38" y="17" width="302" height="49" rx="8"/>
+    <rect x="15" y="112" width="165" height="66" rx="8"/>
+    <rect x="198" y="112" width="165" height="66" rx="8"/>
+    <rect x="38" y="210" width="302" height="60" rx="8"/>
+  </g>
+  <path d="M189 68v19H97v22m-4-5 4 5 4-5M189 87h91v22m-4-5 4 5 4-5M280 180v20h-91v7m-4-5 4 5 4-5" fill="none" stroke="#92f1ca" stroke-width="2"/>
+  <g font-family="system-ui,'Noto Sans KR',sans-serif" text-anchor="middle" fill="#f0faff">
+    <text x="189" y="47" font-weight="700" font-size="15">Endpoint trace · one QUIC connection</text>
+    <text x="97" y="139" font-size="14" fill="#a3f1d1">Existing path</text>
+    <text x="97" y="160" font-size="12">Original address and port</text>
+    <text x="280" y="139" font-size="14" fill="#a3f1d1">Candidate path</text>
+    <text x="280" y="160" font-size="12">New address or port</text>
+    <text x="189" y="234" font-weight="700" font-size="14">Check the endpoint path outcome</text>
+    <text x="189" y="253" font-size="12">Confirm request outcome separately</text>
+  </g>
+</svg>

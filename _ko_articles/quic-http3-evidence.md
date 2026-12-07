@@ -119,3 +119,5 @@ curl --http3 --max-time 15 --silent --show-error --output /dev/null \
 ## TLS에서 프로토콜을 어떻게 골랐는지 확인하기
 
 [TLS ALPN 조사]({{ '/ko/wiki/tls-alpn-evidence/' | relative_url }})에서 전송 방식에 따른 협상 증거를 비교하세요. 해당 루프백 실습은 TCP 위의 TLS를 다룹니다.
+
+[QUIC 경로 변경에서 센서 관측과 종단 기록 대조하기]({{ '/ko/wiki/quic-path-change-evidence/' | relative_url }})

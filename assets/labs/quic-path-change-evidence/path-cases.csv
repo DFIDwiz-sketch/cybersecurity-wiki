@@ -1,0 +1,10 @@
+case,before_tuple,after_tuple,before_dcid,after_dcid,before_trace,after_trace,path_validation
+wifi-to-cell,192.0.2.20:54123>203.0.113.10:443,198.51.100.72:60001>203.0.113.10:443,cid-a,cid-b,edge-a/conn-7,edge-a/conn-7,validated
+nat-candidate,198.51.100.72:60001>203.0.113.10:443,198.51.100.72:61002>203.0.113.10:443,cid-b,cid-b,edge-a/conn-7,edge-a/conn-7,validated
+unknown-path-result,192.0.2.20:54123>203.0.113.10:443,192.0.2.20:55000>203.0.113.10:443,cid-a,cid-a,edge-a/conn-8,edge-a/conn-8,unknown
+unsuccessful-probe,192.0.2.20:54123>203.0.113.10:443,198.51.100.72:60001>203.0.113.10:443,cid-a,cid-b,edge-a/conn-7,edge-a/conn-7,failed
+distinct-connections,192.0.2.20:54123>203.0.113.10:443,192.0.2.20:54123>203.0.113.10:443,cid-a,cid-b,edge-a/conn-9,edge-a/conn-10,unknown
+passive-match,198.51.100.72:60001>203.0.113.10:443,198.51.100.72:61002>203.0.113.10:443,cid-b,cid-b,,,unknown
+passive-changed,192.0.2.20:54123>203.0.113.10:443,198.51.100.72:60001>203.0.113.10:443,cid-a,cid-b,,,unknown
+passive-reused-tuple,192.0.2.20:54123>203.0.113.10:443,192.0.2.20:54123>203.0.113.10:443,cid-a,cid-b,,,unknown
+other-logger,192.0.2.20:54123>203.0.113.10:443,198.51.100.72:60001>203.0.113.10:443,cid-a,cid-b,edge-a/conn-7,edge-b/conn-7,unknown

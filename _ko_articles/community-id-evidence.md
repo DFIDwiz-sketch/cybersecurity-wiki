@@ -99,3 +99,5 @@ Z01·Z02·Z07에 대해 원본 ID, 발생 시각, 관측 지점과 남은 불확
 ## EVE 경보가 가리키는 HTTP 트랜잭션 조사
 
 [Suricata EVE 경보 추적하기]({{ '/ko/wiki/suricata-eve-transaction-evidence/' | relative_url }}) · 플로와 트랜잭션 ID의 범위를 맞춘 뒤 패킷 판정을 확인합니다.
+
+[QUIC 경로 변경에서 센서 관측과 종단 기록 대조하기]({{ '/ko/wiki/quic-path-change-evidence/' | relative_url }})
