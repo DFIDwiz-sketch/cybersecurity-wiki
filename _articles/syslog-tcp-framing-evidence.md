@@ -86,3 +86,5 @@ Reviewed 2026-12-04.
 - IETF April 2012 Historic description of legacy TCP syslog framing. [RFC 6587](https://www.rfc-editor.org/rfc/rfc6587.html#section-3.4)
 - IETF October 2024 update to cipher-suite requirements for secure syslog. [RFC 9662](https://www.rfc-editor.org/rfc/rfc9662.html)
 - rsyslog 8 documentation as viewed on the review date. [Forwarding output](https://docs.rsyslog.com/doc/configuration/modules/omfwd.html) · [TCP input framing support](https://docs.rsyslog.com/doc/reference/parameters/imtcp-supportoctetcountedframing.html)
+
+After confirming message boundaries, use [Syslog timestamp evidence]({{ '/wiki/syslog-timestamp-evidence/' | relative_url }}) to distinguish a header timestamp from receipt at a relay or collector.

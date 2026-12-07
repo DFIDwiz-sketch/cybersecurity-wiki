@@ -86,3 +86,5 @@ python3 review-syslog-frames.py
 - IETF 2012년 4월 Historic 문서. 기존 TCP syslog 프레이밍 설명. [RFC 6587](https://www.rfc-editor.org/rfc/rfc6587.html#section-3.4)
 - IETF 2024년 10월 보안 syslog 암호 스위트 갱신. [RFC 9662](https://www.rfc-editor.org/rfc/rfc9662.html)
 - 검토일 기준 rsyslog 8 문서. [전달 출력 설정](https://docs.rsyslog.com/doc/configuration/modules/omfwd.html) · [TCP 입력의 바이트 수 기반 프레이밍 지원](https://docs.rsyslog.com/doc/reference/parameters/imtcp-supportoctetcountedframing.html)
+
+프레임 경계를 확인한 뒤 [Syslog 타임스탬프 증거]({{ '/ko/wiki/syslog-timestamp-evidence/' | relative_url }})에서 메시지 헤더와 릴레이 수신 시각을 구분해 보세요.

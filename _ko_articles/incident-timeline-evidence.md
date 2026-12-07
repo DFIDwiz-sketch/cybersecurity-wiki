@@ -112,3 +112,5 @@ python3 time-correlation.py
 ## Windows 시스템 시각 변경 조사하기
 
 [이벤트 4616으로 시각 변경 재구성하기]({{ '/ko/wiki/windows-system-time-change-evidence/' | relative_url }})에서 원본 기록 순서와 변경 전후 시각을 확인하고 독립 관측과 대조하세요.
+
+syslog를 시간순으로 정리할 때는 [Syslog 타임스탬프 증거]({{ '/ko/wiki/syslog-timestamp-evidence/' | relative_url }})에서 원본 시계의 품질, 수신·저장 시각, 남은 불확실성을 확인하세요.

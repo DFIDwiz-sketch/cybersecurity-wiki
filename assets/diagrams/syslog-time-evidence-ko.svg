@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="398" viewBox="0 0 408 398" role="img" aria-labelledby="name details">
+<title id="name">Syslog 시각의 출처</title>
+<desc id="details">송신과 전달, 수집과 저장은 서로 다른 시각을 기록할 수 있습니다.</desc>
+<rect x="1" y="1" width="406" height="396" rx="15" fill="#101b2c" stroke="#637c98"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a6bbd0"/></marker></defs>
+<rect x="28" y="20" width="352" height="70" rx="10" fill="#1c2c42" stroke="#f2bf6d"/>
+<text x="204" y="46" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="650">송신 원본</text>
+<text x="204" y="70" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="16">헤더 시각과 시계 품질 기록</text>
+<path d="M204 91V114" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="116" width="352" height="70" rx="10" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="204" y="142" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="650">릴레이</text>
+<text x="204" y="166" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="16">로컬 수신 시각 관측 후 전달</text>
+<path d="M204 187V210" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="212" width="352" height="70" rx="10" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="204" y="238" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="650">수집기</text>
+<text x="204" y="262" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="16">자체 시계로 수신 시각 관측</text>
+<path d="M204 283V306" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="308" width="352" height="70" rx="10" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="204" y="334" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="650">색인 시스템</text>
+<text x="204" y="358" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="16">가능한 경우 저장 시각 기록</text>
+</svg>
