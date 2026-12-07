@@ -1,0 +1,10 @@
+case,tcp_peer,header,announced_source,edge_observations
+normal-v1,10.0.4.10,v1 TCP4,198.51.100.24:51540,198.51.100.24:51540
+normal-v2,10.0.4.10,v2 PROXY,[2001:db8::24]:51541,[2001:db8::24]:51541
+unapproved-peer,10.0.4.77,v2 PROXY,198.51.100.24:51540,198.51.100.24:51540
+local-control,10.0.4.10,v2 LOCAL,,
+v1-unknown,10.0.4.10,v1 UNKNOWN,,
+truncated-prefix,10.0.4.10,truncated,,
+edge-conflict,10.0.4.10,v2 PROXY,198.51.100.24:51540,198.51.100.39:51540
+missing-edge,10.0.4.10,v2 PROXY,198.51.100.24:51540,
+ambiguous-join,10.0.4.10,v2 PROXY,198.51.100.24:51540,198.51.100.24:51540|198.51.100.39:51540

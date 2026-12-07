@@ -111,3 +111,5 @@ Use [HSTS evidence]({{ '/wiki/http-hsts-evidence/' | relative_url }}) to disting
 [Connect HTTP requests, retries, and audit evidence with Trace Context]({{ '/wiki/http-trace-context-evidence/' | relative_url }})
 
 [Trace an HTTP validator through origin and cache responses]({{ '/wiki/http-precondition-evidence/' | relative_url }})
+
+[Compare the actual TCP peer and the address reported by PROXY protocol]({{ '/wiki/proxy-protocol-evidence/' | relative_url }})

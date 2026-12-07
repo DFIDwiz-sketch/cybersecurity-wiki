@@ -119,3 +119,5 @@ python3 nat-correlation.py
 ## AWS VPC Flow Logs 조사
 
 [AWS VPC Flow Logs 조사]({{ '/ko/wiki/vpc-flow-log-evidence/' | relative_url }}). 클라우드 흐름을 관측 지점별로 읽고 네트워크 처리 결과와 기록 누락을 구분합니다.
+
+[PROXY 프로토콜로 실제 TCP 피어와 전달된 주소 대조하기]({{ '/ko/wiki/proxy-protocol-evidence/' | relative_url }})

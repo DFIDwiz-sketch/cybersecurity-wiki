@@ -113,3 +113,5 @@ NGINX는 처리가 끝나는 위치의 설정을 기준으로 접근 로그를 �
 [Trace Context로 HTTP 요청, 재시도, 감사 증거 연결하기]({{ '/ko/wiki/http-trace-context-evidence/' | relative_url }})
 
 [원본과 캐시 응답에서 HTTP 검증자 추적하기]({{ '/ko/wiki/http-precondition-evidence/' | relative_url }})
+
+[PROXY 프로토콜로 실제 TCP 피어와 전달된 주소 대조하기]({{ '/ko/wiki/proxy-protocol-evidence/' | relative_url }})

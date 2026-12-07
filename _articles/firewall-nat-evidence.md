@@ -119,3 +119,5 @@ Reviewed 20 November 2026. IETF and NIST references provide the protocol and pol
 ## Investigate AWS VPC Flow Logs
 
 [Investigate AWS VPC Flow Logs]({{ '/wiki/vpc-flow-log-evidence/' | relative_url }}). Read cloud flow records by observation point and distinguish network decisions from logging gaps.
+
+[Compare the actual TCP peer and the address reported by PROXY protocol]({{ '/wiki/proxy-protocol-evidence/' | relative_url }})
