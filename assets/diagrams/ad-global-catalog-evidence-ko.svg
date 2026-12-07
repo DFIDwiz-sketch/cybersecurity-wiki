@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="394" height="310" viewBox="0 0 394 310" role="img" aria-labelledby="name details">
+<title id="name">GC 조회에서 빠진 값 확인</title>
+<desc id="details">글로벌 카탈로그에서 객체를 찾고 빠진 속성의 PAS 포함 여부를 확인한 뒤 소속 도메인에서 같은 객체를 비교합니다.</desc>
+<rect x="1" y="1" width="392" height="308" rx="15" fill="#111d2e" stroke="#637c98"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a6bbd0"/></marker></defs>
+<rect x="20" y="19" width="354" height="70" rx="10" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="197" y="45" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">GC에서 객체 찾기</text>
+<text x="197" y="69" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="15">DN·GUID와 조회 범위 기록</text>
+<path d="M197 90V113" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="115" width="354" height="70" rx="10" fill="#1c2c42" stroke="#f2bf6d"/>
+<text x="197" y="141" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">PAS 포함 여부 확인</text>
+<text x="197" y="165" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="15">GC에서 조회할 수 있는 속성인지 확인</text>
+<path d="M197 186V209" stroke="#a6bbd0" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="211" width="354" height="70" rx="10" fill="#1c2c42" stroke="#7bd9e4"/>
+<text x="197" y="237" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="650">소속 도메인 DC에서 확인</text>
+<text x="197" y="261" text-anchor="middle" fill="#cdddee" font-family="system-ui, sans-serif" font-size="15">객체 GUID를 일치시킨 뒤 값 비교</text>
+</svg>

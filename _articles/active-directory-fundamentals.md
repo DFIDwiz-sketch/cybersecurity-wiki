@@ -464,3 +464,5 @@ Continue with [AD LDAP signing and channel binding evidence]({{ '/wiki/ad-ldap-s
 For a step-by-step look at creation, reuse and client results, see [Active Directory domain join evidence]({{ '/wiki/ad-computer-domain-join-evidence/' | relative_url }}).
 
 [Follow AD user changes by SID]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+Use [Global Catalog search evidence]({{ '/wiki/ad-global-catalog-evidence/' | relative_url }}) to explain why a forest-wide search can omit an object or attribute that is present in its domain.

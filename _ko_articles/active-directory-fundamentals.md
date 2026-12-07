@@ -464,3 +464,5 @@ gpresult /r
 계정 생성과 재사용, 단말 결과를 더 자세히 보려면 [Active Directory 도메인 가입 조사]({{ '/ko/wiki/ad-computer-domain-join-evidence/' | relative_url }})에서 확인하세요.
 
 [SID로 AD 사용자 계정 변경 추적하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
+
+포리스트 검색에서 객체나 속성이 빠졌다면 [글로벌 카탈로그 조회 증거]({{ '/ko/wiki/ad-global-catalog-evidence/' | relative_url }})에서 부분 속성 집합과 소속 도메인 조회를 비교해 보세요.

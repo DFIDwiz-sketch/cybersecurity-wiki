@@ -110,3 +110,5 @@ Reviewed 2026-11-22. The cmdlets referenced use the Windows Server 2025 view. Th
 [Previous · Active Directory fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · Group Policy application evidence]({{ '/wiki/gpo-application-evidence/' | relative_url }})
 
 To scope the computer object and client attempt before reviewing replication, see [Active Directory domain join evidence]({{ '/wiki/ad-computer-domain-join-evidence/' | relative_url }}).
+
+Before attributing a missing value to replication lag, use [Global Catalog search evidence]({{ '/wiki/ad-global-catalog-evidence/' | relative_url }}) to check the endpoint and attribute visibility.

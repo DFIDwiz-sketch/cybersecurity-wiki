@@ -110,3 +110,5 @@ incomplete_stamp: metadata_missing
 [이전 학습 · Active Directory 기초]({{ '/ko/wiki/active-directory-fundamentals/' | relative_url }}) · [다음 학습 · 그룹 정책 적용 조사]({{ '/ko/wiki/gpo-application-evidence/' | relative_url }})
 
 복제를 조사하기 전에 컴퓨터 객체와 단말 가입을 구분하는 방법은 [Active Directory 도메인 가입 조사]({{ '/ko/wiki/ad-computer-domain-join-evidence/' | relative_url }})에서 확인하세요.
+
+복제 지연을 의심하기 전에 [글로벌 카탈로그 조회 증거]({{ '/ko/wiki/ad-global-catalog-evidence/' | relative_url }})에서 조회 접속 지점과 속성 가시성을 확인하세요.
