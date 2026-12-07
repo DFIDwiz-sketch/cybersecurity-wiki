@@ -147,3 +147,5 @@ If a rollout stalls, use [Kubernetes ResourceQuota]({{ '/wiki/kubernetes-quota-e
 Follow an accepted DELETE through object state and external cleanup in [Kubernetes finalizer evidence]({{ '/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }}).
 
 For a stalled node drain, see [PodDisruptionBudget eviction evidence]({{ '/wiki/kubernetes-pdb-eviction-evidence/' | relative_url }}) to correlate the audit result with the budget controller's status.
+
+[Compare an approved Kubernetes image with the manifest reported at runtime]({{ '/wiki/kubernetes-image-digest-evidence/' | relative_url }})

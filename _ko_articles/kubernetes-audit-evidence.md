@@ -147,3 +147,5 @@ UTC, 호출자, 컨텍스트, 대상과 결과를 기록하세요. 정책이 해
 [Kubernetes Finalizer와 삭제 증거]({{ '/ko/wiki/kubernetes-finalizer-deletion-evidence/' | relative_url }})에서 DELETE 응답 이후의 객체 상태와 외부 리소스 정리를 따로 확인하는 방법을 살펴보세요.
 
 노드 점검 중 퇴거가 지연되면 [PodDisruptionBudget에 따른 퇴거 조사]({{ '/ko/wiki/kubernetes-pdb-eviction-evidence/' | relative_url }})에서 감사 응답의 원인과 예산 상태를 대조해 보세요.
+
+[쿠버네티스에서 승인된 이미지와 실제 실행 매니페스트 대조하기]({{ '/ko/wiki/kubernetes-image-digest-evidence/' | relative_url }})

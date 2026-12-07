@@ -110,3 +110,5 @@ vulnerability_hold: release_hold
 [Git 커밋 SSH 서명 조사]({{ '/ko/wiki/git-ssh-commit-signature-evidence/' | relative_url }})에서 실제 서명으로 커밋 객체, 공개키 신뢰, 폐기 상태와 변경 승인 증거를 대조하세요.
 
 [Linux fs-verity 읽기 검증과 릴리스 식별 대조하기]({{ '/ko/wiki/linux-fs-verity-evidence/' | relative_url }})
+
+[쿠버네티스에서 승인된 이미지와 실제 실행 매니페스트 대조하기]({{ '/ko/wiki/kubernetes-image-digest-evidence/' | relative_url }})

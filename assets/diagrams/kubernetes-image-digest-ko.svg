@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="340" viewBox="0 0 390 340" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">쿠버네티스 이미지 증거</title>
+  <desc id="desc">승인된 Pod 명세에서 인덱스를 확인합니다. 플랫폼별 하위 매니페스트를 실제 컨테이너의 런타임 증거와 비교합니다.</desc>
+  <rect x="1" y="1" width="388" height="338" rx="15" fill="#10202d" stroke="#577a90"/>
+  <g fill="#18374a" stroke="#75a0b4">
+    <rect x="54" y="18" width="282" height="40" rx="8"/>
+    <rect x="54" y="80" width="282" height="40" rx="8"/>
+    <rect x="22" y="158" width="156" height="65" rx="8"/>
+    <rect x="212" y="158" width="156" height="65" rx="8"/>
+    <rect x="25" y="270" width="340" height="51" rx="8"/>
+  </g>
+  <g stroke="#88f0c7" stroke-width="2" fill="none">
+    <path d="M195 60v17m-4-5 4 5 4-5M195 122v17H100v16m-4-5 4 5 4-5M195 139h95v16m-4-5 4 5 4-5"/>
+    <path d="M100 225v20h95v22m-4-5 4 5 4-5M290 225v20h-95"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui,'Noto Sans KR',sans-serif" font-size="15" fill="#f0faff">
+    <text x="195" y="44">최종 Pod 이미지 참조</text><text x="195" y="106">승인된 OCI 인덱스</text>
+    <text x="100" y="184">linux/amd64</text><text x="290" y="184">linux/arm64</text>
+    <text x="100" y="206" fill="#9ff3d0">매니페스트 M1</text><text x="290" y="206" fill="#9ff3d0">매니페스트 M2</text>
+    <text x="195" y="290">노드 플랫폼의 매니페스트 선택</text><text x="195" y="310">실제 인스턴스의 런타임 증거와 대조</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="340" viewBox="0 0 390 340" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Kubernetes image evidence</title>
+  <desc id="desc">Follow the admitted Pod reference to the approved index, select the platform manifest and compare it to the real instance’s runtime evidence.</desc>
+  <rect x="1" y="1" width="388" height="338" rx="15" fill="#10202d" stroke="#577a90"/>
+  <g fill="#18374a" stroke="#75a0b4">
+    <rect x="54" y="18" width="282" height="40" rx="8"/>
+    <rect x="54" y="80" width="282" height="40" rx="8"/>
+    <rect x="22" y="158" width="156" height="65" rx="8"/>
+    <rect x="212" y="158" width="156" height="65" rx="8"/>
+    <rect x="25" y="270" width="340" height="51" rx="8"/>
+  </g>
+  <g stroke="#88f0c7" stroke-width="2" fill="none">
+    <path d="M195 60v17m-4-5 4 5 4-5M195 122v17H100v16m-4-5 4 5 4-5M195 139h95v16m-4-5 4 5 4-5"/>
+    <path d="M100 225v20h95v22m-4-5 4 5 4-5M290 225v20h-95"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui,'Noto Sans KR',sans-serif" font-size="15" fill="#f0faff">
+    <text x="195" y="44">Admitted Pod image reference</text><text x="195" y="106">Approved OCI index</text>
+    <text x="100" y="184">linux/amd64</text><text x="290" y="184">linux/arm64</text>
+    <text x="100" y="206" fill="#9ff3d0">Manifest M1</text><text x="290" y="206" fill="#9ff3d0">Manifest M2</text>
+    <text x="195" y="290">Select the manifest for the node</text><text x="195" y="310">Compare with the actual instance’s evidence</text>
+  </g>
+</svg>
