@@ -82,3 +82,7 @@ updated: "2026-10-17"
 [Windows 이벤트 4648 조사]({{ '/ko/wiki/windows-explicit-credential-evidence/' | relative_url }})에서 명시적 자격 증명 사용 시도와 실제 대상 로그온을 구분해 보세요.
 
 보안 로그 4689의 종료 값은 [Windows 프로세스 종료 조사]({{ '/ko/wiki/windows-process-termination-evidence/' | relative_url }})에서 충돌 및 업무 기록과 대조할 수 있습니다.
+
+## 화면 잠금과 해제 이벤트 대조하기
+
+4800~4803 이벤트를 따라 데스크톱 잠금, 화면 보호기 동작과 수집 공백을 구분하세요. [Windows 화면 잠금과 해제 조사]({{ '/ko/wiki/windows-lock-unlock-evidence/' | relative_url }})

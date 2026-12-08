@@ -82,3 +82,7 @@ Use [Windows privileged logon evidence]({{ '/wiki/windows-privileged-logon-evide
 Continue with [Windows Event 4648 evidence]({{ '/wiki/windows-explicit-credential-evidence/' | relative_url }}) to distinguish explicit credential attempts from destination logons.
 
 For Security 4689, [Windows process termination evidence]({{ '/wiki/windows-process-termination-evidence/' | relative_url }}) explains how to corroborate an exit value with crash and workload records.
+
+## Compare screen lock and unlock events
+
+Follow events 4800–4803 and distinguish a desktop lock, screen saver activity and missing telemetry. [Windows lock and unlock evidence]({{ '/wiki/windows-lock-unlock-evidence/' | relative_url }})

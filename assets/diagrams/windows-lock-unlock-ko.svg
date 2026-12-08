@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="360" viewBox="0 0 440 360" xml:lang="ko" role="img" aria-labelledby="title desc">
+  <title id="title">Windows 화면 잠금과 해제 증거</title>
+  <desc id="desc">4800은 잠금, 4801은 해제를 나타냅니다. 화면 보호기와 로그온 세션 종료는 따로 기록됩니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#35546a"/>
+    </marker>
+  </defs>
+  <rect width="440" height="360" rx="12" fill="#f7fafc"/>
+  <g stroke="#527087">
+    <rect x="12" y="62" width="162" height="58" rx="10" fill="#e5f1ff"/>
+    <rect x="266" y="62" width="162" height="58" rx="10" fill="#e5f1ff"/>
+    <rect x="12" y="177" width="416" height="72" rx="10" fill="#e8f4ef"/>
+    <rect x="12" y="268" width="416" height="72" rx="10" fill="#e9eff5"/>
+  </g>
+  <g fill="none" stroke="#35546a" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M93 60V40H347v20"/>
+    <path d="M347 122v23H93v-23"/>
+  </g>
+  <g fill="#152f43" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16">
+    <text x="93" y="96" font-weight="700">접근 가능한 화면</text>
+    <text x="347" y="96" font-weight="700">잠긴 화면</text>
+    <text x="220" y="32">4800 잠금</text>
+    <text x="220" y="166">4801 해제</text>
+    <text x="220" y="205" font-weight="700">화면 보호기 기록은 별도</text>
+    <text x="220" y="228">4802 시작 · 4803 종료</text>
+    <text x="220" y="296" font-weight="700">로그온 세션 종료</text>
+    <text x="220" y="319">4634 종료 기록</text>
+  </g>
+</svg>

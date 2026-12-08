@@ -125,3 +125,7 @@ python3 windows-log-continuity-review.py windows-log-continuity-cases.json --che
 ## 감사 정책 변경 더 살펴보기
 
 [이벤트 4719와 감사 범위]({{ '/ko/wiki/windows-audit-policy-change-evidence/' | relative_url }})에서 변경 내역을 읽고 원본과 수집기에서 감사가 복구됐는지 확인합니다.
+
+## 화면 잠금과 해제 이벤트 대조하기
+
+4800~4803 이벤트를 따라 데스크톱 잠금, 화면 보호기 동작과 수집 공백을 구분하세요. [Windows 화면 잠금과 해제 조사]({{ '/ko/wiki/windows-lock-unlock-evidence/' | relative_url }})

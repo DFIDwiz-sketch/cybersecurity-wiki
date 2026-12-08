@@ -125,3 +125,7 @@ Reviewed 2026-11-21. The event references describe Microsoft event schemas docum
 ## Follow an audit policy change
 
 [Event 4719 and audit coverage]({{ '/wiki/windows-audit-policy-change-evidence/' | relative_url }}) shows how to read a change and confirm restored coverage at the source and collector.
+
+## Compare screen lock and unlock events
+
+Follow events 4800–4803 and distinguish a desktop lock, screen saver activity and missing telemetry. [Windows lock and unlock evidence]({{ '/wiki/windows-lock-unlock-evidence/' | relative_url }})
