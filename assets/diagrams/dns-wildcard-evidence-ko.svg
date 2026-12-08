@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="410" viewBox="0 0 480 410" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">DNS 응답에 쓸 이름 선택</title>
+  <desc id="desc">질의 이름이 있으면 그 이름을 사용합니다. 없으면 가장 가까운 기존 상위 이름 바로 아래의 와일드카드를 확인합니다.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8z" fill="#86b7ef"/></marker></defs>
+  <rect width="480" height="410" rx="16" fill="#0d1a2b"/>
+  <g fill="none" stroke="#86b7ef" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M240 97V110H120V138"/>
+    <path d="M240 97V110H360V138"/>
+    <path d="M360 198V210"/>
+    <path d="M360 254V272H278V307"/>
+    <path d="M360 254V272H406V307"/>
+    <path d="M120 199V375H205"/>
+    <path d="M278 347V354"/>
+  </g>
+  <g fill="#192e49" stroke="#86b7ef">
+    <rect x="117" y="57" width="246" height="40" rx="8"/>
+    <rect x="24" y="138" width="192" height="60" rx="8"/>
+    <rect x="264" y="138" width="192" height="60" rx="8"/>
+    <rect x="264" y="210" width="192" height="44" rx="8"/>
+    <rect x="217" y="307" width="122" height="40" rx="8"/>
+    <rect x="357" y="307" width="99" height="40" rx="8"/>
+    <rect x="205" y="354" width="235" height="41" rx="8"/>
+  </g>
+  <g fill="#f2f7ff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="240" y="36" font-size="25">DNS 응답에 쓸 이름 선택</text>
+    <text x="240" y="83" font-size="21">질의 이름이 있나요?</text>
+    <text x="120" y="131" font-size="16">예</text>
+    <text x="360" y="131" font-size="16">아니요</text>
+    <text x="120" y="174" font-size="18">정확한 이름 사용</text>
+    <text x="360" y="164" font-size="18">가장 가까운 기존</text>
+    <text x="360" y="185" font-size="18">상위 이름 찾기</text>
+    <text x="360" y="239" font-size="16">바로 아래 와일드카드 확인</text>
+    <text x="278" y="298" font-size="16">있음</text>
+    <text x="406" y="298" font-size="16">없음</text>
+    <text x="278" y="332" font-size="15">와일드카드 사용</text>
+    <text x="406" y="332" font-size="15">NXDOMAIN</text>
+    <text x="322" y="380" font-size="16">타입 또는 CNAME 확인</text>
+  </g>
+</svg>

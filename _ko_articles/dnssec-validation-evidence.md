@@ -103,3 +103,5 @@ python3 dnssec-delegation-lab.py
 ## SMTP DANE과 TLSA
 
 [SMTP DANE과 TLSA]({{ '/ko/wiki/smtp-dane-evidence/' | relative_url }})에서 발신 리졸버의 DNSSEC 결과와 수신 MX의 인증서 연결 값을 비교하세요.
+
+[DNS 와일드카드 증거]({{ '/ko/wiki/dns-wildcard-evidence/' | relative_url }})에서 합성된 응답과 개별 레코드를 구분하고, 서명된 응답의 RRSIG Labels 필드를 읽어 보세요.
