@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="370" viewBox="0 0 420 370" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">TLS 인증서 증거 연결</title>
+  <desc id="desc">연결과 TLS 기록은 UID로, 인증서 기록은 지문으로 연결합니다. 지문이 없으면 관측 조건을 점검합니다.</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#8bc1fa"/></marker></defs>
+  <rect width="420" height="370" rx="14" fill="#101d30"/>
+  <g stroke="#8bc1fa" fill="none" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M210 113V157"/><path d="M210 224V246H112V275"/><path d="M210 224V246H309V275"/>
+  </g>
+  <g stroke="#8bc1fa" fill="#1b3351">
+    <rect x="35" y="48" width="350" height="65" rx="9"/>
+    <rect x="35" y="158" width="350" height="66" rx="9"/>
+    <rect x="18" y="276" width="188" height="71" rx="9"/>
+    <rect x="214" y="276" width="188" height="71" rx="9"/>
+  </g>
+  <g fill="#f6faff" text-anchor="middle" font-family="system-ui, sans-serif">
+    <text x="210" y="31" font-size="23">TLS 인증서 증거 연결</text>
+    <text x="210" y="75" font-size="22">conn.log</text>
+    <text x="210" y="98" font-size="18">연결 UID</text>
+    <text x="260" y="139" font-size="16">UID 일치</text>
+    <text x="210" y="185" font-size="22">ssl.log</text>
+    <text x="210" y="209" font-size="18">인증서 지문 확인</text>
+    <text x="150" y="265" font-size="15">있음</text>
+    <text x="267" y="265" font-size="15">없음</text>
+    <text x="112" y="306" font-size="20">x509.log</text>
+    <text x="112" y="330" font-size="17">지문으로 조회</text>
+    <text x="308" y="306" font-size="20">관측 범위 확인</text>
+    <text x="308" y="330" font-size="13">버전·재개·캡처</text>
+  </g>
+</svg>

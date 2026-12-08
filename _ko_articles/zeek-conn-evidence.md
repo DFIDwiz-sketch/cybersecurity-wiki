@@ -121,3 +121,5 @@ python3 zeek-conn-review.py
 [Zeek DNS 증거 읽기]({{ '/ko/wiki/zeek-dns-transaction-evidence/' | relative_url }})에서 흐름 하나의 여러 질의를 보존하고 잘린 UDP 응답을 TCP 후속 후보와 대조하세요.
 
 같은 연결에서 여러 HTTP 요청이 오갔다면 [Zeek HTTP 파일 증거]({{ '/ko/wiki/zeek-http-file-evidence/' | relative_url }})에서 트랜잭션 번호와 방향별 FUID로 파일을 좁히세요.
+
+[Zeek TLS 인증서 증거]({{ '/ko/wiki/zeek-tls-certificate-evidence/' | relative_url }})에서 UID와 지문으로 로그를 대조하고 인증서 기록이 빠진 이유를 조사해 보세요.

@@ -147,3 +147,5 @@ Continue with [TLS ALPN evidence]({{ '/wiki/tls-alpn-evidence/' | relative_url }
 [Verify the certificate and edge signing key in TLS delegated credentials]({{ '/wiki/tls-delegated-credential-evidence/' | relative_url }})
 
 [Follow TLS 1.3 KeyUpdate on an established connection]({{ '/wiki/tls-keyupdate-evidence/' | relative_url }}).
+
+Continue with [Zeek TLS certificate evidence]({{ '/wiki/zeek-tls-certificate-evidence/' | relative_url }}) to join logs by UID and fingerprint and investigate missing certificate records.
