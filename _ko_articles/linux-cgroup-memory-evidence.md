@@ -117,3 +117,7 @@ python3 linux-cgroup-memory-evidence.py linux-cgroup-memory-cases.json
 [Kubernetes 프로브 조사]({{ '/ko/wiki/kubernetes-probe-evidence/' | relative_url }})에서 같은 컨테이너 인스턴스의 OOM 종료 기록과 kubelet 종료 조치를 대조하는 방법을 확인하세요.
 
 [cgroup v2에서 CPU 할당량 제한과 CPU 대기 구분하기]({{ '/ko/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
+
+## 장애 구간의 자원 대기 비교하기
+
+같은 구간의 CPU·메모리·I/O 누적 대기 시간을 비교하고, 샘플 누락과 실제 측정값 0을 구분하세요. [Linux PSI 구간 비교]({{ '/ko/wiki/linux-psi-interval-evidence/' | relative_url }})

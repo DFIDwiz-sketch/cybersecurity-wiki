@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="340" viewBox="0 0 440 340" role="img" xml:lang="en" aria-labelledby="title desc">
+  <title id="title">Measure Linux PSI over an interval</title>
+  <desc id="desc">Match both snapshots, compute the interval share, and corroborate using evidence for the resource.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#38546b"/>
+    </marker>
+  </defs>
+  <rect width="440" height="340" rx="12" fill="#f7fafc"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#173449">
+    <rect x="42" y="16" width="356" height="72" rx="10" fill="#e5f0fa" stroke="#45637d"/>
+    <text x="220" y="46" font-weight="700">Same node, boot and workload</text>
+    <text x="220" y="69" font-size="15">Start and end snapshots</text>
+    <rect x="42" y="119" width="356" height="72" rx="10" fill="#e5f0fa" stroke="#45637d"/>
+    <text x="220" y="149" font-weight="700">Change in total ÷ elapsed time</text>
+    <text x="220" y="173" font-size="15">Compare one resource and state</text>
+    <g fill="none" stroke="#38546b" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M220 88v28"/>
+      <path d="M220 191v48"/>
+      <path d="M220 213H80v26"/>
+      <path d="M220 213h140v26"/>
+    </g>
+    <rect x="14" y="242" width="132" height="79" rx="10" fill="#e7f3e9" stroke="#496952"/><text x="80" y="273" font-weight="700">CPU</text><text x="80" y="301" font-size="14">Throttle and queue</text><rect x="154" y="242" width="132" height="79" rx="10" fill="#e7f3e9" stroke="#496952"/><text x="220" y="273" font-weight="700">Memory</text><text x="220" y="301" font-size="14">Reclaim and limits</text><rect x="294" y="242" width="132" height="79" rx="10" fill="#e7f3e9" stroke="#496952"/><text x="360" y="273" font-weight="700">I/O</text><text x="360" y="301" font-size="14">Device and queue</text>
+  </g>
+</svg>

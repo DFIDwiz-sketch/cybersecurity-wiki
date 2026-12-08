@@ -117,3 +117,7 @@ Reviewed November 26, 2026. The chapter covers the current documented cgroup v2 
 Use [Kubernetes probe evidence]({{ '/wiki/kubernetes-probe-evidence/' | relative_url }}) to compare an OOM termination with a kubelet stop on the same container instance.
 
 [Separate cgroup v2 CPU bandwidth throttling from CPU pressure]({{ '/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
+
+## Compare pressure over the incident interval
+
+Read CPU, memory and I/O stall totals over matched intervals, and keep missing samples separate from measured zeros. [Linux PSI interval evidence]({{ '/wiki/linux-psi-interval-evidence/' | relative_url }})

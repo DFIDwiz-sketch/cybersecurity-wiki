@@ -82,3 +82,7 @@ Reviewed December 8, 2026. The cgroup and PSI semantics follow the current upstr
 
 - [Linux cgroup v2 CPU interfaces](https://docs.kernel.org/admin-guide/cgroup-v2.html#cpu-interface-files) · [Linux PSI](https://docs.kernel.org/accounting/psi.html) · [Linux CPU bandwidth control](https://docs.kernel.org/scheduler/sched-bwc.html)
 - [systemd resource control](https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html) · [Kubernetes resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
+## Compare pressure over the incident interval
+
+Read CPU, memory and I/O stall totals over matched intervals, and keep missing samples separate from measured zeros. [Linux PSI interval evidence]({{ '/wiki/linux-psi-interval-evidence/' | relative_url }})

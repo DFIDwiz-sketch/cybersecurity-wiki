@@ -82,3 +82,7 @@ python3 review-cpu.py
 
 - [Linux cgroup v2 CPU 인터페이스](https://docs.kernel.org/admin-guide/cgroup-v2.html#cpu-interface-files) · [Linux PSI](https://docs.kernel.org/accounting/psi.html) · [Linux CPU 대역폭 제어](https://docs.kernel.org/scheduler/sched-bwc.html)
 - [systemd 자원 제어](https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html) · [쿠버네티스 자원 관리](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
+## 장애 구간의 자원 대기 비교하기
+
+같은 구간의 CPU·메모리·I/O 누적 대기 시간을 비교하고, 샘플 누락과 실제 측정값 0을 구분하세요. [Linux PSI 구간 비교]({{ '/ko/wiki/linux-psi-interval-evidence/' | relative_url }})
