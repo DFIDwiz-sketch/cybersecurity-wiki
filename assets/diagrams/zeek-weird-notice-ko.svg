@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ko" viewBox="0 0 440 360" width="440" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Zeek 프로토콜 관찰과 정책 알림</title>
+  <desc id="desc">분석기의 예외는 weird로 기록될 수 있고 스크립트 또는 weird 정책에 따라 알림을 생성할 수도 있습니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#35536b"/>
+    </marker>
+  </defs>
+  <rect width="440" height="360" rx="12" fill="#f8fafc"/>
+  <g stroke="#526e83">
+    <rect x="62" y="12" width="316" height="57" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="105" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="278" y="105" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="177" width="148" height="44" rx="8" fill="#e9f4ed"/>
+    <rect x="278" y="177" width="148" height="44" rx="8" fill="#e9f4ed"/>
+    <rect x="14" y="251" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="278" y="251" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="313" width="412" height="34" rx="8" fill="#e9f4ed"/>
+  </g>
+  <g fill="none" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 69v16H88v18"/>
+    <path d="M220 85h132v18"/>
+    <path d="M88 149v26"/>
+    <path d="M352 149v26"/>
+    <path d="M88 221v28"/>
+    <path d="M352 221v28"/>
+    <path d="M163 200h113" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#173248" font-family="system-ui, sans-serif" text-anchor="middle" font-size="15">
+    <text x="220" y="36" font-weight="700">Zeek가 관찰한 패킷</text>
+    <text x="220" y="57">센서에서 볼 수 있는 트래픽</text>
+    <text x="88" y="133">프로토콜 분석기</text>
+    <text x="352" y="133">분석 스크립트</text>
+    <text x="88" y="205">Weird 정책</text>
+    <text x="352" y="205">Notice 정책</text>
+    <text x="88" y="279" font-weight="700">weird.log</text>
+    <text x="352" y="279" font-weight="700">notice.log</text>
+    <text x="220" y="191" font-size="12">알림 생성 가능</text>
+    <text x="220" y="335" font-weight="600">연결·패킷·엔드포인트 자료 대조</text>
+  </g>
+</svg>

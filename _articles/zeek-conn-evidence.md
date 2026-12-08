@@ -123,3 +123,7 @@ Next · [Correlate Zeek and Suricata with Community ID]({{ '/wiki/community-id-e
 When several HTTP requests share a connection, use [Zeek HTTP file evidence]({{ '/wiki/zeek-http-file-evidence/' | relative_url }}) to narrow file observations by transaction depth and directional FUID.
 
 Continue with [Zeek TLS certificate evidence]({{ '/wiki/zeek-tls-certificate-evidence/' | relative_url }}) to join logs by UID and fingerprint and investigate missing certificate records.
+
+## Read Zeek analyzer observations and policy notices
+
+Use capture and connection provenance to interpret unusual protocol observations and distinguish them from policy notices. [Zeek weird.log and notice.log evidence]({{ '/wiki/zeek-weird-notice-evidence/' | relative_url }})

@@ -107,3 +107,7 @@ Arkime에서 받은 파일이라면 [Arkime PCAP 내보내기 조사]({{ '/ko/wi
 ## 패킷 레코드에 저장된 바이트 확인하기
 
 [패킷 캡처 Snaplen 증거]({{ '/ko/wiki/pcap-snaplen-evidence/' | relative_url }})에서 정상 레코드, 앞부분만 저장된 프레임과 레코드 중간에서 끝난 파일을 비교합니다.
+
+## Zeek 분석기 관찰과 정책 알림 이어서 읽기
+
+캡처와 연결의 출처를 확인해 예상 밖 프로토콜 관찰과 정책 알림을 구분하세요. [Zeek weird.log와 notice.log의 근거]({{ '/ko/wiki/zeek-weird-notice-evidence/' | relative_url }})

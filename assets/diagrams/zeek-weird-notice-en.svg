@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 440 360" width="440" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Zeek observations and policy notices</title>
+  <desc id="desc">Protocol analysis can produce a weird. A script can raise a notice, and weird policy can also raise one.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#35536b"/>
+    </marker>
+  </defs>
+  <rect width="440" height="360" rx="12" fill="#f8fafc"/>
+  <g stroke="#526e83">
+    <rect x="62" y="12" width="316" height="57" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="105" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="278" y="105" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="177" width="148" height="44" rx="8" fill="#e9f4ed"/>
+    <rect x="278" y="177" width="148" height="44" rx="8" fill="#e9f4ed"/>
+    <rect x="14" y="251" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="278" y="251" width="148" height="44" rx="8" fill="#e6f1ff"/>
+    <rect x="14" y="313" width="412" height="34" rx="8" fill="#e9f4ed"/>
+  </g>
+  <g fill="none" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 69v16H88v18"/>
+    <path d="M220 85h132v18"/>
+    <path d="M88 149v26"/>
+    <path d="M352 149v26"/>
+    <path d="M88 221v28"/>
+    <path d="M352 221v28"/>
+    <path d="M163 200h113" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#173248" font-family="system-ui, sans-serif" text-anchor="middle" font-size="15">
+    <text x="220" y="36" font-weight="700">Packets seen by Zeek</text>
+    <text x="220" y="57">One sensor’s view of traffic</text>
+    <text x="88" y="133">Protocol analyzer</text>
+    <text x="352" y="133">Analysis script</text>
+    <text x="88" y="205">Weird policy</text>
+    <text x="352" y="205">Notice policy</text>
+    <text x="88" y="279" font-weight="700">weird.log</text>
+    <text x="352" y="279" font-weight="700">notice.log</text>
+    <text x="220" y="191" font-size="12">Can raise a notice</text>
+    <text x="220" y="335" font-weight="600">Corroborate with connection, packets and endpoint</text>
+  </g>
+</svg>

@@ -107,3 +107,7 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 ## Check the bytes saved in each packet record
 
 [Packet capture snaplen evidence]({{ '/wiki/pcap-snaplen-evidence/' | relative_url }}) compares complete records, clipped frame bytes and a file ending inside a record.
+
+## Read Zeek analyzer observations and policy notices
+
+Use capture and connection provenance to interpret unusual protocol observations and distinguish them from policy notices. [Zeek weird.log and notice.log evidence]({{ '/wiki/zeek-weird-notice-evidence/' | relative_url }})
