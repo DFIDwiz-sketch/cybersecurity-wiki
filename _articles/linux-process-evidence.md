@@ -147,3 +147,5 @@ To connect process evidence to a supervised runtime cycle, see [systemd service 
 [Separate cgroup v2 CPU bandwidth throttling from CPU pressure]({{ '/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
 
 Use [Linux process exit evidence]({{ '/wiki/linux-process-exit-evidence/' | relative_url }}) to distinguish exit codes and signals and compare the outcomes reported by Bash and systemd.
+
+[Compare Linux time namespaces]({{ '/wiki/linux-time-namespace-evidence/' | relative_url }}) when the same task has different start ticks in two collectors.

@@ -114,3 +114,5 @@ systemd 257에서 `Storage=volatile`은 `/run/log/journal`에 저장합니다. �
 ## TCP syslog 수신기의 메시지 경계 확인
 
 전달된 바이트가 보이지만 기록이 합쳐지거나 빠진다면 [TCP syslog 프레이밍 조사]({{ '/ko/wiki/syslog-tcp-framing-evidence/' | relative_url }})에서 수신 경계를 확인하세요.
+
+경과 시계로 기록한 워크로드 이벤트를 로컬 저널과 대조하려면 먼저 [Linux 시간 네임스페이스 조사]({{ '/ko/wiki/linux-time-namespace-evidence/' | relative_url }})에서 시계 기준을 확인하세요.

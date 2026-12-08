@@ -114,3 +114,5 @@ To group records after checking coverage, see [systemd service invocation eviden
 ## Verify message boundaries at a TCP syslog receiver
 
 [Investigate TCP syslog framing]({{ '/wiki/syslog-tcp-framing-evidence/' | relative_url }}) when a forwarding hop receives bytes but the collector splits, merges or misses events.
+
+For workload records measured in elapsed time, [compare Linux time namespaces]({{ '/wiki/linux-time-namespace-evidence/' | relative_url }}) before ordering them alongside local journal evidence.

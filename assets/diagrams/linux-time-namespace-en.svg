@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Normalize before ordering</title>
+  <desc id="description">Both records use the same host boot and monotonic clock. After each offset is subtracted, the workload record is earlier.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M115 136v20h105v25"/><path d="M325 136v20H221" marker-end="none"/>
+    <path d="M220 230v28"/><path d="M75 275h302"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="20" y="55" width="190" height="81" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="230" y="55" width="190" height="81" rx="10" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="60" y="182" width="320" height="48" rx="10" fill="#e0e7ff" stroke="#4f46e5"/>
+  </g>
+  <g fill="#0f172a" font-size="18" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="34" font-weight="600">Normalize before ordering</text>
+    <text x="115" y="86" font-weight="600">Host record</text><text x="115" y="115">410 s − 0 s</text>
+    <text x="325" y="86" font-weight="600">Workload record</text><text x="325" y="115">708 s − 300 s</text>
+    <text x="220" y="212">Initial time namespace basis</text>
+    <circle cx="120" cy="275" r="5" fill="#15803d"/><circle cx="320" cy="275" r="5" fill="#2563eb"/>
+    <text x="120" y="309">Workload 408 s</text><text x="320" y="309">Host 410 s</text>
+  </g>
+</svg>

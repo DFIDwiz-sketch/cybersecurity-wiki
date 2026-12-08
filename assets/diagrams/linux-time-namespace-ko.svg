@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">순서를 매기기 전에 시계 기준 맞추기</title>
+  <desc id="description">같은 호스트의 같은 부팅에서 단조 시계 기록 두 건을 비교합니다. 각 오프셋을 빼면 워크로드 기록이 더 이릅니다.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M115 136v20h105v25"/><path d="M325 136v20H221" marker-end="none"/>
+    <path d="M220 230v28"/><path d="M75 275h302"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="20" y="55" width="190" height="81" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="230" y="55" width="190" height="81" rx="10" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="60" y="182" width="320" height="48" rx="10" fill="#e0e7ff" stroke="#4f46e5"/>
+  </g>
+  <g fill="#0f172a" font-size="18" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="34" font-weight="600">순서를 매기기 전에 시계 기준 맞추기</text>
+    <text x="115" y="86" font-weight="600">호스트 기록</text><text x="115" y="115">410초 − 0초</text>
+    <text x="325" y="86" font-weight="600">워크로드 기록</text><text x="325" y="115">708초 − 300초</text>
+    <text x="220" y="212">초기 시간 네임스페이스 기준</text>
+    <circle cx="120" cy="275" r="5" fill="#15803d"/><circle cx="320" cy="275" r="5" fill="#2563eb"/>
+    <text x="120" y="309">워크로드 408초</text><text x="320" y="309">호스트 410초</text>
+  </g>
+</svg>
