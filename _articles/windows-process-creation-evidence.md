@@ -112,3 +112,5 @@ Reviewed November 26, 2026. Event versions and fields follow Microsoft's Windows
 Read [Windows registry change evidence]({{ '/wiki/windows-registry-change-evidence/' | relative_url }}) to compare Security 4657 with Sysmon registry and process-lifetime records.
 
 Practice independent execution corroboration in [Defender ASR rule evidence]({{ '/wiki/windows-asr-rule-evidence/' | relative_url }}).
+
+For the meaning and limits of the exit value after this join, see [Windows process termination evidence]({{ '/wiki/windows-process-termination-evidence/' | relative_url }}).

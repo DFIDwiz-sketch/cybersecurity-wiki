@@ -112,3 +112,5 @@ python3 windows-process-creation-evidence.py windows-process-creation-cases.xml
 [Windows 레지스트리 변경 조사]({{ '/ko/wiki/windows-registry-change-evidence/' | relative_url }})에서 Security 4657과 Sysmon의 레지스트리·프로세스 수명 기록을 대조하는 방법을 확인하세요.
 
 실행 여부를 독립된 로그와 대조하는 연습은 [Defender ASR 규칙 기록]({{ '/ko/wiki/windows-asr-rule-evidence/' | relative_url }})에서 확인하세요.
+
+생성·종료 기록을 연결한 뒤에는 [Windows 프로세스 종료 조사]({{ '/ko/wiki/windows-process-termination-evidence/' | relative_url }})에서 종료 값과 충돌·업무 결과를 구분하세요.

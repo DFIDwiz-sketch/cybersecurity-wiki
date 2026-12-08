@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">한 프로세스의 세 가지 증거</title>
+  <desc id="description">같은 프로세스 실행의 기록인지 확인한 뒤 종료 감사, 충돌 근거와 업무 결과를 대조합니다.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 116v18H78v35"/><path d="M220 116v53"/><path d="M220 116v18h142v35"/>
+    <path d="M78 231v20h142v31"/><path d="M220 231v51"/><path d="M362 231v20H220" marker-end="none"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="65" y="51" width="310" height="65" rx="8" fill="#e0e7ff" stroke="#4f46e5"/>
+    <rect x="13" y="170" width="130" height="61" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="155" y="170" width="130" height="61" rx="8" fill="#fef3c7" stroke="#a16207"/>
+    <rect x="297" y="170" width="130" height="61" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="60" y="283" width="320" height="38" rx="8" fill="#e0e7ff" stroke="#4f46e5"/>
+  </g>
+  <g fill="#0f172a" font-size="17" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="33" font-weight="600">한 프로세스의 세 가지 증거</text>
+    <text x="220" y="78" font-weight="600">프로세스 실행 식별</text><text x="220" y="102">호스트·부팅·PID·수명</text>
+    <text x="78" y="194" font-weight="600">종료 감사</text><text x="78" y="217" font-size="14">4689 상태</text>
+    <text x="220" y="194" font-weight="600">충돌 기록</text><text x="220" y="217" font-size="14">Application Error</text>
+    <text x="362" y="194" font-weight="600">업무 결과</text><text x="362" y="217" font-size="14">수신 또는 앱</text>
+    <text x="220" y="307">확인된 기록을 함께 판단</text>
+  </g>
+</svg>
