@@ -80,3 +80,5 @@ Reviewed **2026-12-08** using Kubernetes v1.37 documentation (release series cur
 - [Kubernetes auditing · stages and policies](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 - [Kubernetes RBAC good practices · listing Secrets](https://kubernetes.io/docs/concepts/security/rbac-good-practices/#listing-secrets)
 - [Kubernetes client-go RetryWatcher · example of handling an in-stream Status](https://github.com/kubernetes/client-go/blob/master/tools/watch/retrywatcher.go)
+
+For controller failover, use [Kubernetes Lease leader handoff evidence]({{ '/wiki/kubernetes-lease-election-evidence/' | relative_url }}) to correlate API responses, holder changes and actual task processing.

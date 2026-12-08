@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="400" viewBox="0 0 490 400" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Lease 리더 교체 조사</title>
+  <desc id="desc">API 처리 결과와 객체 이력을 확인하고 각 복제본의 작업 결과를 대조합니다.</desc>
+  <rect width="490" height="400" rx="14" fill="#0e192b"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="245" y="47" fill="#f4f8ff" font-size="29" font-weight="700">Lease 리더 교체 조사</text>
+    <rect x="26" y="72" width="438" height="84" rx="10" fill="#192c46" stroke="#83baf5"/>
+    <text x="245" y="105" fill="#f4f8ff" font-size="27" font-weight="650">API 감사</text>
+    <text x="245" y="135" fill="#bddcfc" font-size="23">호출 주체, 단계와 응답</text>
+    <path d="M245 159v17m-7-7 7 7 7-7" fill="none" stroke="#83baf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="181" width="438" height="84" rx="10" fill="#192c46" stroke="#83baf5"/>
+    <text x="245" y="214" fill="#f4f8ff" font-size="27" font-weight="650">Lease 상태</text>
+    <text x="245" y="244" fill="#bddcfc" font-size="23">UID, 버전과 보유자</text>
+    <path d="M245 268v17m-7-7 7 7 7-7" fill="none" stroke="#83baf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="290" width="438" height="84" rx="10" fill="#192c46" stroke="#83baf5"/>
+    <text x="245" y="323" fill="#f4f8ff" font-size="27" font-weight="650">업무 증거</text>
+    <text x="245" y="353" fill="#bddcfc" font-size="23">복제본 로그와 작업 결과</text>
+  </g>
+</svg>

@@ -151,3 +151,5 @@ For a stalled node drain, see [PodDisruptionBudget eviction evidence]({{ '/wiki/
 [Compare an approved Kubernetes image with the manifest reported at runtime]({{ '/wiki/kubernetes-image-digest-evidence/' | relative_url }})
 
 For long-running requests, see [Kubernetes API watch continuity]({{ '/wiki/kubernetes-watch-continuity-evidence/' | relative_url }}) to distinguish response start from observed stream delivery.
+
+For controller failover, use [Kubernetes Lease leader handoff evidence]({{ '/wiki/kubernetes-lease-election-evidence/' | relative_url }}) to correlate API responses, holder changes and actual task processing.

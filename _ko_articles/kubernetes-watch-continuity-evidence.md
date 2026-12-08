@@ -80,3 +80,5 @@ python3 review-watch.py
 - [Kubernetes 감사 · 단계와 정책](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 - [Kubernetes RBAC 권고 · Secrets 목록 권한](https://kubernetes.io/docs/concepts/security/rbac-good-practices/#listing-secrets)
 - [Kubernetes client-go RetryWatcher · 스트림 내부 Status 처리 예시](https://github.com/kubernetes/client-go/blob/master/tools/watch/retrywatcher.go)
+
+리더가 바뀌는 상황이라면 [Kubernetes Lease 리더 교체 조사]({{ '/ko/wiki/kubernetes-lease-election-evidence/' | relative_url }})에서 API 응답과 보유자 변경, 실제 업무 처리 기록을 대조해 보세요.
