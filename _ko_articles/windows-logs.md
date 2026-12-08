@@ -78,3 +78,5 @@ updated: "2026-10-17"
 [캐시된 도메인 로그온과 계정 상태 대조하기]({{ '/ko/wiki/windows-cached-domain-logon-evidence/' | relative_url }})
 
 [보안 이벤트 4670으로 NTFS 파일 권한 변경 조사하기]({{ '/ko/wiki/windows-file-permission-change-evidence/' | relative_url }})
+
+[Windows 이벤트 4648 조사]({{ '/ko/wiki/windows-explicit-credential-evidence/' | relative_url }})에서 명시적 자격 증명 사용 시도와 실제 대상 로그온을 구분해 보세요.

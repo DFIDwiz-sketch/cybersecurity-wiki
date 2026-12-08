@@ -272,3 +272,5 @@ Return to [LDAP & AD Enumeration]({{ '/wiki/ldap-ad-enumeration/' | relative_url
 This completes the five-document AD/authentication/remote-management sequence. Continue with [AD CS Security]({{ '/wiki/ad-cs-security/' | relative_url }}). Suggested future extensions are Windows persistence and Sysmon.
 
 **Source review: 22 October 2026.** Microsoft and MITRE links above support product/event behavior and technique classification. Diagrams, queries, triage examples and the CSV are original teaching material. Fields and process patterns vary by deployed version. No live remote execution, directory collection or production Splunk test was performed during publication.
+
+Continue with [Windows Event 4648 evidence]({{ '/wiki/windows-explicit-credential-evidence/' | relative_url }}) to distinguish explicit credential attempts from destination logons.

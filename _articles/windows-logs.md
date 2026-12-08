@@ -78,3 +78,5 @@ Use [Windows privileged logon evidence]({{ '/wiki/windows-privileged-logon-evide
 [Correlate cached domain logon with account state]({{ '/wiki/windows-cached-domain-logon-evidence/' | relative_url }})
 
 [Investigate NTFS file permission changes with Security event 4670]({{ '/wiki/windows-file-permission-change-evidence/' | relative_url }})
+
+Continue with [Windows Event 4648 evidence]({{ '/wiki/windows-explicit-credential-evidence/' | relative_url }}) to distinguish explicit credential attempts from destination logons.

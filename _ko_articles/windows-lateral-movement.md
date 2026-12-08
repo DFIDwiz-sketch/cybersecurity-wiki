@@ -272,3 +272,5 @@ Get-WinEvent -FilterHashtable @{LogName='System'; Id=7045; StartTime=$since} -Ma
 이 문서로 AD·인증·원격 관리의 다섯 문서 제작 순서를 완성합니다. [AD CS 보안]({{ '/ko/wiki/ad-cs-security/' | relative_url }})으로 이어서 학습하세요. 다음 확장 후보는 Windows 지속성과 Sysmon입니다.
 
 **출처 검토: 2026년 10월 22일.** 본문의 Microsoft·MITRE 링크는 제품·이벤트 동작과 기법 분류의 근거입니다. 도표·쿼리·조사 예제·CSV는 직접 구성한 교육 자료이며 버전에 따라 필드·프로세스 패턴이 달라집니다. 게시 과정에서 실제 원격 명령 실행, 디렉터리 수집, 운영 Splunk 테스트를 수행하지 않았습니다.
+
+[Windows 이벤트 4648 조사]({{ '/ko/wiki/windows-explicit-credential-evidence/' | relative_url }})에서 명시적 자격 증명 사용 시도와 실제 대상 로그온을 구분해 보세요.
