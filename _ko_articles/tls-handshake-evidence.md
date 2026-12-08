@@ -149,3 +149,5 @@ python3 tls-handshake-evidence.py
 [같은 연결에서 TLS 1.3 트래픽 키가 바뀌는 과정 확인하기]({{ '/ko/wiki/tls-keyupdate-evidence/' | relative_url }}).
 
 [Zeek TLS 인증서 증거]({{ '/ko/wiki/zeek-tls-certificate-evidence/' | relative_url }})에서 UID와 지문으로 로그를 대조하고 인증서 기록이 빠진 이유를 조사해 보세요.
+
+TLS 버전별 암호 스위트와 최신 TLS 1.3 명세는 [TLS 암호 스위트 조사]({{ '/ko/wiki/tls-cipher-suite-evidence/' | relative_url }})에서 이어서 볼 수 있습니다.

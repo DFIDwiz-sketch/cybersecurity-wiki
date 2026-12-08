@@ -92,3 +92,5 @@ Reviewed **2026-11-27**. RFC 7301 describes ALPN's original TLS framing. RFC 984
 - [Wireshark TLS display-filter reference](https://www.wireshark.org/docs/dfref/t/tls.html).
 
 [Compare TLS group selection with ALPN on each connection leg]({{ '/wiki/tls-hybrid-key-agreement-evidence/' | relative_url }})
+
+To investigate cryptographic negotiation alongside application protocol selection, see [TLS cipher suite evidence]({{ '/wiki/tls-cipher-suite-evidence/' | relative_url }}).

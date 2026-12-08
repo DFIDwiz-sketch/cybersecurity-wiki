@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Offer, selection, completion</title>
+  <desc id="description">The client offers versions and suites. Compatible negotiation selects a suite. A selected suite alone does not establish completion.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 107v26"/>
+    <path d="M220 179v22H115v33"/><path d="M220 179v22h105v33"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="85" y="50" width="270" height="57" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="85" y="134" width="270" height="45" rx="8" fill="#e0e7ff" stroke="#4f46e5"/>
+    <rect x="15" y="235" width="200" height="61" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="225" y="235" width="200" height="61" rx="8" fill="#fef3c7" stroke="#a16207"/>
+  </g>
+  <g fill="#0f172a" font-size="17" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="33" font-weight="600">Offer, selection, completion</text>
+    <text x="220" y="74" font-weight="600">ClientHello</text><text x="220" y="96">Versions and suite offers</text>
+    <text x="220" y="163">Compatible parameters?</text>
+    <text x="115" y="259" font-weight="600">ServerHello</text><text x="115" y="283">Select an offered suite</text>
+    <text x="325" y="259" font-weight="600">Handshake fails</text><text x="325" y="283">Check endpoint reason</text>
+    <text x="220" y="322">Verify handshake completion separately</text>
+  </g>
+  <g fill="#334155" font-size="13" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="126" y="224">Yes</text><text x="336" y="224">No</text>
+  </g>
+</svg>

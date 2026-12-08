@@ -92,3 +92,5 @@ python3 alpn_loopback.py --trace
 - [Wireshark TLS 표시 필터 참조](https://www.wireshark.org/docs/dfref/t/tls.html).
 
 [구간별 TLS 그룹 선택과 ALPN 대조하기]({{ '/ko/wiki/tls-hybrid-key-agreement-evidence/' | relative_url }})
+
+응용 프로토콜 선택과 함께 암호 알고리즘 협상을 조사한다면 [TLS 암호 스위트 조사]({{ '/ko/wiki/tls-cipher-suite-evidence/' | relative_url }})를 참고하세요.
