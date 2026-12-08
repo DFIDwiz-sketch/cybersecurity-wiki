@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 320" width="344" height="320" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">KMS grant evidence timeline</title>
+  <desc id="desc">An approved issuer creates a grant. During its lifetime a workload may make a separate key request. A later revoke or retire event starts the removal check.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#344b66"/>
+    </marker>
+  </defs>
+  <rect width="344" height="320" rx="14" fill="#f8fafc"/>
+  <rect x="8" y="8" width="328" height="108" rx="10" fill="#e4effc" stroke="#a4bcd8"/>
+  <rect x="8" y="177" width="328" height="108" rx="10" fill="#e4f3ed" stroke="#8eae9f"/>
+  <g fill="white" stroke="#68819c">
+    <rect x="18" y="44" width="132" height="53" rx="7"/>
+    <rect x="172" y="44" width="154" height="53" rx="7"/>
+    <rect x="18" y="213" width="148" height="53" rx="7"/>
+    <rect x="190" y="213" width="136" height="53" rx="7"/>
+  </g>
+  <g fill="none" stroke="#344b66" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M150 71h20"/>
+    <path d="M166 240h22"/>
+  </g>
+  <path d="M84 97v22h88v16m0 25v17" stroke="#344b66" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#142941">
+    <g font-size="15" font-weight="700">
+      <text x="172" y="32">Grant lifecycle</text>
+      <text x="84" y="65">CreateGrant</text>
+      <text x="172" y="150">Compare scope and time</text>
+      <text x="172" y="201">Key use</text>
+      <text x="92" y="235">Decrypt request</text>
+      <text x="258" y="235">Use result</text>
+    </g>
+    <text x="249" y="65" font-size="11" font-weight="700">RevokeGrant / RetireGrant</text>
+    <g font-size="12.5">
+      <text x="84" y="85">Key ARN and grant ID</text>
+      <text x="249" y="85">Removal recorded</text>
+      <text x="92" y="254">Key ARN, role, time, context</text>
+      <text x="258" y="254">Success or API error</text>
+      <text x="172" y="306">Validate remaining access separately</text>
+    </g>
+  </g>
+</svg>

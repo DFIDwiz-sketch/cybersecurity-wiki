@@ -1,0 +1,302 @@
+{
+  "format": "synthetic-kms-grant-cases-v1",
+  "description": "Independent classroom scenarios. Time fields are relative seconds. These are normalized synthetic records, not CloudTrail exports, and contain no credentials.",
+  "cases": [
+    {
+      "id": "equals-match",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training"
+        }
+      },
+      "read_coverage": true,
+      "expected": "one-compatible:lab-g1"
+    },
+    {
+      "id": "equals-extra",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training",
+          "Batch": "12"
+        }
+      },
+      "read_coverage": true,
+      "expected": "no-compatible-grant"
+    },
+    {
+      "id": "subset-extra",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "subset",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training",
+          "Batch": "12"
+        }
+      },
+      "read_coverage": true,
+      "expected": "one-compatible:lab-g1"
+    },
+    {
+      "id": "unknown-context",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": null
+      },
+      "read_coverage": true,
+      "expected": "context-unknown"
+    },
+    {
+      "id": "overlap",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        },
+        {
+          "id": "lab-g2",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training"
+        }
+      },
+      "read_coverage": true,
+      "expected": "multiple-compatible:lab-g1,lab-g2"
+    },
+    {
+      "id": "different-key",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789013",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training"
+        }
+      },
+      "read_coverage": true,
+      "expected": "no-compatible-grant"
+    },
+    {
+      "id": "access-denied",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": "AccessDenied",
+        "context": {
+          "Workload": "training"
+        }
+      },
+      "read_coverage": true,
+      "expected": "recorded-failure"
+    },
+    {
+      "id": "after-revoke",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10,
+          "removed": 15
+        }
+      ],
+      "use": {
+        "at": 20,
+        "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+        "role": "arn:aws:iam::111122223333:role/ExampleBatch",
+        "operation": "Decrypt",
+        "error_code": null,
+        "context": {
+          "Workload": "training"
+        }
+      },
+      "read_coverage": true,
+      "expected": "success-after-removal-record"
+    },
+    {
+      "id": "creation-only",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": null,
+      "read_coverage": true,
+      "expected": "no-use-observed"
+    },
+    {
+      "id": "write-only-collection",
+      "grants": [
+        {
+          "id": "lab-g1",
+          "key_arn": "arn:aws:kms:us-west-2:111122223333:key/12345678-1234-4000-8000-123456789012",
+          "principal": "arn:aws:iam::111122223333:role/ExampleBatch",
+          "operations": [
+            "Decrypt"
+          ],
+          "mode": "equals",
+          "context": {
+            "Workload": "training"
+          },
+          "created": 10
+        }
+      ],
+      "use": null,
+      "read_coverage": false,
+      "expected": "read-coverage-gap"
+    }
+  ]
+}

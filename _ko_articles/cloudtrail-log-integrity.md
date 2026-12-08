@@ -116,3 +116,5 @@ aws cloudtrail validate-logs \
 수집 범위를 확인한 뒤 역할 세션을 조사하는 예시는 [AWS STS SourceIdentity 문서]({{ '/ko/wiki/aws-sts-source-identity-evidence/' | relative_url }})를 참고하세요.
 
 [CloudTrail에서 S3 Object Lock 이벤트 홀드 해제 추적하기]({{ '/ko/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
+
+[KMS grant 증거의 수집 범위]({{ '/ko/wiki/aws-kms-grant-lifecycle-evidence/' | relative_url }})에서 쓰기 전용 트레일에 권한 생성은 남고 키 사용이 빠질 수 있는 경우를 확인하세요.
