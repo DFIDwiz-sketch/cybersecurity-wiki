@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="375" viewBox="0 0 480 375" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">같은 숫자, 다른 종료 결과</title>
+  <desc id="desc">Linux waitid는 정상 종료와 시그널 종료를 구분합니다. Bash에서는 둘 다 143으로 표시될 수 있습니다.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8z" fill="#86b7ef"/></marker></defs>
+  <rect width="480" height="375" rx="16" fill="#0d1a2b"/>
+  <g fill="none" stroke="#86b7ef" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M128 135V160"/><path d="M352 135V160"/>
+    <path d="M128 239V266L240 293"/><path d="M352 239V266L240 293"/>
+  </g>
+  <g fill="#192e49" stroke="#86b7ef">
+    <rect x="22" y="63" width="212" height="72" rx="9"/>
+    <rect x="246" y="63" width="212" height="72" rx="9"/>
+    <rect x="22" y="160" width="212" height="79" rx="9"/>
+    <rect x="246" y="160" width="212" height="79" rx="9"/>
+    <rect x="58" y="294" width="364" height="53" rx="9"/>
+  </g>
+  <g fill="#f2f7ff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="240" y="39" font-size="25">같은 숫자, 다른 종료 결과</text>
+    <text x="240" y="326" font-size="21">Bash에서는 둘 다 143</text>
+    <text x="128" y="92" font-size="21">정상 종료</text>
+    <text x="128" y="118" font-size="17">프로그램이 143 반환</text>
+    <text x="128" y="192" font-size="21">CLD_EXITED</text>
+    <text x="128" y="220" font-size="17">si_status = 143</text>
+    <text x="352" y="92" font-size="21">시그널 종료</text>
+    <text x="352" y="118" font-size="17">SIGTERM (15)</text>
+    <text x="352" y="192" font-size="21">CLD_KILLED</text>
+    <text x="352" y="220" font-size="17">si_status = 15</text>
+  </g>
+</svg>

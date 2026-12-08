@@ -145,3 +145,5 @@ To connect process evidence to a supervised runtime cycle, see [systemd service 
 [Verify a live process collection with pidfd]({{ '/wiki/linux-pidfd-collection-evidence/' | relative_url }})
 
 [Separate cgroup v2 CPU bandwidth throttling from CPU pressure]({{ '/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
+
+Use [Linux process exit evidence]({{ '/wiki/linux-process-exit-evidence/' | relative_url }}) to distinguish exit codes and signals and compare the outcomes reported by Bash and systemd.

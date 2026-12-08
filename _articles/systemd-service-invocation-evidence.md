@@ -144,3 +144,5 @@ Reviewed **2026-11-27** using the upstream systemd **261** documentation. The di
 [Track live process exit during a service investigation]({{ '/wiki/linux-pidfd-collection-evidence/' | relative_url }})
 
 If the journal records a watchdog action or recurring restarts, use the [systemd service watchdog investigation]({{ '/wiki/systemd-service-watchdog-evidence/' | relative_url }}) to trace the failed invocation, replacement and actual recovery.
+
+Use [Linux process exit evidence]({{ '/wiki/linux-process-exit-evidence/' | relative_url }}) to distinguish exit codes and signals and compare the outcomes reported by Bash and systemd.

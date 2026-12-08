@@ -145,3 +145,5 @@ p02·p03·p06의 차이를 설명하고, p04에 관점 변환이 필요한 이�
 [pidfd로 실행 중인 프로세스 수집 검증하기]({{ '/ko/wiki/linux-pidfd-collection-evidence/' | relative_url }})
 
 [cgroup v2에서 CPU 할당량 제한과 CPU 대기 구분하기]({{ '/ko/wiki/linux-cgroup-cpu-evidence/' | relative_url }})
+
+[Linux 프로세스 종료 증거]({{ '/ko/wiki/linux-process-exit-evidence/' | relative_url }})에서 종료 코드와 시그널을 구분하고, Bash 파이프라인과 systemd가 보고한 결과를 대조해 보세요.

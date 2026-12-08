@@ -144,3 +144,5 @@ assert len(cases) == 9, f"Expected nine cases, got {len(cases)}"
 [서비스 조사 중 실행 프로세스의 종료 확인하기]({{ '/ko/wiki/linux-pidfd-collection-evidence/' | relative_url }})
 
 워치독 결과나 반복 재시작이 보이면 [systemd 서비스 워치독 조사]({{ '/ko/wiki/systemd-service-watchdog-evidence/' | relative_url }})에서 실패 결과, 새 실행, 실제 회복을 구분해 보세요.
+
+[Linux 프로세스 종료 증거]({{ '/ko/wiki/linux-process-exit-evidence/' | relative_url }})에서 종료 코드와 시그널을 구분하고, Bash 파이프라인과 systemd가 보고한 결과를 대조해 보세요.
