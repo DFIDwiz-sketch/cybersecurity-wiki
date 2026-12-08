@@ -96,3 +96,7 @@ Reviewed 2026-11-27. Standards scope is the May 2026 DMARC suite, with legacy re
 [Previous · Sender authentication and message headers]({{ '/wiki/mail-auth-evidence/' | relative_url }}) · [Next · ARC and forwarded mail]({{ '/wiki/arc-forwarding-evidence/' | relative_url }}) · [Trace delivery for an individual recipient]({{ '/wiki/smtp-delivery-evidence/' | relative_url }})
 
 [Trace a reported SPF result to its evaluated domain and DNS policy]({{ '/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+## Review how the receiver found the policy
+
+Use the DNS Tree Walk chapter to interpret the reported policy owner, inherited tags, and differences between PSL and Tree Walk discovery. [DMARC policy discovery and the DNS Tree Walk]({{ '/wiki/dmarc-policy-discovery-evidence/' | relative_url }})

@@ -98,3 +98,7 @@ python3 review.py daily.xml daily.xml legacy.xml
 [이전 · 발신자 인증과 메시지 헤더]({{ '/ko/wiki/mail-auth-evidence/' | relative_url }}) · [다음 · ARC와 전달 메일]({{ '/ko/wiki/arc-forwarding-evidence/' | relative_url }}) · [개별 수신자의 SMTP 배달 추적]({{ '/ko/wiki/smtp-delivery-evidence/' | relative_url }})
 
 [보고서의 SPF 결과를 검사 도메인과 DNS 정책으로 추적하기]({{ '/ko/wiki/spf-policy-evaluation-evidence/' | relative_url }})
+
+## 수신기가 정책을 찾은 방식 확인하기
+
+DNS 트리 워크 장에서 보고서에 기록된 정책 도메인과 상속된 태그를 해석하고 PSL 방식과 트리 워크의 차이를 확인하세요. [DMARC 정책 찾기와 DNS 트리 워크]({{ '/ko/wiki/dmarc-policy-discovery-evidence/' | relative_url }})

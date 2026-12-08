@@ -192,3 +192,7 @@ python3 mail-auth.py
 [SPF의 include 평가 경로, DNS 오류와 검사한 봉투 도메인 조사하기]({{ '/ko/wiki/spf-policy-evaluation-evidence/' | relative_url }})
 
 [DKIM 본문 해시]({{ '/ko/wiki/dkim-body-hash-evidence/' | relative_url }})에서 정규화, 해시 일치와 전체 서명 검증의 차이를 실습하세요.
+
+## 수신기는 DMARC 정책을 어떻게 찾을까요?
+
+DNS 트리 워크를 따라 적용할 정책을 찾고, 정책의 도메인과 완화 정렬의 조직 경계가 왜 다를 수 있는지 확인하세요. [DMARC 정책 찾기와 DNS 트리 워크]({{ '/ko/wiki/dmarc-policy-discovery-evidence/' | relative_url }})
