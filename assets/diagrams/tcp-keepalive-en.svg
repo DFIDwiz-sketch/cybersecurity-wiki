@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">One request, two TCP legs</title>
+  <desc id="description">A proxy terminates two TCP connections. Check TCP acknowledgment on the upstream leg separately from waiting for application bytes.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M119 104h42"/><path d="M278 104h42"/>
+    <path d="M299 106v61h-82v36"/><path d="M299 167h134v123h-7"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="13" y="84" width="106" height="42" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="162" y="84" width="116" height="42" rx="8" fill="#e0e7ff" stroke="#4f46e5"/>
+    <rect x="321" y="84" width="106" height="42" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="15" y="205" width="410" height="49" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="15" y="266" width="410" height="49" rx="8" fill="#fef3c7" stroke="#a16207"/>
+  </g>
+  <g fill="#0f172a" font-size="17" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="34" font-weight="600">One request, two TCP legs</text>
+    <text x="128" y="70" font-size="14">Client-facing TCP</text><text x="312" y="70" font-size="14">Upstream TCP</text>
+    <text x="66" y="111">Client</text><text x="220" y="111">Proxy</text><text x="374" y="111">Upstream</text>
+    <text x="220" y="226" font-weight="600">Transport activity</text><text x="220" y="246" font-size="14">TCP ACK from the peer</text>
+    <text x="220" y="287" font-weight="600">Application response</text><text x="220" y="307" font-size="14">Read deadline at proxy</text>
+  </g>
+</svg>

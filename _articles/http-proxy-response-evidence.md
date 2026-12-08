@@ -113,3 +113,5 @@ Use [HSTS evidence]({{ '/wiki/http-hsts-evidence/' | relative_url }}) to disting
 [Trace an HTTP validator through origin and cache responses]({{ '/wiki/http-precondition-evidence/' | relative_url }})
 
 [Compare the actual TCP peer and the address reported by PROXY protocol]({{ '/wiki/proxy-protocol-evidence/' | relative_url }})
+
+For an upstream read timeout on a still-open socket, [separate TCP keepalive from the application deadline]({{ '/wiki/tcp-keepalive-evidence/' | relative_url }}).

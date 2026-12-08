@@ -115,3 +115,5 @@ NGINX는 처리가 끝나는 위치의 설정을 기준으로 접근 로그를 �
 [원본과 캐시 응답에서 HTTP 검증자 추적하기]({{ '/ko/wiki/http-precondition-evidence/' | relative_url }})
 
 [PROXY 프로토콜로 실제 TCP 피어와 전달된 주소 대조하기]({{ '/ko/wiki/proxy-protocol-evidence/' | relative_url }})
+
+소켓이 열린 상태에서 업스트림 읽기 제한 시간이 끝났다면 [TCP keepalive와 앱 제한 시간]({{ '/ko/wiki/tcp-keepalive-evidence/' | relative_url }})을 따로 확인하세요.

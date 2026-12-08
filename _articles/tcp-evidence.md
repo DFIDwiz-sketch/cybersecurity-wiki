@@ -115,3 +115,5 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 ## Trace IPv4 and IPv6 connection selection
 
 [Read Happy Eyeballs evidence]({{ '/wiki/happy-eyeballs-connection-evidence/' | relative_url }}) to distinguish parallel address attempts from the connection that carried a request.
+
+[TCP keepalive evidence]({{ '/wiki/tcp-keepalive-evidence/' | relative_url }}) explains how to attribute a timeout to the socket, the application or an intermediary.
