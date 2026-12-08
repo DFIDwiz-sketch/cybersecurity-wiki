@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="382" viewBox="0 0 420 382" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Certificate-bound token</title>
+  <desc id="desc">The issuer binds the token to the leaf certificate. The API checks the observed leaf against the binding. A mismatch is rejected.</desc>
+  <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#80b8f3"/></marker></defs>
+  <rect width="420" height="382" rx="14" fill="#101d30"/>
+  <g fill="none" stroke="#80b8f3" stroke-width="2" marker-end="url(#a)">
+    <path d="M210 114V134"/>
+    <path d="M210 198V218"/>
+    <path d="M210 268V281H108V320"/>
+    <path d="M210 268V281H312V320"/>
+  </g>
+  <g fill="#1b3351" stroke="#80b8f3">
+    <rect x="34" y="51" width="352" height="63" rx="9"/>
+    <rect x="34" y="135" width="352" height="63" rx="9"/>
+    <rect x="34" y="219" width="352" height="49" rx="9"/>
+    <rect x="30" y="321" width="156" height="42" rx="9"/>
+    <rect x="234" y="321" width="156" height="42" rx="9"/>
+  </g>
+  <g fill="#f5f9ff" text-anchor="middle" font-family="system-ui, sans-serif">
+    <text x="210" y="33" font-size="24">Certificate-bound token</text>
+    <text x="210" y="77" font-size="22">Issue over mTLS</text>
+    <text x="210" y="101" font-size="17">Bind token to leaf A</text>
+    <text x="210" y="161" font-size="22">Present token over mTLS</text>
+    <text x="210" y="185" font-size="17">Observe the peer leaf</text>
+    <text x="210" y="250" font-size="22">Compare certificate hashes</text>
+    <text x="145" y="307" font-size="16">Match</text>
+    <text x="270" y="307" font-size="16">Mismatch</text>
+    <text x="108" y="349" font-size="19">Check policy</text>
+    <text x="312" y="349" font-size="19">Reject</text>
+  </g>
+</svg>

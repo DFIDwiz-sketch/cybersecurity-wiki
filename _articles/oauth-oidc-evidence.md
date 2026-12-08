@@ -133,3 +133,5 @@ Continue with [JWT key rotation evidence]({{ '/wiki/jwt-key-rotation-evidence/' 
 [Entra session revocation evidence]({{ '/wiki/entra-session-revocation-evidence/' | relative_url }}) separates the administrative action from token service, resource and application-session outcomes.
 
 If token status and the API outcome differ, see the [OAuth token introspection investigation]({{ '/wiki/oauth-token-introspection-evidence/' | relative_url }}) for fresh responses, cache evidence and local policy.
+
+Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evidence/' | relative_url }}) to compare the token binding with the client certificate after a successful TLS handshake.

@@ -113,3 +113,5 @@ python3 mtls-client-identity-lab.py
 - [RFC 9525 · TLS 서비스 신원](https://www.rfc-editor.org/rfc/rfc9525.html), 2023년 11월. 클라이언트의 서비스 신원 검증 기준을 설명합니다.
 - [RFC 9440 · Client-Cert HTTP 헤더 필드](https://www.rfc-editor.org/rfc/rfc9440.html), 2023년 7월. TLS를 종료하는 리버스 프록시의 인증서 정보 전달에 관한 참고용 RFC입니다.
 - [Python 3.12 `ssl`](https://docs.python.org/3.12/library/ssl.html), OpenSSL 3.5 [`openssl req`](https://docs.openssl.org/3.5/man1/openssl-req/)와 [`openssl x509`](https://docs.openssl.org/3.5/man1/openssl-x509/). 실습에 사용한 API와 명령을 설명합니다.
+
+[OAuth mTLS 토큰 바인딩]({{ '/ko/wiki/oauth-mtls-token-binding-evidence/' | relative_url }})에서 연결이 성립한 뒤에도 토큰과 최종 인증서의 지문을 대조해야 하는 이유를 확인하세요.

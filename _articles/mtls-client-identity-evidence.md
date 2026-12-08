@@ -113,3 +113,5 @@ Reviewed 2026-11-21. The dates and versions identify the source material.
 - [RFC 9525 · Service Identity in TLS](https://www.rfc-editor.org/rfc/rfc9525.html), November 2023, covering reference identifiers and service identity checks.
 - [RFC 9440 · Client-Cert HTTP Header Field](https://www.rfc-editor.org/rfc/rfc9440.html), July 2023, informational guidance for sending certificate information from a TLS-terminating reverse proxy.
 - [Python 3.12 `ssl`](https://docs.python.org/3.12/library/ssl.html), and OpenSSL 3.5 [`openssl req`](https://docs.openssl.org/3.5/man1/openssl-req/) and [`openssl x509`](https://docs.openssl.org/3.5/man1/openssl-x509/), covering the lab APIs and commands.
+
+Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evidence/' | relative_url }}) to compare the token binding with the client certificate after a successful TLS handshake.
