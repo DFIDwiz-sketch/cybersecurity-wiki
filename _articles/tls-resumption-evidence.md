@@ -86,3 +86,5 @@ Reviewed **2026-11-25**. The primary specifications below cover 2018–2022. The
 
 Previous · [TLS handshake evidence]({{ '/wiki/tls-handshake-evidence/' | relative_url }})  
 Next · [QUIC and HTTP/3 evidence]({{ '/wiki/quic-http3-evidence/' | relative_url }}) · [Encrypted Client Hello]({{ '/wiki/tls-ech-evidence/' | relative_url }})
+
+[Follow TLS 1.3 KeyUpdate on an established connection]({{ '/wiki/tls-keyupdate-evidence/' | relative_url }}).

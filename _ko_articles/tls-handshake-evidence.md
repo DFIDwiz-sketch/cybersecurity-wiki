@@ -145,3 +145,5 @@ python3 tls-handshake-evidence.py
 [TLS 1.3 채널 바인딩 증거]({{ '/ko/wiki/tls-exporter-channel-binding-evidence/' | relative_url }})에서 TLS 종단 경계와 exporter 값을 비교하고, 핸드셰이크 결과와 앱 인증 결과를 대조합니다.
 
 [TLS 위임 자격 증명에서 인증서와 엣지 서명 키 검증하기]({{ '/ko/wiki/tls-delegated-credential-evidence/' | relative_url }})
+
+[같은 연결에서 TLS 1.3 트래픽 키가 바뀌는 과정 확인하기]({{ '/ko/wiki/tls-keyupdate-evidence/' | relative_url }}).

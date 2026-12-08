@@ -86,3 +86,5 @@ python3 tls-resumption-lab.py
 
 이전 학습 · [TLS 핸드셰이크 증거]({{ '/ko/wiki/tls-handshake-evidence/' | relative_url }})  
 다음 학습 · [QUIC과 HTTP/3 증거]({{ '/ko/wiki/quic-http3-evidence/' | relative_url }}) · [Encrypted Client Hello]({{ '/ko/wiki/tls-ech-evidence/' | relative_url }})
+
+[같은 연결에서 TLS 1.3 트래픽 키가 바뀌는 과정 확인하기]({{ '/ko/wiki/tls-keyupdate-evidence/' | relative_url }}).
