@@ -270,3 +270,5 @@ Microsoft's Windows 11 24H2 and Windows Server 2025 have improved SMB signing de
 [Use eight synthetic cases to distinguish the share check from the access right used.]({{ '/wiki/smb-file-audit-evidence/' | relative_url }})
 
 Compare what the capture can show with what you need from endpoint records in [SMB 3 encryption evidence]({{ '/wiki/smb3-encryption-evidence/' | relative_url }}).
+
+[Compare Windows SMB signing policy with active connection evidence]({{ '/wiki/windows-smb-signing-evidence/' | relative_url }}).

@@ -288,3 +288,5 @@ Windows 11 24H2 및 Windows Server 2025에는 Signing 관련 기본 보안 강�
 [공유 검사와 파일 권한 사용을 가상 이벤트 여덟 건으로 구분합니다.]({{ '/ko/wiki/smb-file-audit-evidence/' | relative_url }})
 
 [SMB 3 암호화 증거]({{ '/ko/wiki/smb3-encryption-evidence/' | relative_url }})에서 네트워크 캡처에 보이는 정보와 호스트에서 더 확인할 정보를 비교하세요.
+
+[Windows SMB 서명 정책과 실제 연결 상태 대조하기]({{ '/ko/wiki/windows-smb-signing-evidence/' | relative_url }}).

@@ -125,3 +125,5 @@ B와 G의 결과가 다르면 `server_policy`를 어디에 사용했는지 보�
 - Windows SMB 보호와 Windows 11 24H2·Windows Server 2025 이상에서 지원하는 클라이언트 암호화 요구. [가로채기 방어](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-interception-defense), [클라이언트 암호화 요구](https://learn.microsoft.com/en-us/windows-server/storage/file-server/configure-smb-client-require-encryption)
 - Windows Server 2025 SMB PowerShell 모듈 및 Windows의 SMB over QUIC. [Get-SmbConnection](https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbconnection?view=windowsserver2025-ps), [Get-SmbShare](https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbshare?view=windowsserver2025-ps), [SMB over QUIC](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-over-quic)
 - Wireshark 릴리스별 SMB2 표시 필드. [Wireshark 표시 필터 문서](https://www.wireshark.org/docs/dfref/s/smb2.html)
+
+[Windows SMB 서명 정책과 실제 연결 상태 대조하기]({{ '/ko/wiki/windows-smb-signing-evidence/' | relative_url }}).

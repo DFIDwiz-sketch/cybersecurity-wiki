@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 326" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Correlate Windows SMB signing observations</title>
+  <desc id="desc">Match client and server policy to an established share connection. Check post-authentication messages and peer capability events as separate observations.</desc>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker></defs>
+  <rect x="1" y="1" width="508" height="324" rx="14" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr)">
+    <path d="M132 77V119"/><path d="M378 77V119"/>
+    <path d="M255 174V201H132V230"/><path d="M255 174V201H378V230"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="18" y="24" width="228" height="52" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="264" y="24" width="228" height="52" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="18" y="123" width="474" height="51" rx="9" fill="#dcfce7" stroke="#047857"/>
+    <rect x="18" y="234" width="228" height="71" rx="9" fill="#fef3c7" stroke="#92400e"/>
+    <rect x="264" y="234" width="228" height="71" rx="9" fill="#ede9fe" stroke="#6d28d9"/>
+  </g>
+  <g font-family="system-ui,sans-serif" text-anchor="middle" fill="#0f172a">
+    <g font-weight="700">
+      <text x="132" y="57" font-size="19">Client policy</text><text x="378" y="57" font-size="19">Server policy</text>
+      <text x="255" y="155" font-size="20">Match the established connection</text>
+      <text x="132" y="263" font-size="18">Packet evidence</text><text x="378" y="263" font-size="18">Capability audit</text>
+    </g>
+    <text x="132" y="286" font-size="16">After authentication</text><text x="378" y="286" font-size="16">Correct role and channel</text>
+  </g>
+</svg>
