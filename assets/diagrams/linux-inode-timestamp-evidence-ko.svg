@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 294" lang="ko" role="img" aria-labelledby="title desc">
+  <title id="title">Linux 파일 시간 해석 순서</title>
+  <desc id="desc">마운트 관점을 확인한 뒤 경로를 조회하고 장치와 아이노드를 비교합니다. 같은 개체라면 시각 필드를 비교하고, 다른 개체라면 교체나 마운트 차이를 확인합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker>
+  </defs>
+  <rect x="1" y="1" width="508" height="292" rx="14" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M255 63V83"/><path d="M255 134V163H131V192"/><path d="M255 134V163H379V192"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="35" y="17" width="440" height="46" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="35" y="87" width="440" height="46" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="15" y="196" width="232" height="76" rx="9" fill="#ecfdf5" stroke="#047857"/>
+    <rect x="263" y="196" width="232" height="76" rx="9" fill="#fff7ed" stroke="#c2410c"/>
+  </g>
+  <g fill="#0f172a" font-family="system-ui,sans-serif" text-anchor="middle">
+    <g font-weight="700">
+      <text x="255" y="46" font-size="20">경로와 마운트 관점</text><text x="255" y="117" font-size="20">장치 번호와 아이노드 기록</text>
+      <text x="131" y="226" font-size="19">같은 개체</text><text x="379" y="226" font-size="19">다른 개체</text>
+    </g>
+    <text x="131" y="251" font-size="16">시간 필드 비교</text><text x="379" y="251" font-size="16">교체나 마운트 차이 확인</text>
+  </g>
+</svg>

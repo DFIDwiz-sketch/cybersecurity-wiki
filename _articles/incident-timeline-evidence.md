@@ -114,3 +114,5 @@ Reviewed 20 November 2026. Apply protocol dates and product-specific field defin
 [Reconstruct a system clock change]({{ '/wiki/windows-system-time-change-evidence/' | relative_url }}) using event 4616 and original record order before anchoring the timeline to independent observations.
 
 For syslog timelines, see [Syslog timestamp evidence]({{ '/wiki/syslog-timestamp-evidence/' | relative_url }}) to compare clock-quality claims, observed receipt and storage timestamps, and uncertain event ordering.
+
+[Correlate Linux file timestamps and inode evidence]({{ '/wiki/linux-inode-timestamp-evidence/' | relative_url }}).

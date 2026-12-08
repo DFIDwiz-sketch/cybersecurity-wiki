@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 294" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Read Linux file timestamps in context</title>
+  <desc id="desc">Resolve a path in a known mount view. Compare the device and inode. The same object can be compared by field. A different object needs a path or mount investigation.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker>
+  </defs>
+  <rect x="1" y="1" width="508" height="292" rx="14" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M255 63V83"/><path d="M255 134V163H131V192"/><path d="M255 134V163H379V192"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="35" y="17" width="440" height="46" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="35" y="87" width="440" height="46" rx="9" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="15" y="196" width="232" height="76" rx="9" fill="#ecfdf5" stroke="#047857"/>
+    <rect x="263" y="196" width="232" height="76" rx="9" fill="#fff7ed" stroke="#c2410c"/>
+  </g>
+  <g fill="#0f172a" font-family="system-ui,sans-serif" text-anchor="middle">
+    <g font-weight="700">
+      <text x="255" y="46" font-size="20">Path and mount view</text><text x="255" y="117" font-size="20">Capture device and inode</text>
+      <text x="131" y="226" font-size="19">Same object</text><text x="379" y="226" font-size="19">Different object</text>
+    </g>
+    <text x="131" y="251" font-size="16">Compare timestamp fields</text><text x="379" y="251" font-size="16">Check replace or mount</text>
+  </g>
+</svg>
