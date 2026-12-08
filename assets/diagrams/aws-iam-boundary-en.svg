@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Trace the boundary at request time</title>
+  <desc id="description">One role keeps the same boundary ARN across the change. Compare the active policy version at each time, then verify observed access separately.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#334155"/></marker></defs>
+  <rect x="1" y="1" width="438" height="338" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 93v36"/>
+    <path d="M220 174v25H115v30"/><path d="M220 174v25h105v30"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="85" y="50" width="270" height="43" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="85" y="130" width="270" height="44" rx="8" fill="#e0e7ff" stroke="#4f46e5"/>
+    <rect x="15" y="230" width="200" height="66" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <rect x="225" y="230" width="200" height="66" rx="8" fill="#fef3c7" stroke="#a16207"/>
+  </g>
+  <g fill="#0f172a" font-size="17" text-anchor="middle" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="220" y="33" font-weight="600">Trace the boundary at request time</text>
+    <text x="220" y="78">ReportReader role</text><text x="220" y="158">ReportCap policy ARN</text>
+    <text x="115" y="256" font-weight="600">10:00 · v1 active</text><text x="115" y="281">Read in approved scope</text>
+    <text x="325" y="256" font-weight="600">10:15 · v2 selected</text><text x="325" y="281">Broader possible read</text>
+    <text x="220" y="322">Verify the service result separately</text>
+  </g>
+  <g fill="#334155" font-size="13" font-family="system-ui, 'Noto Sans CJK KR', sans-serif">
+    <text x="234" y="115">Binding</text><text x="227" y="192">Same ARN</text>
+  </g>
+</svg>

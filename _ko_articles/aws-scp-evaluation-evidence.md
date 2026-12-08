@@ -89,3 +89,5 @@ python3 aws-scp-evaluation-evidence.py
 - [AWS · 2025년 9월 SCP 언어 확장](https://aws.amazon.com/about-aws/whats-new/2025/09/aws-organizations-iam-language-service-control-policies/), [IAM 액세스 거부 문제 해결](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html)
 - [AWS Organizations · ListParents](https://docs.aws.amazon.com/organizations/latest/APIReference/API_ListParents.html), [ListPoliciesForTarget](https://docs.aws.amazon.com/organizations/latest/APIReference/API_ListPoliciesForTarget.html), [DescribePolicy](https://docs.aws.amazon.com/organizations/latest/APIReference/API_DescribePolicy.html), [DescribeEffectivePolicy의 적용 범위](https://docs.aws.amazon.com/organizations/latest/APIReference/API_DescribeEffectivePolicy.html)
 - [AWS Organizations CloudTrail 연동](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_cloudtrail-integration.html), [CloudTrail 이벤트 기록](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html)
+
+IAM 역할에 연결된 권한 상한은 [권한 경계 조사]({{ '/ko/wiki/aws-iam-boundary-evidence/' | relative_url }})에서 경계 ARN과 당시 적용 버전을 대조해 확인할 수 있습니다.

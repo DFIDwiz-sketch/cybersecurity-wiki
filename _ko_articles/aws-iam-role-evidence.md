@@ -161,3 +161,5 @@ lab-04와 lab-06의 발급 주체를 각각 찾고, lab-07을 왜 연결하지 �
 [외부 정책 경로와 AWS API 호출 기록 구분하기]({{ '/ko/wiki/aws-access-analyzer-external-evidence/' | relative_url }})
 
 [EKS 서비스 계정의 AWS 웹 자격 증명 발급과 사용 연결하기]({{ '/ko/wiki/aws-web-identity-evidence/' | relative_url }})
+
+역할의 권한 상한을 조사할 때는 [요청 당시 권한 경계 정책 버전]({{ '/ko/wiki/aws-iam-boundary-evidence/' | relative_url }})을 확인한 뒤 서비스 결과와 대조하세요.

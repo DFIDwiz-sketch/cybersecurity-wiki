@@ -161,3 +161,5 @@ Follow the credential chain and assess the label in [AWS STS SourceIdentity evid
 [Distinguish an external policy path from a recorded AWS API call]({{ '/wiki/aws-access-analyzer-external-evidence/' | relative_url }})
 
 [Link EKS web identity issuance to downstream AWS API use]({{ '/wiki/aws-web-identity-evidence/' | relative_url }})
+
+To reconstruct a role’s permissions ceiling, [trace the boundary policy version in force]({{ '/wiki/aws-iam-boundary-evidence/' | relative_url }}) before attributing a service result.
