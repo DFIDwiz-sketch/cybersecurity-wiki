@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ko" viewBox="0 0 440 360" width="440" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">워크로드 아이덴티티 제휴 감사 경로</title>
+  <desc id="desc">외부 신원의 자격 증명을 STS에서 교환한 뒤 API를 직접 호출하거나 서비스 계정으로 호출합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#33556c"/>
+    </marker>
+  </defs>
+  <rect width="440" height="360" rx="12" fill="#f8fafc"/>
+  <g stroke="#597389">
+    <rect x="79" y="12" width="282" height="53" rx="8" fill="#e6f3ff"/>
+    <rect x="79" y="90" width="282" height="53" rx="8" fill="#e6f3ff"/>
+    <rect x="12" y="183" width="204" height="59" rx="8" fill="#edf3eb"/>
+    <rect x="224" y="183" width="204" height="59" rx="8" fill="#edf3eb"/>
+    <rect x="68" y="288" width="304" height="58" rx="8" fill="#e6f3ff"/>
+  </g>
+  <g fill="none" stroke="#33556c" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 65v23"/>
+    <path d="M220 143v17H114v21"/>
+    <path d="M220 160h106v21"/>
+    <path d="M114 242v22h70v22"/>
+    <path d="M326 242v22h-70v22"/>
+  </g>
+  <g fill="#152f43" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">
+    <text x="220" y="34" font-size="17" font-weight="700">외부 CI 작업</text>
+    <text x="220" y="54">ID 공급자의 자격 증명</text>
+    <text x="220" y="112" font-size="17" font-weight="700">STS 교환</text>
+    <text x="220" y="133">공급자의 신뢰 검사와 주체 매핑</text>
+    <text x="114" y="207" font-size="16" font-weight="700">직접 접근</text>
+    <text x="114" y="229">제휴 주체</text>
+    <text x="326" y="207" font-size="16" font-weight="700">서비스 계정 위임</text>
+    <text x="326" y="229">IAM Credentials 토큰 발급</text>
+    <text x="220" y="311" font-size="17" font-weight="700">대상 API</text>
+    <text x="220" y="333">실제 호출 주체의 권한 평가</text>
+  </g>
+</svg>

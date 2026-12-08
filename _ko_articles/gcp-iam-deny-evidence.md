@@ -89,3 +89,7 @@ python3 review-iam-deny.py
 - [Google Cloud · Policy Troubleshooter](https://docs.cloud.google.com/policy-intelligence/docs/troubleshoot-access)
 - [Google Cloud IAM · 감사 로깅](https://docs.cloud.google.com/iam/docs/audit-logging)
 - [Cloud Storage · 감사 로깅](https://docs.cloud.google.com/storage/docs/audit-logging)
+
+## 대상 호출 전 외부 신원 추적하기
+
+외부 자격 증명이 사용됐다면 후속 API 기록을 판단하기 전에 STS 교환, 매핑된 주체, 수집 범위를 확인하세요. [워크로드 아이덴티티 제휴 증거]({{ '/ko/wiki/gcp-workload-identity-federation-evidence/' | relative_url }})

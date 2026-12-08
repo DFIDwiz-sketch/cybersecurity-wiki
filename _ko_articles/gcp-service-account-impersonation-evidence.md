@@ -108,3 +108,7 @@ python3 gcp-service-account-impersonation.py gcp-service-account-impersonation-c
 [다음 글 · Cloud Storage 객체 읽기 조사]({{ '/ko/wiki/gcs-object-read-evidence/' | relative_url }}) · [비교 · AWS IAM 역할과 CloudTrail]({{ '/ko/wiki/aws-iam-role-evidence/' | relative_url }})
 
 **이어 읽기** · [IAM Deny로 권한 거부 원인 찾기]({{ '/ko/wiki/gcp-iam-deny-evidence/' | relative_url }}).
+
+## 대상 호출 전 외부 신원 추적하기
+
+외부 자격 증명이 사용됐다면 후속 API 기록을 판단하기 전에 STS 교환, 매핑된 주체, 수집 범위를 확인하세요. [워크로드 아이덴티티 제휴 증거]({{ '/ko/wiki/gcp-workload-identity-federation-evidence/' | relative_url }})

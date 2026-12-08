@@ -108,3 +108,7 @@ Reviewed November 26, 2026. Scope is the Google Cloud IAM Credentials v1 access-
 [Next · Investigate a Cloud Storage object read]({{ '/wiki/gcs-object-read-evidence/' | relative_url }}) · [Compare · AWS IAM roles and CloudTrail]({{ '/wiki/aws-iam-role-evidence/' | relative_url }})
 
 **Related reading** · [Investigate a blocked permission with IAM Deny]({{ '/wiki/gcp-iam-deny-evidence/' | relative_url }}).
+
+## Trace federated identity before the resource call
+
+For externally issued credentials, check the STS exchange, mapped identity and collection scope before interpreting the downstream API record. [Workload Identity Federation evidence]({{ '/wiki/gcp-workload-identity-federation-evidence/' | relative_url }})

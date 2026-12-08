@@ -89,3 +89,7 @@ Reviewed **2026-12-08**. Google Cloud documentation describes the IAM v2 deny ru
 - [Google Cloud · Policy Troubleshooter](https://docs.cloud.google.com/policy-intelligence/docs/troubleshoot-access)
 - [Google Cloud IAM · audit logging](https://docs.cloud.google.com/iam/docs/audit-logging)
 - [Cloud Storage · audit logging](https://docs.cloud.google.com/storage/docs/audit-logging)
+
+## Trace federated identity before the resource call
+
+For externally issued credentials, check the STS exchange, mapped identity and collection scope before interpreting the downstream API record. [Workload Identity Federation evidence]({{ '/wiki/gcp-workload-identity-federation-evidence/' | relative_url }})

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 440 360" width="440" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Workload Identity Federation audit trail</title>
+  <desc id="desc">External identity passes through STS. The API call can be direct or use a service account.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#33556c"/>
+    </marker>
+  </defs>
+  <rect width="440" height="360" rx="12" fill="#f8fafc"/>
+  <g stroke="#597389">
+    <rect x="79" y="12" width="282" height="53" rx="8" fill="#e6f3ff"/>
+    <rect x="79" y="90" width="282" height="53" rx="8" fill="#e6f3ff"/>
+    <rect x="12" y="183" width="204" height="59" rx="8" fill="#edf3eb"/>
+    <rect x="224" y="183" width="204" height="59" rx="8" fill="#edf3eb"/>
+    <rect x="68" y="288" width="304" height="58" rx="8" fill="#e6f3ff"/>
+  </g>
+  <g fill="none" stroke="#33556c" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 65v23"/>
+    <path d="M220 143v17H114v21"/>
+    <path d="M220 160h106v21"/>
+    <path d="M114 242v22h70v22"/>
+    <path d="M326 242v22h-70v22"/>
+  </g>
+  <g fill="#152f43" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">
+    <text x="220" y="34" font-size="17" font-weight="700">External CI workload</text>
+    <text x="220" y="54">Identity provider credential</text>
+    <text x="220" y="112" font-size="17" font-weight="700">STS exchange</text>
+    <text x="220" y="133">Provider accepts and maps subject</text>
+    <text x="114" y="207" font-size="16" font-weight="700">Direct path</text>
+    <text x="114" y="229">Federated identity</text>
+    <text x="326" y="207" font-size="16" font-weight="700">Impersonation path</text>
+    <text x="326" y="229">IAM Credentials issues token</text>
+    <text x="220" y="311" font-size="17" font-weight="700">Target API</text>
+    <text x="220" y="333">Resource authorizes effective identity</text>
+  </g>
+</svg>
