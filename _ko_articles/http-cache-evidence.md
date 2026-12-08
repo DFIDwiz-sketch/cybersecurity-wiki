@@ -114,3 +114,5 @@ python3 http-cache-review.py
 [HTTP 다이제스트 조사]({{ '/ko/wiki/http-digest-evidence/' | relative_url }})에서 인코딩이나 내보내기 방식으로 생긴 차이와 같은 관측 지점의 실제 바이트 차이를 구분합니다.
 
 [캐시 재검증과 HTTP 조건부 쓰기 비교하기]({{ '/ko/wiki/http-precondition-evidence/' | relative_url }})
+
+[HTTP CORS 증거]({{ '/ko/wiki/http-cors-evidence/' | relative_url }})에서 출처별 캐시 응답과 브라우저의 사전 허용 결과 캐시를 구분하세요.

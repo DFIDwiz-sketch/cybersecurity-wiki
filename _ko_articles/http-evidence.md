@@ -142,3 +142,5 @@ PASS와 일곱 사례 출력이 예상 결과입니다. 파일 오류가 나면 
 [100 Continue와 103 Early Hints]({{ '/ko/wiki/http-interim-response-evidence/' | relative_url }})에서 루프백 사례 다섯 건으로 본문 전송과 최종 상태를 구분합니다.
 
 업로드나 다운로드를 조사할 때는 [Zeek HTTP 파일 증거]({{ '/ko/wiki/zeek-http-file-evidence/' | relative_url }})에서 관측된 파일과 저장된 사본을 구분하세요.
+
+브라우저에 오류가 표시되면 [HTTP CORS 증거]({{ '/ko/wiki/http-cors-evidence/' | relative_url }})에서 사전 요청 거부와 API 응답이 스크립트에 공개되지 않은 경우를 구분하세요.
