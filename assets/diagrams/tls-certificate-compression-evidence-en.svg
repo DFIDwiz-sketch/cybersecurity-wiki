@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 342" width="440" height="342" role="img" aria-labelledby="diagram-title diagram-desc" xml:lang="en">
+  <title id="diagram-title">TLS 1.3 server certificate</title>
+  <desc id="diagram-desc">The client's offer precedes ServerHello. The encrypted certificate message may be compressed. Both paths use the same verification policy.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#344b66"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" fill="#142941">
+    <rect width="440" height="342" rx="14" fill="#f8fafc"/>
+    <rect x="8" y="8" width="424" height="149" rx="11" fill="#e4effc" stroke="#a4bcd8"/>
+    <rect x="8" y="169" width="424" height="165" rx="11" fill="#e4f3ed" stroke="#8eae9f"/>
+    <g fill="white" stroke="#68819c">
+      <rect x="20" y="39" width="400" height="46" rx="8"/>
+      <rect x="20" y="103" width="400" height="46" rx="8"/>
+      <rect x="20" y="210" width="186" height="51" rx="8"/>
+      <rect x="226" y="210" width="194" height="51" rx="8"/>
+      <rect x="20" y="291" width="400" height="32" rx="8"/>
+    </g>
+    <g fill="none" stroke="#344b66" stroke-width="1.75" marker-end="url(#arrow)">
+      <path d="M220 85v16"/>
+      <path d="M220 149v14H113v44"/>
+      <path d="M220 149v14h103v44"/>
+      <path d="M113 261v15h107v13"/>
+      <path d="M323 261v15H220v13"/>
+    </g>
+    <g text-anchor="middle">
+      <g font-size="14" font-weight="700">
+        <text x="220" y="28">Visible in this example</text>
+        <text x="220" y="58">ClientHello</text>
+        <text x="220" y="122">ServerHello</text>
+        <text x="220" y="193">Encrypted handshake</text>
+        <text x="113" y="231">Certificate</text>
+        <text x="323" y="231">CompressedCertificate</text>
+        <text x="220" y="312">Client verifies server certificate and signature</text>
+      </g>
+      <g font-size="13">
+        <text x="220" y="76">Client → server: supported codecs</text>
+        <text x="220" y="140">Handshake encryption starts after this message</text>
+        <text x="113" y="250">Uncompressed</text>
+        <text x="323" y="250">A codec the client offered</text>
+      </g>
+    </g>
+  </g>
+</svg>

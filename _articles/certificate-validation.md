@@ -199,3 +199,5 @@ For an example of how certificate time checks interact with clock synchronizatio
 For a closer look at which identities an intermediate can certify, see [X.509 name constraints]({{ '/wiki/certificate-name-constraints-evidence/' | relative_url }}).
 
 - [RFC 3161 time-stamp evidence]({{ '/wiki/rfc3161-timestamp-evidence/' | relative_url }}) applies certificate purpose and trust checks to a signed time and imprint.
+
+Compare the compression offer, the actual certificate message and the verification result in [TLS 1.3 certificate compression]({{ '/wiki/tls-certificate-compression-evidence/' | relative_url }}).

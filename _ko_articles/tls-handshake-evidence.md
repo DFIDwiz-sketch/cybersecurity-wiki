@@ -151,3 +151,5 @@ python3 tls-handshake-evidence.py
 [Zeek TLS 인증서 증거]({{ '/ko/wiki/zeek-tls-certificate-evidence/' | relative_url }})에서 UID와 지문으로 로그를 대조하고 인증서 기록이 빠진 이유를 조사해 보세요.
 
 TLS 버전별 암호 스위트와 최신 TLS 1.3 명세는 [TLS 암호 스위트 조사]({{ '/ko/wiki/tls-cipher-suite-evidence/' | relative_url }})에서 이어서 볼 수 있습니다.
+
+[TLS 1.3 인증서 압축]({{ '/ko/wiki/tls-certificate-compression-evidence/' | relative_url }})에서 압축 지원 표시와 실제 메시지, 인증서 검증 결과를 대조해 보세요.

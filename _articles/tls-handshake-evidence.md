@@ -151,3 +151,5 @@ Continue with [TLS ALPN evidence]({{ '/wiki/tls-alpn-evidence/' | relative_url }
 Continue with [Zeek TLS certificate evidence]({{ '/wiki/zeek-tls-certificate-evidence/' | relative_url }}) to join logs by UID and fingerprint and investigate missing certificate records.
 
 For the version-specific suite fields and newer TLS 1.3 specification, see [TLS cipher suite evidence]({{ '/wiki/tls-cipher-suite-evidence/' | relative_url }}).
+
+Compare the compression offer, the actual certificate message and the verification result in [TLS 1.3 certificate compression]({{ '/wiki/tls-certificate-compression-evidence/' | relative_url }}).

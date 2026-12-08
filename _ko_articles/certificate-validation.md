@@ -199,3 +199,5 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 중간 CA가 인증할 수 있는 이름의 범위는 [X.509 이름 제약 조사]({{ '/ko/wiki/certificate-name-constraints-evidence/' | relative_url }})에서 호스트명 검증과 비교해 보세요.
 
 - [RFC 3161 타임스탬프]({{ '/ko/wiki/rfc3161-timestamp-evidence/' | relative_url }})로 TSA 인증서의 용도와 토큰의 서명·시각·해시를 대조합니다.
+
+[TLS 1.3 인증서 압축]({{ '/ko/wiki/tls-certificate-compression-evidence/' | relative_url }})에서 압축 지원 표시와 실제 메시지, 인증서 검증 결과를 대조해 보세요.
