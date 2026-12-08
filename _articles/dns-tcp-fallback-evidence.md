@@ -91,3 +91,5 @@ Reviewed **2026-11-25**. The dates below describe the cited publications. The lo
 
 Previous · [DNS investigation]({{ '/wiki/dns-investigation/' | relative_url }})  
 Next · [TCP connection evidence]({{ '/wiki/tcp-evidence/' | relative_url }}) · [Path MTU and ICMP]({{ '/wiki/pmtu-icmp-evidence/' | relative_url }})
+
+Continue with [DNS delegation and glue evidence]({{ '/wiki/dns-delegation-glue-evidence/' | relative_url }}) to compare the parent referral with the child's authoritative response.

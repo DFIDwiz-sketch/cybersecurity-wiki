@@ -258,3 +258,5 @@ status·question·answer·authority·flags·응답 서버·시각을 비교합�
 DNS 변경 뒤 일부 관측 지점에만 이전 응답이 남았다면 [DNS SOA 일련번호 조사]({{ '/ko/wiki/dns-soa-serial-evidence/' | relative_url }})에서 권한 서버의 존 반영과 재귀 캐시를 나누어 확인해 보세요.
 
 [DNS 와일드카드 증거]({{ '/ko/wiki/dns-wildcard-evidence/' | relative_url }})에서 합성된 응답과 개별 레코드를 구분하고, 서명된 응답의 RRSIG Labels 필드를 읽어 보세요.
+
+[DNS 위임과 글루 조사]({{ '/ko/wiki/dns-delegation-glue-evidence/' | relative_url }})에서 부모의 안내와 자식의 권한 응답을 대조하는 방법을 확인하세요.

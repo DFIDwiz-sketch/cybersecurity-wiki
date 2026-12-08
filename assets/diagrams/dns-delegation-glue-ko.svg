@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="365" viewBox="0 0 420 365" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">DNS 위임 경로 따라가기</title>
+  <desc id="desc">부모의 NS와 글루를 받아 자식 주소로 질의한 뒤, 권한 응답과 게시된 주소를 대조합니다.</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#8bc1fa"/></marker></defs>
+  <rect width="420" height="365" rx="14" fill="#101d30"/>
+  <g fill="none" stroke="#8bc1fa" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M210 142V187"/><path d="M210 249V275"/>
+  </g>
+  <g fill="#1b3351" stroke="#8bc1fa">
+    <rect x="30" y="53" width="360" height="89" rx="10"/>
+    <rect x="30" y="188" width="360" height="61" rx="10"/>
+    <rect x="30" y="276" width="360" height="65" rx="10"/>
+  </g>
+  <g fill="#f6faff" text-anchor="middle" font-family="system-ui, sans-serif">
+    <text x="210" y="32" font-size="23">DNS 위임 경로 따라가기</text>
+    <text x="210" y="80" font-size="22">부모의 위임 응답</text>
+    <text x="210" y="107" font-size="18">Authority: NS 이름</text>
+    <text x="210" y="129" font-size="17">Additional: 글루 주소</text>
+    <rect x="75" y="151" width="270" height="24" fill="#101d30"/>
+    <text x="210" y="169" font-size="16">리졸버가 다음 주소 선택</text>
+    <text x="210" y="214" font-size="22">자식의 권한 확인</text>
+    <text x="210" y="237" font-size="17">직접 질의: 존 정점 SOA</text>
+    <text x="210" y="303" font-size="22">증거 대조</text>
+    <text x="210" y="327" font-size="17">부모 글루와 자식 주소</text>
+  </g>
+</svg>

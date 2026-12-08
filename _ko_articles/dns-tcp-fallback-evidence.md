@@ -91,3 +91,5 @@ python3 dns-tcp-fallback-lab.py
 
 이전 학습 · [DNS 조사 기초]({{ '/ko/wiki/dns-investigation/' | relative_url }})  
 다음 학습 · [TCP 연결 증거]({{ '/ko/wiki/tcp-evidence/' | relative_url }}) · [경로 MTU와 ICMP]({{ '/ko/wiki/pmtu-icmp-evidence/' | relative_url }})
+
+[DNS 위임과 글루 조사]({{ '/ko/wiki/dns-delegation-glue-evidence/' | relative_url }})에서 부모의 안내와 자식의 권한 응답을 대조하는 방법을 확인하세요.

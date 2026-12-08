@@ -258,3 +258,5 @@ For an upstream trace with different names at each hop, continue to [DNS QNAME m
 If a DNS change is visible only from some vantage points, use [DNS SOA serial evidence]({{ '/wiki/dns-soa-serial-evidence/' | relative_url }}) to distinguish authoritative publication from recursive cache timing.
 
 Continue with [DNS wildcard evidence]({{ '/wiki/dns-wildcard-evidence/' | relative_url }}) to distinguish synthesized answers from explicit records and read the RRSIG Labels field in signed answers.
+
+Continue with [DNS delegation and glue evidence]({{ '/wiki/dns-delegation-glue-evidence/' | relative_url }}) to compare the parent referral with the child's authoritative response.
