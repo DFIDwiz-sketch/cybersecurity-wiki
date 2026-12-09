@@ -260,3 +260,5 @@ If a DNS change is visible only from some vantage points, use [DNS SOA serial ev
 Continue with [DNS wildcard evidence]({{ '/wiki/dns-wildcard-evidence/' | relative_url }}) to distinguish synthesized answers from explicit records and read the RRSIG Labels field in signed answers.
 
 Continue with [DNS delegation and glue evidence]({{ '/wiki/dns-delegation-glue-evidence/' | relative_url }}) to compare the parent referral with the child's authoritative response.
+
+[Investigate EDNS Client Subnet]({{ '/wiki/dns-ecs-scope-evidence/' | relative_url }}) to compare the source prefix sent upstream with the response's cache scope.

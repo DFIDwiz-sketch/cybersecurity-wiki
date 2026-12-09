@@ -146,3 +146,5 @@ Reviewed **2026-11-27**. RFC 9156 is the November 2021 Standards Track specifica
 - [Zeek · DNS log fields](https://docs.zeek.org/en/current/scripts/base/protocols/dns/main.zeek.html)
 
 [Previous · DNS fundamentals and investigation]({{ '/wiki/dns-investigation/' | relative_url }}) · [Next · DNS over HTTPS evidence]({{ '/wiki/doh-resolution-evidence/' | relative_url }}) · [Corroborate DNS errors]({{ '/wiki/dns-extended-error-evidence/' | relative_url }})
+
+[Investigate EDNS Client Subnet]({{ '/wiki/dns-ecs-scope-evidence/' | relative_url }}) to assess which address prefix the resolver may disclose independently of the query name.

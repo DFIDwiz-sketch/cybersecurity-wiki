@@ -260,3 +260,5 @@ DNS 변경 뒤 일부 관측 지점에만 이전 응답이 남았다면 [DNS SOA
 [DNS 와일드카드 증거]({{ '/ko/wiki/dns-wildcard-evidence/' | relative_url }})에서 합성된 응답과 개별 레코드를 구분하고, 서명된 응답의 RRSIG Labels 필드를 읽어 보세요.
 
 [DNS 위임과 글루 조사]({{ '/ko/wiki/dns-delegation-glue-evidence/' | relative_url }})에서 부모의 안내와 자식의 권한 응답을 대조하는 방법을 확인하세요.
+
+[EDNS Client Subnet 조사]({{ '/ko/wiki/dns-ecs-scope-evidence/' | relative_url }})에서 리졸버가 전달한 주소와 응답 재사용 범위를 비교해 보세요.

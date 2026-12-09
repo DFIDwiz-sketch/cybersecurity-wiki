@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 338" width="344" height="338" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">DNS ECS query and response</title>
+  <desc id="desc">The resolver discloses a /24 to the authority. The authority returns an answer for a /23, covering two /24 blocks.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#344b66"/>
+    </marker>
+  </defs>
+  <rect width="344" height="338" rx="12" fill="#f8fafc"/>
+  <g fill="#e4effc" stroke="#92add1">
+    <rect x="10" y="10" width="324" height="48" rx="8"/>
+    <rect x="10" y="79" width="324" height="48" rx="8"/>
+    <rect x="10" y="148" width="324" height="48" rx="8"/>
+  </g>
+  <rect x="10" y="218" width="324" height="109" rx="8" fill="#e4f3ed" stroke="#8eae9f"/>
+  <g fill="white" stroke="#68819c">
+    <rect x="20" y="257" width="147" height="35" rx="7"/>
+    <rect x="177" y="257" width="147" height="35" rx="7"/>
+  </g>
+  <g fill="none" stroke="#344b66" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M172 59v17"/>
+    <path d="M172 128v17"/>
+    <path d="M172 197v18"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#142941">
+    <g font-size="15" font-weight="700">
+      <text x="172" y="30">Client → resolver</text>
+      <text x="172" y="99">Resolver → authority</text>
+      <text x="172" y="168">Authority → resolver</text>
+      <text x="172" y="243">Cache scope 10.82.0.0/23</text>
+      <text x="93" y="280">10.82.0.0/24</text>
+      <text x="250" y="280">10.82.1.0/24</text>
+    </g>
+    <g font-size="13">
+      <text x="172" y="48">A query for cdn.example</text>
+      <text x="172" y="117">Source 10.82.0.0/24 · query scope 0</text>
+      <text x="172" y="186">Echo source · response scope /23</text>
+      <text x="172" y="314">Reuse requires a matching query and fresh data</text>
+    </g>
+  </g>
+</svg>

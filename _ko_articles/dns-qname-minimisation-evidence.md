@@ -146,3 +146,5 @@ for name, result in actual.items():
 - [Zeek · DNS 로그 필드](https://docs.zeek.org/en/current/scripts/base/protocols/dns/main.zeek.html)
 
 [이전 · DNS 기초와 보안 조사]({{ '/ko/wiki/dns-investigation/' | relative_url }}) · [다음 · DNS over HTTPS 조사]({{ '/ko/wiki/doh-resolution-evidence/' | relative_url }}) · [확장 DNS 오류와 대조]({{ '/ko/wiki/dns-extended-error-evidence/' | relative_url }})
+
+[EDNS Client Subnet 조사]({{ '/ko/wiki/dns-ecs-scope-evidence/' | relative_url }})에서는 질의 이름과 별도로 전달되는 네트워크 접두사를 살펴봅니다.
