@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="526" viewBox="0 0 352 526" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">VSS를 사용하는 백업 작업</title>
+<desc id="desc">요청자가 백업 범위 선택. 라이터가 앱 데이터 준비. 공급자가 복사본 집합 확정. VSS가 쓰기 재개. 저장소가 보관 사본을 검증. 격리 복원으로 서비스 시험.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#4b6382"/></marker></defs>
+<rect width="352" height="526" fill="#eef3fa" rx="12"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#122841">
+<text x="176" y="30" font-size="18" font-weight="700">VSS를 사용하는 백업 작업</text>
+
+<rect x="26" y="47" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="70" font-size="14" font-weight="600">요청자가 백업 범위 선택</text>
+<text x="176" y="91" font-size="12">구성 요소와 원본 볼륨</text>
+<path d="M176 104V125" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="126" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="149" font-size="14" font-weight="600">라이터가 앱 데이터 준비</text>
+<text x="176" y="170" font-size="12">VSS가 쓰기를 잠시 중지</text>
+<path d="M176 183V204" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="205" width="300" height="57" fill="#e0edff" stroke="#58728e" rx="8"/>
+<text x="176" y="228" font-size="14" font-weight="600">공급자가 복사본 집합 확정</text>
+<text x="176" y="249" font-size="12">집합 ID와 구성 볼륨 ID</text>
+<path d="M176 262V283" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="284" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="307" font-size="14" font-weight="600">VSS가 쓰기 재개</text>
+<text x="176" y="328" font-size="12">요청자가 스냅샷에서 읽음</text>
+<path d="M176 341V362" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="363" width="300" height="57" fill="#d9f2e6" stroke="#58728e" rx="8"/>
+<text x="176" y="386" font-size="14" font-weight="600">저장소가 보관 사본을 검증</text>
+<text x="176" y="407" font-size="12">복구 지점 ID와 카탈로그</text>
+<path d="M176 420V441" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="442" width="300" height="57" fill="#d9f2e6" stroke="#58728e" rx="8"/>
+<text x="176" y="465" font-size="14" font-weight="600">격리 복원으로 서비스 시험</text>
+<text x="176" y="486" font-size="12">기동·데이터·업무 동작 확인</text>
+</g>
+</svg>

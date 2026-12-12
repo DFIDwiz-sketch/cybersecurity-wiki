@@ -95,3 +95,5 @@ B, C, D가 서로 다른 이유로 실패하는지 설명하세요. 한 사례�
 - [Python 3.12 · sqlite3.Connection.backup](https://docs.python.org/3.12/library/sqlite3.html#sqlite3.Connection.backup)
 
 [백업 버전의 S3 Object Lock 이벤트 홀드 확인하기]({{ '/ko/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
+
+[Windows VSS 조사]({{ '/ko/wiki/windows-vss-evidence/' | relative_url }})에서 섀도 복사본 집합과 라이터 결과를 별도로 보관한 복구 지점에 연결해 보세요.

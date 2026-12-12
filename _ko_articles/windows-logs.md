@@ -86,3 +86,5 @@ updated: "2026-10-17"
 ## 화면 잠금과 해제 이벤트 대조하기
 
 4800~4803 이벤트를 따라 데스크톱 잠금, 화면 보호기 동작과 수집 공백을 구분하세요. [Windows 화면 잠금과 해제 조사]({{ '/ko/wiki/windows-lock-unlock-evidence/' | relative_url }})
+
+[Windows VSS와 복구 조사]({{ '/ko/wiki/windows-vss-evidence/' | relative_url }})에서 프로세스 기록을 스냅샷과 백업 저장소의 상태 변경과 대조해 보세요.

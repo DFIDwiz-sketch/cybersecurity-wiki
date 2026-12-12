@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="526" viewBox="0 0 352 526" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Follow one VSS-backed job</title>
+<desc id="desc">Requester selects scope. Writers prepare data. Provider commits snapshot set. VSS resumes writes. Repository verifies retained copy. Isolated restore tests the service.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#4b6382"/></marker></defs>
+<rect width="352" height="526" fill="#eef3fa" rx="12"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#122841">
+<text x="176" y="30" font-size="18" font-weight="700">Follow one VSS-backed job</text>
+
+<rect x="26" y="47" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="70" font-size="14" font-weight="600">Requester selects scope</text>
+<text x="176" y="91" font-size="12">Components and source volumes</text>
+<path d="M176 104V125" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="126" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="149" font-size="14" font-weight="600">Writers prepare data</text>
+<text x="176" y="170" font-size="12">VSS pauses writes briefly</text>
+<path d="M176 183V204" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="205" width="300" height="57" fill="#e0edff" stroke="#58728e" rx="8"/>
+<text x="176" y="228" font-size="14" font-weight="600">Provider commits snapshot set</text>
+<text x="176" y="249" font-size="12">Set ID and member volume IDs</text>
+<path d="M176 262V283" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="284" width="300" height="57" fill="#ffffff" stroke="#58728e" rx="8"/>
+<text x="176" y="307" font-size="14" font-weight="600">VSS resumes writes</text>
+<text x="176" y="328" font-size="12">Requester reads the snapshot</text>
+<path d="M176 341V362" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="363" width="300" height="57" fill="#d9f2e6" stroke="#58728e" rx="8"/>
+<text x="176" y="386" font-size="14" font-weight="600">Repository verifies retained copy</text>
+<text x="176" y="407" font-size="12">Recovery point ID and catalog</text>
+<path d="M176 420V441" stroke="#4b6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="442" width="300" height="57" fill="#d9f2e6" stroke="#58728e" rx="8"/>
+<text x="176" y="465" font-size="14" font-weight="600">Isolated restore tests the service</text>
+<text x="176" y="486" font-size="12">Startup, data and business checks</text>
+</g>
+</svg>

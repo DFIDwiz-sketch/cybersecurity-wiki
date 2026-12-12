@@ -86,3 +86,5 @@ For Security 4689, [Windows process termination evidence]({{ '/wiki/windows-proc
 ## Compare screen lock and unlock events
 
 Follow events 4800–4803 and distinguish a desktop lock, screen saver activity and missing telemetry. [Windows lock and unlock evidence]({{ '/wiki/windows-lock-unlock-evidence/' | relative_url }})
+
+[Trace Windows VSS and recovery evidence]({{ '/wiki/windows-vss-evidence/' | relative_url }}) to compare process records with observed snapshot and repository changes.

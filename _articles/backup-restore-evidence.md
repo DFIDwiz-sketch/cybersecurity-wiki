@@ -95,3 +95,5 @@ Reviewed 20 November 2026. NIST provides recovery planning and metrics. CISA cov
 - [Python 3.12 · sqlite3.Connection.backup](https://docs.python.org/3.12/library/sqlite3.html#sqlite3.Connection.backup)
 
 [Check S3 Object Lock event holds for a protected backup version]({{ '/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
+
+[Trace Windows VSS evidence]({{ '/wiki/windows-vss-evidence/' | relative_url }}) to connect snapshot sets and writer results to separately retained recovery points.
