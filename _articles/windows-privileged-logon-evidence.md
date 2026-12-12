@@ -102,3 +102,5 @@ Reviewed November 23, 2026. Microsoft's event schemas below are Windows 10-era r
 [Previous · Windows security event analysis]({{ '/wiki/windows-logs/' | relative_url }}) · [Next · RDP session evidence]({{ '/wiki/rdp-session-evidence/' | relative_url }})
 
 [Related · Investigate process creation with 4688 and 4689]({{ '/wiki/windows-process-creation-evidence/' | relative_url }})
+
+[Investigate Windows 4703 token adjustment]({{ '/wiki/windows-token-adjustment-evidence/' | relative_url }}) to compare privilege state changes with the process lifetime.

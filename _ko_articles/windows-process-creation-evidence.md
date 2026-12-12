@@ -114,3 +114,5 @@ python3 windows-process-creation-evidence.py windows-process-creation-cases.xml
 실행 여부를 독립된 로그와 대조하는 연습은 [Defender ASR 규칙 기록]({{ '/ko/wiki/windows-asr-rule-evidence/' | relative_url }})에서 확인하세요.
 
 생성·종료 기록을 연결한 뒤에는 [Windows 프로세스 종료 조사]({{ '/ko/wiki/windows-process-termination-evidence/' | relative_url }})에서 종료 값과 충돌·업무 결과를 구분하세요.
+
+[Windows 4703 토큰 특권 조정]({{ '/ko/wiki/windows-token-adjustment-evidence/' | relative_url }})에서 특권 상태 변경과 해당 프로세스의 실행 구간을 대조해 보세요.

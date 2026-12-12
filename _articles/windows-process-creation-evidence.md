@@ -114,3 +114,5 @@ Read [Windows registry change evidence]({{ '/wiki/windows-registry-change-eviden
 Practice independent execution corroboration in [Defender ASR rule evidence]({{ '/wiki/windows-asr-rule-evidence/' | relative_url }}).
 
 For the meaning and limits of the exit value after this join, see [Windows process termination evidence]({{ '/wiki/windows-process-termination-evidence/' | relative_url }}).
+
+[Investigate Windows 4703 token adjustment]({{ '/wiki/windows-token-adjustment-evidence/' | relative_url }}) to compare privilege state changes with the process lifetime.
