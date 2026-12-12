@@ -88,3 +88,7 @@ Reviewed **2026-12-08**. RFC 5424 and RFC 5425 are March 2009 standards-track do
 - [RFC 5425 · TLS transport limitations](https://www.rfc-editor.org/rfc/rfc5425.html#section-3)
 - [RFC 3164 · timestamp insertion by a legacy relay](https://www.rfc-editor.org/rfc/rfc3164.html#section-4.3.2)
 - [rsyslog 8 · message properties and receipt time](https://docs.rsyslog.com/doc/configuration/properties.html)
+
+## Continue learning
+
+[Syslog Structured Data Evidence]({{ '/wiki/syslog-structured-data-evidence/' | relative_url }}) explains how to trace a structured parameter from the received frame to the SIEM index.

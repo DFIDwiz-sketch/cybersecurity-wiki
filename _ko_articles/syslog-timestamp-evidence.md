@@ -88,3 +88,7 @@ python3 review-syslog-time.py
 - [RFC 5425 · TLS 전송 보호 범위](https://www.rfc-editor.org/rfc/rfc5425.html#section-3)
 - [RFC 3164 · 레거시 릴레이의 시각 보충](https://www.rfc-editor.org/rfc/rfc3164.html#section-4.3.2)
 - [rsyslog 8 · 메시지 속성과 수신 시각](https://docs.rsyslog.com/doc/configuration/properties.html)
+
+## 이어서 읽기
+
+[Syslog 구조화 데이터 조사]({{ '/ko/wiki/syslog-structured-data-evidence/' | relative_url }})에서 수신 원본의 요소와 SIEM 색인 필드를 대조하는 방법을 살펴보세요.

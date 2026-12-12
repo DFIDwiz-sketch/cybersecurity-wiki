@@ -88,3 +88,7 @@ Reviewed 2026-12-04.
 - rsyslog 8 documentation as viewed on the review date. [Forwarding output](https://docs.rsyslog.com/doc/configuration/modules/omfwd.html) · [TCP input framing support](https://docs.rsyslog.com/doc/reference/parameters/imtcp-supportoctetcountedframing.html)
 
 After confirming message boundaries, use [Syslog timestamp evidence]({{ '/wiki/syslog-timestamp-evidence/' | relative_url }}) to distinguish a header timestamp from receipt at a relay or collector.
+
+## Continue learning
+
+[Syslog Structured Data Evidence]({{ '/wiki/syslog-structured-data-evidence/' | relative_url }}) explains how to trace a structured parameter from the received frame to the SIEM index.

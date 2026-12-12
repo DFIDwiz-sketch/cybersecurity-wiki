@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 310" width="344" height="310" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Syslog 구조화 데이터 점검 지점</title>
+  <desc id="desc">수신 프레임 원본과 파싱한 요소, 색인 필드를 대조합니다.</desc>
+  <rect width="344" height="310" rx="16" fill="#eef7fb"/>
+  <g stroke="#31556c" stroke-width="2" fill="#fff">
+    <rect x="18" y="16" width="308" height="66" rx="9"/>
+    <rect x="18" y="122" width="308" height="66" rx="9"/>
+    <rect x="18" y="228" width="308" height="66" rx="9"/>
+    <path d="M172 88v26m-6-7 6 7 6-7M172 194v26m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#10293a">
+    <text x="172" y="43" font-size="18" font-weight="700">수신 원본</text>
+    <text x="172" y="65" font-size="14">프레임과 헤더, 구조화 데이터, 본문</text>
+    <text x="172" y="149" font-size="18" font-weight="700">파서 출력</text>
+    <text x="172" y="171" font-size="14">전체 SD-ID, 매개변수, 진단 기록</text>
+    <text x="172" y="255" font-size="18" font-weight="700">색인 필드</text>
+    <text x="172" y="277" font-size="14">필드 매핑, 자료형, 보존된 값</text>
+  </g>
+</svg>

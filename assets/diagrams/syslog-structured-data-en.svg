@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 310" width="344" height="310" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Syslog structured-data checkpoints</title>
+  <desc id="desc">Compare the original framed message with the parsed elements and the indexed fields.</desc>
+  <rect width="344" height="310" rx="16" fill="#eef7fb"/>
+  <g stroke="#31556c" stroke-width="2" fill="#fff">
+    <rect x="18" y="16" width="308" height="66" rx="9"/>
+    <rect x="18" y="122" width="308" height="66" rx="9"/>
+    <rect x="18" y="228" width="308" height="66" rx="9"/>
+    <path d="M172 88v26m-6-7 6 7 6-7M172 194v26m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#10293a">
+    <text x="172" y="43" font-size="18" font-weight="700">Received message</text>
+    <text x="172" y="65" font-size="14">Frame, header, structured data and MSG</text>
+    <text x="172" y="149" font-size="18" font-weight="700">Parser output</text>
+    <text x="172" y="171" font-size="14">Full SD-ID, parameters and diagnostics</text>
+    <text x="172" y="255" font-size="18" font-weight="700">Indexed fields</text>
+    <text x="172" y="277" font-size="14">Mapping, types and retained values</text>
+  </g>
+</svg>

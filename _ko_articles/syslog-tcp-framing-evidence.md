@@ -88,3 +88,7 @@ python3 review-syslog-frames.py
 - 검토일 기준 rsyslog 8 문서. [전달 출력 설정](https://docs.rsyslog.com/doc/configuration/modules/omfwd.html) · [TCP 입력의 바이트 수 기반 프레이밍 지원](https://docs.rsyslog.com/doc/reference/parameters/imtcp-supportoctetcountedframing.html)
 
 프레임 경계를 확인한 뒤 [Syslog 타임스탬프 증거]({{ '/ko/wiki/syslog-timestamp-evidence/' | relative_url }})에서 메시지 헤더와 릴레이 수신 시각을 구분해 보세요.
+
+## 이어서 읽기
+
+[Syslog 구조화 데이터 조사]({{ '/ko/wiki/syslog-structured-data-evidence/' | relative_url }})에서 수신 원본의 요소와 SIEM 색인 필드를 대조하는 방법을 살펴보세요.
