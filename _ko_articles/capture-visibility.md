@@ -111,3 +111,7 @@ Arkime에서 받은 파일이라면 [Arkime PCAP 내보내기 조사]({{ '/ko/wi
 ## Zeek 분석기 관찰과 정책 알림 이어서 읽기
 
 캡처와 연결의 출처를 확인해 예상 밖 프로토콜 관찰과 정책 알림을 구분하세요. [Zeek weird.log와 notice.log의 근거]({{ '/ko/wiki/zeek-weird-notice-evidence/' | relative_url }})
+
+## 센서별 캡처 시각 비교하기
+
+[PCAPNG 타임스탬프와 패킷 순서]({{ '/ko/wiki/pcapng-timestamp-evidence/' | relative_url }})

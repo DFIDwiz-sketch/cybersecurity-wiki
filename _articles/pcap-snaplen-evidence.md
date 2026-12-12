@@ -82,3 +82,7 @@ Reviewed 2026-12-04. The IETF OPSAWG PCAP and PCAPNG documents are Internet-Draf
 When bytes are missing, use [Packet checksum evidence]({{ '/wiki/packet-checksum-offload-evidence/' | relative_url }}) to distinguish incomplete validation from a mismatch on a complete datagram.
 
 [Read IPv6 Fragment headers]({{ '/wiki/ipv6-fragment-evidence/' | relative_url }}) to distinguish a missing fragment frame from a present frame with truncated data.
+
+## Compare timestamps across capture points
+
+[PCAPNG timestamps and packet order]({{ '/wiki/pcapng-timestamp-evidence/' | relative_url }})

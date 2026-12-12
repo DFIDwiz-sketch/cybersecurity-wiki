@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 390" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">Comparing capture times</title>
+  <desc id="desc">Decode each interface, identify the same packet, then compare corrected time intervals.</desc>
+  <rect width="440" height="390" rx="20" fill="#eff6ff"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="220" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#142946">Comparing capture times</text>
+    <g transform="translate(20 54)">
+      <rect width="400" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">1. Decode each observation</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">Use that section’s interface metadata.</text>
+    </g>
+    <path d="M220 122v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 137)">
+      <rect width="400" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">2. Match the packet and path</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">Check direction, bytes and observation points.</text>
+    </g>
+    <path d="M220 205v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 220)">
+      <rect width="400" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">3. Estimate clock uncertainty</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">Keep decoded and corrected times separately.</text>
+    </g>
+    <path d="M220 288v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 303)">
+      <rect width="400" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">4. Compare the intervals</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">If the difference can be zero, order is unresolved.</text>
+    </g>
+  </g>
+</svg>

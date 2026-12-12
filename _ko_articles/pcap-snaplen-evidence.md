@@ -82,3 +82,7 @@ python3 pcap_snaplen_lab.py
 캡처 길이가 짧을 때는 [패킷 체크섬 증거]({{ '/ko/wiki/packet-checksum-offload-evidence/' | relative_url }})에서 체크섬을 검증할 수 없는 경우와 완전한 패킷의 불일치를 구분하세요.
 
 [IPv6 조각의 캡처 범위 확인]({{ '/ko/wiki/ipv6-fragment-evidence/' | relative_url }})에서 아예 보이지 않는 조각과 저장 바이트가 잘린 조각을 구분해 보세요.
+
+## 센서별 캡처 시각 비교하기
+
+[PCAPNG 타임스탬프와 패킷 순서]({{ '/ko/wiki/pcapng-timestamp-evidence/' | relative_url }})

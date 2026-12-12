@@ -111,3 +111,7 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 ## Read Zeek analyzer observations and policy notices
 
 Use capture and connection provenance to interpret unusual protocol observations and distinguish them from policy notices. [Zeek weird.log and notice.log evidence]({{ '/wiki/zeek-weird-notice-evidence/' | relative_url }})
+
+## Compare timestamps across capture points
+
+[PCAPNG timestamps and packet order]({{ '/wiki/pcapng-timestamp-evidence/' | relative_url }})
