@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 406" width="344" height="406" role="img" xml:lang="ko" aria-labelledby="title desc">
+  <title id="title">TUF 업데이트 증거</title>
+  <desc id="desc">신뢰하는 root 정책으로 timestamp, snapshot, targets를 검증합니다. 서명된 참조를 따라 실제 설치 파일을 대조합니다.</desc>
+  <rect width="344" height="406" rx="16" fill="#edf3fc"/>
+  <g fill="#fff" stroke="#31516f" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="118" width="310" height="68" rx="8"/>
+    <rect x="17" y="220" width="310" height="68" rx="8"/>
+    <rect x="17" y="322" width="310" height="68" rx="8"/>
+    <path d="M172 89v23m-5-6 5 6 5-6M172 191v23m-5-6 5 6 5-6M172 293v23m-5-6 5 6 5-6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#17324d" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">신뢰하는 Root</text>
+    <text x="172" y="67" font-size="14">역할별 키와 서명 임계값</text>
+    <text x="172" y="147" font-size="18" font-weight="700">만료되지 않은 Timestamp</text>
+    <text x="172" y="169" font-size="14">기대하는 Snapshot을 참조</text>
+    <text x="172" y="249" font-size="18" font-weight="700">일치하는 Snapshot</text>
+    <text x="172" y="271" font-size="14">기대하는 Targets 버전을 참조</text>
+    <text x="172" y="351" font-size="18" font-weight="700">Targets와 설치 파일</text>
+    <text x="172" y="373" font-size="14">설치 경로·길이·해시 검증</text>
+  </g>
+</svg>

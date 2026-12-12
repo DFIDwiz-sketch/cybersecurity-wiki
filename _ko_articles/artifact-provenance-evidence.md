@@ -112,3 +112,7 @@ vulnerability_hold: release_hold
 [Linux fs-verity 읽기 검증과 릴리스 식별 대조하기]({{ '/ko/wiki/linux-fs-verity-evidence/' | relative_url }})
 
 [쿠버네티스에서 승인된 이미지와 실제 실행 매니페스트 대조하기]({{ '/ko/wiki/kubernetes-image-digest-evidence/' | relative_url }})
+
+## 이어서 읽기
+
+[TUF 업데이트 증거]({{ '/ko/wiki/tuf-update-metadata-evidence/' | relative_url }})에서 소프트웨어 업데이트의 서명, 만료 시각, 버전, 파일 해시를 함께 확인하는 방법을 살펴보세요.

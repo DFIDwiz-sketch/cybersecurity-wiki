@@ -112,3 +112,7 @@ Use [Git SSH commit signature evidence]({{ '/wiki/git-ssh-commit-signature-evide
 [Compare Linux fs-verity read verification and release identity]({{ '/wiki/linux-fs-verity-evidence/' | relative_url }})
 
 [Compare an approved Kubernetes image with the manifest reported at runtime]({{ '/wiki/kubernetes-image-digest-evidence/' | relative_url }})
+
+## Continue learning
+
+[TUF Update Evidence]({{ '/wiki/tuf-update-metadata-evidence/' | relative_url }}) explains how signature checks, expiry, stored versions and file hashes work together during a software update.

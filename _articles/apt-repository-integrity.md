@@ -91,3 +91,7 @@ Reviewed 2026-11-21. Product scope is Debian 13 (trixie) and OpenSSL 3.5. Check 
 - [OpenSSL 3.5 pkeyutl](https://docs.openssl.org/3.5/man1/openssl-pkeyutl/) covers the lab's signing and verification operation.
 
 [Compare Linux fs-verity read verification and release identity]({{ '/wiki/linux-fs-verity-evidence/' | relative_url }})
+
+## Continue learning
+
+[TUF Update Evidence]({{ '/wiki/tuf-update-metadata-evidence/' | relative_url }}) explains how signature checks, expiry, stored versions and file hashes work together during a software update.

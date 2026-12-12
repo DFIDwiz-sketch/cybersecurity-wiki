@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 406" width="344" height="406" role="img" xml:lang="en" aria-labelledby="title desc">
+  <title id="title">TUF update evidence</title>
+  <desc id="desc">Use trusted root policy to verify the timestamp, snapshot and targets roles. Follow signed references and verify the target file.</desc>
+  <rect width="344" height="406" rx="16" fill="#edf3fc"/>
+  <g fill="#fff" stroke="#31516f" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="118" width="310" height="68" rx="8"/>
+    <rect x="17" y="220" width="310" height="68" rx="8"/>
+    <rect x="17" y="322" width="310" height="68" rx="8"/>
+    <path d="M172 89v23m-5-6 5 6 5-6M172 191v23m-5-6 5 6 5-6M172 293v23m-5-6 5 6 5-6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#17324d" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">Trusted root</text>
+    <text x="172" y="67" font-size="14">Keys and role thresholds</text>
+    <text x="172" y="147" font-size="18" font-weight="700">Fresh timestamp</text>
+    <text x="172" y="169" font-size="14">Names the expected snapshot</text>
+    <text x="172" y="249" font-size="18" font-weight="700">Matching snapshot</text>
+    <text x="172" y="271" font-size="14">Names the expected targets versions</text>
+    <text x="172" y="351" font-size="18" font-weight="700">Targets and artifact</text>
+    <text x="172" y="373" font-size="14">Verify the final path, size and hashes</text>
+  </g>
+</svg>

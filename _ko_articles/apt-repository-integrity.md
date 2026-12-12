@@ -91,3 +91,7 @@ translation_url: /wiki/apt-repository-integrity/
 - [OpenSSL 3.5 pkeyutl](https://docs.openssl.org/3.5/man1/openssl-pkeyutl/)의 실습 서명과 검증 동작.
 
 [Linux fs-verity 읽기 검증과 릴리스 식별 대조하기]({{ '/ko/wiki/linux-fs-verity-evidence/' | relative_url }})
+
+## 이어서 읽기
+
+[TUF 업데이트 증거]({{ '/ko/wiki/tuf-update-metadata-evidence/' | relative_url }})에서 소프트웨어 업데이트의 서명, 만료 시각, 버전, 파일 해시를 함께 확인하는 방법을 살펴보세요.
