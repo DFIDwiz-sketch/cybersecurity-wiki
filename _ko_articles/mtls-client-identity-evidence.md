@@ -115,3 +115,7 @@ python3 mtls-client-identity-lab.py
 - [Python 3.12 `ssl`](https://docs.python.org/3.12/library/ssl.html), OpenSSL 3.5 [`openssl req`](https://docs.openssl.org/3.5/man1/openssl-req/)와 [`openssl x509`](https://docs.openssl.org/3.5/man1/openssl-x509/). 실습에 사용한 API와 명령을 설명합니다.
 
 [OAuth mTLS 토큰 바인딩]({{ '/ko/wiki/oauth-mtls-token-binding-evidence/' | relative_url }})에서 연결이 성립한 뒤에도 토큰과 최종 인증서의 지문을 대조해야 하는 이유를 확인하세요.
+
+## 이어서 읽기
+
+[유선 802.1X 조사]({{ '/ko/wiki/dot1x-radius-admission-evidence/' | relative_url }})에서 RADIUS 정책 결정, 스위치에 적용된 VLAN, 실제 트래픽 전달 기록을 대조하는 방법을 살펴보세요.

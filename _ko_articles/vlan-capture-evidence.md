@@ -84,3 +84,7 @@ python3 vlan-capture-lab.py
 다음 학습 · [ARP 증거]({{ '/ko/wiki/arp-address-evidence/' | relative_url }}) · [방화벽과 NAT 증거]({{ '/ko/wiki/firewall-nat-evidence/' | relative_url }})
 
 관측 지점에 따라 DHCP 정보가 어떻게 달라지는지는 [DHCPv4 릴레이와 Option 82]({{ '/ko/wiki/dhcpv4-relay-option-82/' | relative_url }})에서 확인하세요.
+
+## 이어서 읽기
+
+[유선 802.1X 조사]({{ '/ko/wiki/dot1x-radius-admission-evidence/' | relative_url }})에서 RADIUS 정책 결정, 스위치에 적용된 VLAN, 실제 트래픽 전달 기록을 대조하는 방법을 살펴보세요.

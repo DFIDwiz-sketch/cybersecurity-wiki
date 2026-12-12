@@ -115,3 +115,7 @@ Reviewed 2026-11-21. The dates and versions identify the source material.
 - [Python 3.12 `ssl`](https://docs.python.org/3.12/library/ssl.html), and OpenSSL 3.5 [`openssl req`](https://docs.openssl.org/3.5/man1/openssl-req/) and [`openssl x509`](https://docs.openssl.org/3.5/man1/openssl-x509/), covering the lab APIs and commands.
 
 Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evidence/' | relative_url }}) to compare the token binding with the client certificate after a successful TLS handshake.
+
+## Continue learning
+
+[Wired 802.1X Admission Evidence]({{ '/wiki/dot1x-radius-admission-evidence/' | relative_url }}) explains how to compare the RADIUS policy result, VLAN actually applied by the switch and observed forwarding.

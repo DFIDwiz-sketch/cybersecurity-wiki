@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 406" width="344" height="406" role="img" xml:lang="ko" aria-labelledby="title desc">
+  <title id="title">유선 802.1X 증거</title>
+  <desc id="desc">단말의 EAPOL 교환, 백엔드 RADIUS 결정, 스위치 세션, 독립적인 트래픽 기록을 차례로 읽습니다.</desc>
+  <rect width="344" height="406" rx="16" fill="#eef5fc"/>
+  <g fill="#fff" stroke="#22496b" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="118" width="310" height="68" rx="8"/>
+    <rect x="17" y="220" width="310" height="68" rx="8"/>
+    <rect x="17" y="322" width="310" height="68" rx="8"/>
+    <path d="M172 89v23m-5-6 5 6 5-6M172 191v23m-5-6 5 6 5-6M172 293v23m-5-6 5 6 5-6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#153047" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">단말과 스위치</text>
+    <text x="172" y="67" font-size="14">EAPOL 교환과 EAP 방식</text>
+    <text x="172" y="147" font-size="18" font-weight="700">RADIUS 백엔드</text>
+    <text x="172" y="169" font-size="14">결정과 반환 속성</text>
+    <text x="172" y="249" font-size="18" font-weight="700">스위치 세션</text>
+    <text x="172" y="271" font-size="14">적용된 방식, VLAN, 상태</text>
+    <text x="172" y="351" font-size="18" font-weight="700">관찰한 트래픽</text>
+    <text x="172" y="373" font-size="14">범위를 정한 요청과 응답</text>
+  </g>
+</svg>

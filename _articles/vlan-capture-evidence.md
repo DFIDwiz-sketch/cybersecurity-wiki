@@ -84,3 +84,7 @@ Previous · [Capture visibility]({{ '/wiki/capture-visibility/' | relative_url }
 Next · [ARP evidence]({{ '/wiki/arp-address-evidence/' | relative_url }}) · [Firewall and NAT evidence]({{ '/wiki/firewall-nat-evidence/' | relative_url }})
 
 Apply the same capture-point reasoning to [DHCPv4 relay and Option 82]({{ '/wiki/dhcpv4-relay-option-82/' | relative_url }}).
+
+## Continue learning
+
+[Wired 802.1X Admission Evidence]({{ '/wiki/dot1x-radius-admission-evidence/' | relative_url }}) explains how to compare the RADIUS policy result, VLAN actually applied by the switch and observed forwarding.
