@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 385" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">두 가지 그룹 멤버십 경로</title>
+  <desc id="desc">명시적 링크를 읽고 계정의 도메인 SID와 기본 그룹 RID를 조합해 기본 그룹을 확인합니다.</desc>
+  <rect width="460" height="385" rx="20" fill="#eef6ff"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#142946">
+    <text x="230" y="40" font-size="23" font-weight="700">두 가지 그룹 멤버십 경로</text>
+    <g transform="translate(20 58)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">명시적 멤버십</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">계정의 memberOf 링크를 읽습니다.</text>
+    </g>
+    <g transform="translate(20 136)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">기본 그룹 멤버십</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">계정 SID와 primaryGroupID를 읽습니다.</text>
+    </g>
+    <path d="M230 201v10m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 214)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">전체 그룹 SID 확인</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">도메인 SID와 그룹 RID를 조합합니다.</text>
+    </g>
+    <path d="M230 279v10m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 292)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">시점과 범위 비교</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">변경 기록, 세션, 자원 로그를 대조합니다.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 385" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">Read the two membership paths</title>
+  <desc id="desc">Compare explicit links and reconstruct the primary group SID using the account domain and primary group RID.</desc>
+  <rect width="460" height="385" rx="20" fill="#eef6ff"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#142946">
+    <text x="230" y="40" font-size="23" font-weight="700">Read the two membership paths</text>
+    <g transform="translate(20 58)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">Explicit memberships</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">Read the account’s memberOf links.</text>
+    </g>
+    <g transform="translate(20 136)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">Primary membership</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">Read its account SID and primaryGroupID.</text>
+    </g>
+    <path d="M230 201v10m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 214)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">Resolve the full group SID</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">Combine the domain SID and the group RID.</text>
+    </g>
+    <path d="M230 279v10m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 292)">
+      <rect width="420" height="63" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="210" y="25" font-size="19" font-weight="700">Compare time and scope</text>
+      <text x="210" y="48" font-size="15" fill="#32475d">Correlate changes, sessions and resource logs.</text>
+    </g>
+  </g>
+</svg>

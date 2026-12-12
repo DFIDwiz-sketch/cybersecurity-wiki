@@ -170,3 +170,7 @@ Reviewed **2026-12-02**. Scope is on-premises AD DS and Windows Security auditin
 [Previous · Active Directory fundamentals]({{ '/wiki/active-directory-fundamentals/' | relative_url }}) · [Next · Account lockout evidence]({{ '/wiki/ad-account-lockout-evidence/' | relative_url }}) · [Windows Security log guide]({{ '/wiki/windows-logs/' | relative_url }})
 
 [Correlate cached domain logon with account state]({{ '/wiki/windows-cached-domain-logon-evidence/' | relative_url }})
+
+## Check the primary group alongside explicit links
+
+[Active Directory primary groups]({{ '/wiki/ad-primary-group-evidence/' | relative_url }})

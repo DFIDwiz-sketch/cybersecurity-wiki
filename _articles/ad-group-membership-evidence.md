@@ -102,3 +102,7 @@ Reviewed 20 November 2026. The Windows Server guidance covers AD group scopes an
 For a parallel investigation that separates an account change from a working machine trust, see [Active Directory domain join evidence]({{ '/wiki/ad-computer-domain-join-evidence/' | relative_url }}).
 
 [Find the effective fine-grained password policy]({{ '/wiki/ad-fine-grained-password-policy-evidence/' | relative_url }}).
+
+## Check the primary group alongside explicit links
+
+[Active Directory primary groups]({{ '/wiki/ad-primary-group-evidence/' | relative_url }})

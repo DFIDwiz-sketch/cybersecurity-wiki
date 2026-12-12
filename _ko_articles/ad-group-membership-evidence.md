@@ -102,3 +102,7 @@ python3 ad-membership-review.py
 계정 변경과 단말의 신뢰 상태를 별도로 확인하는 예시는 [Active Directory 도메인 가입 조사]({{ '/ko/wiki/ad-computer-domain-join-evidence/' | relative_url }})에서 확인하세요.
 
 [세분화 암호 정책으로 실제 적용된 PSO 확인하기]({{ '/ko/wiki/ad-fine-grained-password-policy-evidence/' | relative_url }}).
+
+## 명시적 링크와 함께 기본 그룹 확인하기
+
+[Active Directory 기본 그룹]({{ '/ko/wiki/ad-primary-group-evidence/' | relative_url }})
