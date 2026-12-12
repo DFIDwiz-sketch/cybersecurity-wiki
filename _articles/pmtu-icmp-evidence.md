@@ -105,3 +105,5 @@ Reviewed 20 November 2026. RFC 2923 documents historical failure patterns. Use t
 ## Separate hop expiry from packet size feedback
 
 Use [Traceroute and ICMP evidence]({{ '/wiki/icmp-hop-evidence/' | relative_url }}) to distinguish forwarding expiry and fragment reassembly timeout from size-related ICMP messages.
+
+[Investigate IPv6 fragment coverage]({{ '/wiki/ipv6-fragment-evidence/' | relative_url }}) when the sender emits Fragment headers and the destination's reassembly is in question.

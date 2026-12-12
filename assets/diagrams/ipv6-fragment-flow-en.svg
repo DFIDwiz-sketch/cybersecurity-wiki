@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 294" width="352" height="294" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">IPv6 fragment range evidence</title>
+<desc id="desc">Sender-side example: [0, 1200), [1200, 2400), [2400, 2600). Second observation point: [1200, 2400) — Missing record. Compare capture and receiver evidence.</desc>
+<rect width="352" height="294" rx="10" fill="#eff5fb"/>
+<g fill="#142c44" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="176" y="29" font-weight="700" font-size="16">IPv6 fragment range evidence</text>
+<text x="176" y="58" font-size="13" font-weight="600">Sender-side example</text>
+<rect x="10" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="65" y="94" font-size="12" font-weight="600">First</text>
+<text x="65" y="113" font-size="11">[0, 1200)</text>
+<rect x="121" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="176" y="94" font-size="12" font-weight="600">Middle</text>
+<text x="176" y="113" font-size="11">[1200, 2400)</text>
+<rect x="232" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="287" y="94" font-size="12" font-weight="600">Last</text>
+<text x="287" y="113" font-size="11">[2400, 2600)</text>
+<rect x="10" y="158" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="65" y="177" font-size="12" font-weight="600">First</text>
+<text x="65" y="196" font-size="11">[0, 1200)</text>
+<rect x="121" y="158" width="110" height="49" rx="6" fill="#fff0ce" stroke="#526f87" stroke-dasharray="5 3"/>
+<text x="176" y="177" font-size="12" font-weight="600">Missing record</text>
+<text x="176" y="196" font-size="11">[1200, 2400)</text>
+<rect x="232" y="158" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="287" y="177" font-size="12" font-weight="600">Last</text>
+<text x="287" y="196" font-size="11">[2400, 2600)</text>
+<text x="176" y="145" font-size="13" font-weight="600">Second observation point</text>
+<text x="176" y="231" font-size="14" font-weight="700">The trace has a gap</text>
+<text x="176" y="251" font-size="13">Compare capture and receiver evidence</text>
+<text x="176" y="280" font-size="11">Blocks are not drawn to scale.</text>
+</g>
+</svg>

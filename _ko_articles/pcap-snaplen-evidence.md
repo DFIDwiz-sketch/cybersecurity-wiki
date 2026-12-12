@@ -80,3 +80,5 @@ python3 pcap_snaplen_lab.py
 - [Wireshark · 프레임 표시 필드](https://www.wireshark.org/docs/dfref/f/frame.html), [표시 필터 구문](https://www.wireshark.org/docs/man-pages/wireshark-filter.html), [TShark 매뉴얼](https://www.wireshark.org/docs/man-pages/tshark.html).
 
 캡처 길이가 짧을 때는 [패킷 체크섬 증거]({{ '/ko/wiki/packet-checksum-offload-evidence/' | relative_url }})에서 체크섬을 검증할 수 없는 경우와 완전한 패킷의 불일치를 구분하세요.
+
+[IPv6 조각의 캡처 범위 확인]({{ '/ko/wiki/ipv6-fragment-evidence/' | relative_url }})에서 아예 보이지 않는 조각과 저장 바이트가 잘린 조각을 구분해 보세요.

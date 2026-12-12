@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 294" width="352" height="294" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">IPv6 조각 바이트 범위</title>
+<desc id="desc">송신 측 관측 예시: [0, 1200), [1200, 2400), [2400, 2600). 두 번째 관측 지점: [1200, 2400) — 기록 없음. 수집 기록과 수신 측 증거를 대조.</desc>
+<rect width="352" height="294" rx="10" fill="#eff5fb"/>
+<g fill="#142c44" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="176" y="29" font-weight="700" font-size="16">IPv6 조각 바이트 범위</text>
+<text x="176" y="58" font-size="13" font-weight="600">송신 측 관측 예시</text>
+<rect x="10" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="65" y="94" font-size="12" font-weight="600">첫 조각</text>
+<text x="65" y="113" font-size="11">[0, 1200)</text>
+<rect x="121" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="176" y="94" font-size="12" font-weight="600">중간 조각</text>
+<text x="176" y="113" font-size="11">[1200, 2400)</text>
+<rect x="232" y="75" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="287" y="94" font-size="12" font-weight="600">마지막</text>
+<text x="287" y="113" font-size="11">[2400, 2600)</text>
+<rect x="10" y="158" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="65" y="177" font-size="12" font-weight="600">첫 조각</text>
+<text x="65" y="196" font-size="11">[0, 1200)</text>
+<rect x="121" y="158" width="110" height="49" rx="6" fill="#fff0ce" stroke="#526f87" stroke-dasharray="5 3"/>
+<text x="176" y="177" font-size="12" font-weight="600">기록 없음</text>
+<text x="176" y="196" font-size="11">[1200, 2400)</text>
+<rect x="232" y="158" width="110" height="49" rx="6" fill="#d9efe7" stroke="#526f87"/>
+<text x="287" y="177" font-size="12" font-weight="600">마지막</text>
+<text x="287" y="196" font-size="11">[2400, 2600)</text>
+<text x="176" y="145" font-size="13" font-weight="600">두 번째 관측 지점</text>
+<text x="176" y="231" font-size="14" font-weight="700">캡처에 공백이 있음</text>
+<text x="176" y="251" font-size="13">수집 기록과 수신 측 증거를 대조</text>
+<text x="176" y="280" font-size="11">블록 너비는 바이트 수에 비례하지 않습니다.</text>
+</g>
+</svg>

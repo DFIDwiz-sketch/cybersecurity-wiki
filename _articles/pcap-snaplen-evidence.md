@@ -80,3 +80,5 @@ Reviewed 2026-12-04. The IETF OPSAWG PCAP and PCAPNG documents are Internet-Draf
 - [Wireshark · Frame display fields](https://www.wireshark.org/docs/dfref/f/frame.html), [display filter syntax](https://www.wireshark.org/docs/man-pages/wireshark-filter.html) and [TShark manual](https://www.wireshark.org/docs/man-pages/tshark.html).
 
 When bytes are missing, use [Packet checksum evidence]({{ '/wiki/packet-checksum-offload-evidence/' | relative_url }}) to distinguish incomplete validation from a mismatch on a complete datagram.
+
+[Read IPv6 Fragment headers]({{ '/wiki/ipv6-fragment-evidence/' | relative_url }}) to distinguish a missing fragment frame from a present frame with truncated data.

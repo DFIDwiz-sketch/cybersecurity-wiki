@@ -105,3 +105,5 @@ P03, P04, P08의 차이를 설명하고 한 사례에 대해 수집 지점, 관�
 ## 홉 만료와 패킷 크기 오류 구분하기
 
 [Traceroute와 ICMP 조사]({{ '/ko/wiki/icmp-hop-evidence/' | relative_url }})에서 전달 홉 만료와 조각 재조립 시간 초과를 패킷 크기 관련 ICMP 오류와 구분합니다.
+
+[IPv6 조각 조사]({{ '/ko/wiki/ipv6-fragment-evidence/' | relative_url }})에서 송신 측이 Fragment 헤더를 사용한 경우 조각 범위와 수신 측 재조립 증거를 대조해 보세요.
