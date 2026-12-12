@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 320" width="344" height="320" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Active Directory object moves</title>
+  <desc id="desc">Track the GUID through the move and use separate records to verify endpoint policy.</desc>
+  <rect width="344" height="320" rx="16" fill="#f0f7fe"/>
+  <g stroke="#244760" stroke-width="2" fill="white">
+    <rect x="16" y="16" width="312" height="68" rx="8"/>
+    <rect x="16" y="126" width="312" height="68" rx="8"/>
+    <rect x="16" y="236" width="312" height="68" rx="8"/>
+    <path d="M172 90v28m-6-7 6 7 6-7M172 200v28m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#102b3c">
+    <text x="172" y="45" font-size="18" font-weight="700">DC audit record</text>
+    <text x="172" y="67" font-size="14">5139 · previous and new DN</text>
+    <text x="172" y="155" font-size="18" font-weight="700">Directory observation</text>
+    <text x="172" y="177" font-size="14">Same GUID · named DC and time</text>
+    <text x="172" y="265" font-size="18" font-weight="700">Endpoint policy result</text>
+    <text x="172" y="287" font-size="14">Relevant scope and processing cycle</text>
+  </g>
+</svg>

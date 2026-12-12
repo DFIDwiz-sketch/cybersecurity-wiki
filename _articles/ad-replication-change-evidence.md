@@ -112,3 +112,7 @@ Reviewed 2026-11-22. The cmdlets referenced use the Windows Server 2025 view. Th
 To scope the computer object and client attempt before reviewing replication, see [Active Directory domain join evidence]({{ '/wiki/ad-computer-domain-join-evidence/' | relative_url }}).
 
 Before attributing a missing value to replication lag, use [Global Catalog search evidence]({{ '/wiki/ad-global-catalog-evidence/' | relative_url }}) to check the endpoint and attribute visibility.
+
+## Continue learning
+
+[Active Directory Object Move Evidence]({{ '/wiki/ad-object-move-evidence/' | relative_url }}) follows event 5139 through directory observations and endpoint policy results.

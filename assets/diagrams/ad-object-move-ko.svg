@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 320" width="344" height="320" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Active Directory 객체 이동</title>
+  <desc id="desc">GUID로 같은 객체를 추적하고, 별도 기록으로 단말의 정책 적용을 확인합니다.</desc>
+  <rect width="344" height="320" rx="16" fill="#f0f7fe"/>
+  <g stroke="#244760" stroke-width="2" fill="white">
+    <rect x="16" y="16" width="312" height="68" rx="8"/>
+    <rect x="16" y="126" width="312" height="68" rx="8"/>
+    <rect x="16" y="236" width="312" height="68" rx="8"/>
+    <path d="M172 90v28m-6-7 6 7 6-7M172 200v28m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#102b3c">
+    <text x="172" y="45" font-size="18" font-weight="700">DC 감사 기록</text>
+    <text x="172" y="67" font-size="14">5139 · 이전 DN과 새 DN</text>
+    <text x="172" y="155" font-size="18" font-weight="700">디렉터리 조회</text>
+    <text x="172" y="177" font-size="14">같은 GUID · 조회한 DC와 시각</text>
+    <text x="172" y="265" font-size="18" font-weight="700">단말 정책 결과</text>
+    <text x="172" y="287" font-size="14">정책 범위와 처리 주기</text>
+  </g>
+</svg>

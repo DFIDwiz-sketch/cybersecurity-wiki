@@ -466,3 +466,7 @@ For a step-by-step look at creation, reuse and client results, see [Active Direc
 [Follow AD user changes by SID]({{ '/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
 
 Use [Global Catalog search evidence]({{ '/wiki/ad-global-catalog-evidence/' | relative_url }}) to explain why a forest-wide search can omit an object or attribute that is present in its domain.
+
+## Continue learning
+
+[Active Directory Object Move Evidence]({{ '/wiki/ad-object-move-evidence/' | relative_url }}) follows event 5139 through directory observations and endpoint policy results.

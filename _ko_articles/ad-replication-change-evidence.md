@@ -112,3 +112,7 @@ incomplete_stamp: metadata_missing
 복제를 조사하기 전에 컴퓨터 객체와 단말 가입을 구분하는 방법은 [Active Directory 도메인 가입 조사]({{ '/ko/wiki/ad-computer-domain-join-evidence/' | relative_url }})에서 확인하세요.
 
 복제 지연을 의심하기 전에 [글로벌 카탈로그 조회 증거]({{ '/ko/wiki/ad-global-catalog-evidence/' | relative_url }})에서 조회 접속 지점과 속성 가시성을 확인하세요.
+
+## 이어서 읽기
+
+[Active Directory 객체 이동 조사]({{ '/ko/wiki/ad-object-move-evidence/' | relative_url }})에서 이벤트 5139, 이동 후 디렉터리 상태, 단말 정책 적용 결과를 대조하는 방법을 살펴보세요.

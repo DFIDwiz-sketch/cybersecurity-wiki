@@ -466,3 +466,7 @@ gpresult /r
 [SID로 AD 사용자 계정 변경 추적하기]({{ '/ko/wiki/ad-user-account-lifecycle-evidence/' | relative_url }})
 
 포리스트 검색에서 객체나 속성이 빠졌다면 [글로벌 카탈로그 조회 증거]({{ '/ko/wiki/ad-global-catalog-evidence/' | relative_url }})에서 부분 속성 집합과 소속 도메인 조회를 비교해 보세요.
+
+## 이어서 읽기
+
+[Active Directory 객체 이동 조사]({{ '/ko/wiki/ad-object-move-evidence/' | relative_url }})에서 이벤트 5139, 이동 후 디렉터리 상태, 단말 정책 적용 결과를 대조하는 방법을 살펴보세요.
