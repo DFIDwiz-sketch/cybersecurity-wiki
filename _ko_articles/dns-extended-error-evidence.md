@@ -92,3 +92,5 @@ python3 dns-extended-error-evidence.py
 - [ISC · BIND 9.20.16 dig 매뉴얼](https://bind9.readthedocs.io/en/v9.20.16/manpages.html#dig-dns-lookup-utility), [Cloudflare · 1.1.1.1 확장 DNS 오류 코드](https://developers.cloudflare.com/1.1.1.1/infrastructure/extended-dns-error-codes/)
 
 상위 서버 오류 뒤 리졸버가 재시도하는 사례는 [DNS QNAME 최소화]({{ '/ko/wiki/dns-qname-minimisation-evidence/' | relative_url }})에서 확인하세요.
+
+EDE 옵션과 별개인 확장 **응답 코드**의 사례는 [DNS Cookie와 BADCOOKIE 재시도 조사]({{ '/ko/wiki/dns-cookie-evidence/' | relative_url }})에서 확인하세요.

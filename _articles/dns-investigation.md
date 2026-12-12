@@ -262,3 +262,5 @@ Continue with [DNS wildcard evidence]({{ '/wiki/dns-wildcard-evidence/' | relati
 Continue with [DNS delegation and glue evidence]({{ '/wiki/dns-delegation-glue-evidence/' | relative_url }}) to compare the parent referral with the child's authoritative response.
 
 [Investigate EDNS Client Subnet]({{ '/wiki/dns-ecs-scope-evidence/' | relative_url }}) to compare the source prefix sent upstream with the response's cache scope.
+
+[Trace DNS Cookie and BADCOOKIE recovery]({{ '/wiki/dns-cookie-evidence/' | relative_url }}) to distinguish an ordinary cookie refresh from a rejected retry.

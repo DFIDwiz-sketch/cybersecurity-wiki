@@ -262,3 +262,5 @@ DNS 변경 뒤 일부 관측 지점에만 이전 응답이 남았다면 [DNS SOA
 [DNS 위임과 글루 조사]({{ '/ko/wiki/dns-delegation-glue-evidence/' | relative_url }})에서 부모의 안내와 자식의 권한 응답을 대조하는 방법을 확인하세요.
 
 [EDNS Client Subnet 조사]({{ '/ko/wiki/dns-ecs-scope-evidence/' | relative_url }})에서 리졸버가 전달한 주소와 응답 재사용 범위를 비교해 보세요.
+
+[DNS Cookie와 BADCOOKIE 재시도 조사]({{ '/ko/wiki/dns-cookie-evidence/' | relative_url }})에서 정상적인 쿠키 갱신과 반복 거부를 구분해 보세요.

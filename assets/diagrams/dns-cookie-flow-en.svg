@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 432" width="352" height="432" role="img" aria-labelledby="title desc" lang="en" xml:lang="en">
+<title id="title">DNS COOKIE on one leg</title>
+<desc id="desc">The first query can get an ordinary answer or BADCOOKIE with a replacement. If rejection repeats after reuse, compare the nodes and path and check for a TCP attempt.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#41596f"/></marker></defs>
+<rect width="352" height="432" rx="12" fill="#f1f6fb"/>
+<g fill="none" stroke="#41596f" stroke-width="1.5" marker-end="url(#arrow)">
+<path d="M176 90V121"/><path d="M176 156V173H90V194"/><path d="M176 156V173H262V194"/>
+<path d="M262 238V271"/><path d="M262 317V335H90V357"/><path d="M262 317V357"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#102942">
+<text x="176" y="32" font-size="18">DNS COOKIE on one leg</text>
+<rect x="38" y="50" width="276" height="40" rx="9" fill="#ffffff" stroke="#54718a"/><text x="176" y="75" font-size="15">Query: Client Cookie C</text>
+<rect x="45" y="121" width="262" height="35" rx="9" fill="#ffffff" stroke="#54718a"/><text x="176" y="143" font-size="13">Server can answer or challenge</text>
+<rect x="9" y="194" width="162" height="44" rx="9" fill="#daf1e5" stroke="#54718a"/><text x="90" y="211" font-size="12">Normal answer + C and S1</text><text x="90" y="228" font-size="12">Answer path</text>
+<rect x="181" y="194" width="162" height="44" rx="9" fill="#fff0ce" stroke="#54718a"/><text x="262" y="221" font-size="12">BADCOOKIE + C and S1</text>
+<rect x="181" y="271" width="162" height="46" rx="9" fill="#ffffff" stroke="#54718a"/><text x="262" y="299" font-size="13">Retry with C and S1</text>
+<rect x="9" y="357" width="162" height="54" rx="9" fill="#daf1e5" stroke="#54718a"/><text x="90" y="388" font-size="13">Answer received</text>
+<rect x="181" y="357" width="162" height="54" rx="9" fill="#fff0ce" stroke="#54718a"/><text x="262" y="379" font-size="13">BADCOOKIE again</text><text x="262" y="399" font-size="12">Check nodes, path and TCP</text>
+</g>
+</svg>

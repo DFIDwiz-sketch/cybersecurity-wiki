@@ -92,3 +92,5 @@ Reviewed 2026-11-26. The packet format follows the 2013 EDNS standard and the Oc
 - [ISC · BIND 9.20.16 dig manual](https://bind9.readthedocs.io/en/v9.20.16/manpages.html#dig-dns-lookup-utility) and [Cloudflare · 1.1.1.1 Extended DNS error codes](https://developers.cloudflare.com/1.1.1.1/infrastructure/extended-dns-error-codes/)
 
 For an example of resolver retries after an upstream error, compare [DNS QNAME minimisation]({{ '/wiki/dns-qname-minimisation-evidence/' | relative_url }}).
+
+For an extended DNS **response code** rather than an EDE option, follow [DNS Cookie and BADCOOKIE recovery]({{ '/wiki/dns-cookie-evidence/' | relative_url }}).
