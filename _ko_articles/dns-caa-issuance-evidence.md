@@ -90,3 +90,5 @@ Python 3으로 실행합니다. 입력 파일을 열 수 없으면 폴더와 파
 - 조회 문법과 진단. [BIND 9 dig 설명서](https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility)
 
 [이전 · DNS 조사]({{ '/ko/wiki/dns-investigation/' | relative_url }}) · [다음 · 인증서 갱신 증거]({{ '/ko/wiki/certificate-renewal-evidence/' | relative_url }}) · [관련 · 인증서 투명성]({{ '/ko/wiki/certificate-transparency-evidence/' | relative_url }})
+
+[ACME 주문 증거]({{ '/ko/wiki/acme-order-validation-evidence/' | relative_url }})에서 도메인 검증·발급·리스너 관측을 연결하는 방법을 살펴보세요.

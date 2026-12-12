@@ -90,3 +90,5 @@ Reviewed November 23, 2026. RFC 8659 (2019) supersedes the original RFC 6844. Th
 - Query syntax and diagnostics. [BIND 9 dig manual](https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility)
 
 [Previous · DNS investigation]({{ '/wiki/dns-investigation/' | relative_url }}) · [Next · Certificate renewal evidence]({{ '/wiki/certificate-renewal-evidence/' | relative_url }}) · [Related · Certificate Transparency]({{ '/wiki/certificate-transparency-evidence/' | relative_url }})
+
+[Follow ACME order evidence]({{ '/wiki/acme-order-validation-evidence/' | relative_url }}) to connect domain validation, issuance and listener observations.
