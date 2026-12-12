@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 350" width="344" height="350" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">SSH 에이전트 포워딩</title>
+  <desc id="desc">경유 서버에서 첫 번째 SSH 세션을 통해 출발지 에이전트에 서명을 요청합니다. 목적지는 별도 연결에서 반환된 서명을 검증합니다.</desc>
+  <rect width="344" height="350" rx="15" fill="#eaf5f4"/>
+  <g fill="#fff" stroke="#27545b" stroke-width="2">
+    <rect x="16" y="16" width="312" height="66" rx="8"/>
+    <rect x="16" y="142" width="312" height="66" rx="8"/>
+    <rect x="16" y="268" width="312" height="66" rx="8"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" fill="#0b3138">
+    <text x="172" y="44" font-size="18" font-weight="bold">출발지 에이전트</text>
+    <text x="172" y="65" font-size="14">등록된 키로 서명</text>
+    <text x="172" y="117" font-size="15">서명 요청 ↑  서명 반환 ↓</text>
+    <text x="172" y="170" font-size="18" font-weight="bold">경유 서버 세션</text>
+    <text x="172" y="191" font-size="14">포워딩 소켓과 SSH 클라이언트</text>
+    <text x="172" y="243" font-size="15">공개키 인증 ↓</text>
+    <text x="172" y="296" font-size="18" font-weight="bold">목적지 SSH 서버</text>
+    <text x="172" y="317" font-size="14">서명 검증</text>
+  </g>
+</svg>

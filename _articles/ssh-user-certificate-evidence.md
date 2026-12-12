@@ -93,3 +93,7 @@ Reviewed 2026-11-22. The offline lab used Debian OpenSSH 10.0p2. Defaults, log d
 - [OpenBSD ssh-keygen(1)](https://man.openbsd.org/ssh-keygen) for certificate fields, signing and KRL operations.
 - [OpenBSD sshd_config(5)](https://man.openbsd.org/sshd_config) for trust, principal mapping and revocation.
 - Debian trixie [ssh-keygen(1)](https://manpages.debian.org/trixie/openssh-client/ssh-keygen.1.en.html) and [sshd_config(5)](https://manpages.debian.org/trixie/openssh-server/sshd_config.5.en.html) for distribution-version context.
+
+## Continue learning
+
+[OpenSSH Agent Forwarding Evidence]({{ '/wiki/ssh-agent-forwarding-evidence/' | relative_url }}) explains how to connect intermediate-host socket evidence with authentication at the destination.

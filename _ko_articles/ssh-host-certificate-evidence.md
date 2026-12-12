@@ -96,3 +96,7 @@ python3 host-certificate-lab.py --trace
 - 인증서 발급과 공개 인증서 내용 표시. [ssh-keygen(1)](https://man.openbsd.org/ssh-keygen)
 - 클라이언트의 이름, `HostKeyAlias`, 호스트 키 정책. [ssh_config(5)](https://man.openbsd.org/ssh_config)
 - 서버 `HostKey`와 `HostCertificate`, inetd 모드와 `known_hosts` 표시자. [sshd_config(5)](https://man.openbsd.org/sshd_config) · [sshd(8)](https://man.openbsd.org/sshd.8#SSH_KNOWN_HOSTS_FILE_FORMAT)
+
+## 이어서 읽기
+
+[OpenSSH 에이전트 포워딩 조사]({{ '/ko/wiki/ssh-agent-forwarding-evidence/' | relative_url }})에서 중간 호스트의 소켓 기록과 목적지 인증 성공을 연결하는 방법을 살펴보세요.

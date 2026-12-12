@@ -96,3 +96,7 @@ Reviewed 2026-12-04 against the published OpenSSH manuals. Execution used portab
 - OpenSSH certificate issuance and public certificate display. [ssh-keygen(1)](https://man.openbsd.org/ssh-keygen)
 - Client host name, `HostKeyAlias` and host key policy. [ssh_config(5)](https://man.openbsd.org/ssh_config)
 - Server `HostKey` and `HostCertificate`, inetd mode and `known_hosts` markers. [sshd_config(5)](https://man.openbsd.org/sshd_config) · [sshd(8)](https://man.openbsd.org/sshd.8#SSH_KNOWN_HOSTS_FILE_FORMAT)
+
+## Continue learning
+
+[OpenSSH Agent Forwarding Evidence]({{ '/wiki/ssh-agent-forwarding-evidence/' | relative_url }}) explains how to connect intermediate-host socket evidence with authentication at the destination.

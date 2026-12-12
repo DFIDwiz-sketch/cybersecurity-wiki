@@ -93,3 +93,7 @@ ssh-keygen -Q -f deployed-copy.krl sample-cert.pub
 - 인증서 필드, 발급 및 KRL 조회. [OpenBSD ssh-keygen(1)](https://man.openbsd.org/ssh-keygen)
 - CA 신뢰, principal 매핑, 해지 설정. [OpenBSD sshd_config(5)](https://man.openbsd.org/sshd_config)
 - Debian trixie 배포판 문서. [ssh-keygen(1)](https://manpages.debian.org/trixie/openssh-client/ssh-keygen.1.en.html) · [sshd_config(5)](https://manpages.debian.org/trixie/openssh-server/sshd_config.5.en.html)
+
+## 이어서 읽기
+
+[OpenSSH 에이전트 포워딩 조사]({{ '/ko/wiki/ssh-agent-forwarding-evidence/' | relative_url }})에서 중간 호스트의 소켓 기록과 목적지 인증 성공을 연결하는 방법을 살펴보세요.
