@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 360" width="352" height="360" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Three stages of account access</title>
+<desc id="desc">1. Sign-in. Match the authentication workflow. 2. Portal. Match session or token within context. 3. Target-account API. Check role, resource and result. Where identity context is recorded. Match Identity Store ARN + user ID. Same user can have several sessions.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#476481"/></marker></defs>
+<rect width="352" height="360" rx="12" fill="#ecf4fc"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#142d47">
+<text x="176" y="28" font-size="17" font-weight="700">Three stages of account access</text>
+<g fill="none" stroke="#476481" stroke-width="1.5" marker-end="url(#arrow)">
+<path d="M176 99V120"/><path d="M176 176V197"/>
+</g>
+<rect x="30" y="43" width="292" height="56" rx="8" fill="#fff" stroke="#58728e"/>
+<text x="176" y="66" font-size="15" font-weight="600">1. Sign-in</text>
+<text x="176" y="86" font-size="12">Match the authentication workflow</text>
+<rect x="30" y="120" width="292" height="56" rx="8" fill="#fff" stroke="#58728e"/>
+<text x="176" y="143" font-size="15" font-weight="600">2. Portal</text>
+<text x="176" y="163" font-size="12">Match session or token within context</text>
+<rect x="30" y="197" width="292" height="56" rx="8" fill="#fff" stroke="#58728e"/>
+<text x="176" y="220" font-size="15" font-weight="600">3. Target-account API</text>
+<text x="176" y="240" font-size="12">Check role, resource and result</text>
+<rect x="20" y="274" width="312" height="71" rx="8" fill="#ddf1e8" stroke="#486d62" stroke-dasharray="4 3"/>
+<text x="176" y="294" font-size="12">Where identity context is recorded</text>
+<text x="176" y="313" font-size="14" font-weight="600">Match Identity Store ARN + user ID</text>
+<text x="176" y="332" font-size="12">Same user can have several sessions</text>
+</g>
+</svg>

@@ -131,3 +131,5 @@ Reviewed **2026-11-27**. Scope includes current AWS IAM, STS and CloudTrail docu
 ## Follow session tags through a role chain
 
 [AWS STS session tags and ABAC evidence]({{ '/wiki/aws-sts-session-tags-evidence/' | relative_url }}) explains how to trace the attribute source, tagged issuance and resource access.
+
+[Investigate IAM Identity Center CloudTrail evidence]({{ '/wiki/aws-identity-center-session-evidence/' | relative_url }}) to distinguish a directory user from a portal or role session.

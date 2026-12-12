@@ -163,3 +163,5 @@ Follow the credential chain and assess the label in [AWS STS SourceIdentity evid
 [Link EKS web identity issuance to downstream AWS API use]({{ '/wiki/aws-web-identity-evidence/' | relative_url }})
 
 To reconstruct a role’s permissions ceiling, [trace the boundary policy version in force]({{ '/wiki/aws-iam-boundary-evidence/' | relative_url }}) before attributing a service result.
+
+[Follow IAM Identity Center sign-in and portal evidence]({{ '/wiki/aws-identity-center-session-evidence/' | relative_url }}) before correlating target-account actions by role session.
