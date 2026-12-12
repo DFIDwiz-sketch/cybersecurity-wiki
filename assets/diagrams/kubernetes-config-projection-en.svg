@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 363" width="352" height="363" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Three checkpoints for a change</title>
+<desc id="desc">1. API object updated. Confirm UID and intended version. 2. Kubelet projects files. The ..data link changes target. Fresh open. New file generation. Held file or cache. Old generation can remain. 3. Application adopts configuration. Verify reload and serving behavior.</desc>
+<rect width="352" height="363" rx="11" fill="#eff5fc"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#446079"/></marker></defs>
+<g fill="none" stroke="#446079" stroke-width="1.5" marker-end="url(#arrow)">
+<path d="M176 97V119"/><path d="M176 174V192H91V212"/><path d="M176 174V192H261V212"/><path d="M91 268V281H176V299"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#152e46">
+<text x="176" y="28" font-size="16" font-weight="650">Three checkpoints for a change</text>
+<rect x="26" y="42" width="300" height="55" rx="7" fill="#fff" stroke="#57738b"/><text x="176" y="64" font-size="14" font-weight="650">1. API object updated</text><text x="176" y="84" font-size="12">Confirm UID and intended version</text>
+<rect x="26" y="119" width="300" height="55" rx="7" fill="#fff" stroke="#57738b"/><text x="176" y="142" font-size="14" font-weight="650">2. Kubelet projects files</text><text x="176" y="162" font-size="12">The ..data link changes target</text>
+<rect x="11" y="212" width="160" height="56" rx="7" fill="#dff2e7" stroke="#57738b"/><text x="91" y="235" font-size="13" font-weight="650">Fresh open</text><text x="91" y="255" font-size="11">New file generation</text>
+<rect x="181" y="212" width="160" height="56" rx="7" fill="#fff0ce" stroke="#57738b"/><text x="261" y="235" font-size="13" font-weight="650">Held file or cache</text><text x="261" y="255" font-size="11">Old generation can remain</text>
+<rect x="26" y="299" width="300" height="55" rx="7" fill="#dff2e7" stroke="#57738b"/><text x="176" y="322" font-size="14" font-weight="650">3. Application adopts configuration</text><text x="176" y="342" font-size="12">Verify reload and serving behavior</text>
+</g>
+</svg>

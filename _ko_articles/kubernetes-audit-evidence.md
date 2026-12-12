@@ -157,3 +157,5 @@ UTC, 호출자, 컨텍스트, 대상과 결과를 기록하세요. 정책이 해
 ## 이어서 읽기
 
 임시 컨테이너 요청을 Pod 설정 및 실행 상태와 대조하는 방법은 [Kubernetes 임시 컨테이너 조사]({{ '/ko/wiki/kubernetes-ephemeral-container-evidence/' | relative_url }})에서 다룹니다.
+
+[ConfigMap·Secret 갱신 조사]({{ '/ko/wiki/kubernetes-config-projection-evidence/' | relative_url }})에서 API 쓰기 성공 뒤 각 복제본이 실제로 읽은 설정을 확인하세요.

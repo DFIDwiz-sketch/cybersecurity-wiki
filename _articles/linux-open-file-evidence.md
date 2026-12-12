@@ -118,3 +118,5 @@ Use [Linux mount namespace evidence]({{ '/wiki/linux-mount-view-evidence/' | rel
 ## Follow collector continuity across rotation
 
 [Investigate missing and duplicate log events]({{ '/wiki/linux-log-rotation-collection-evidence/' | relative_url }}) by comparing rename-and-reopen, copytruncate, reader checkpoints and destination records.
+
+[Investigate Kubernetes configuration projection]({{ '/wiki/kubernetes-config-projection-evidence/' | relative_url }}) when a fresh pathname read and a long-running process report different configuration.
