@@ -107,3 +107,7 @@ Reviewed 2026-11-22. PSA is stable since Kubernetes v1.25. Behavior was checked 
 [Previous · Kubernetes audit evidence]({{ '/wiki/kubernetes-audit-evidence/' | relative_url }}) · [Next · Kubernetes NetworkPolicy evidence]({{ '/wiki/kubernetes-network-policy-evidence/' | relative_url }})
 
 [Distinguish admission webhook denials, transport failures, and fail-open evidence]({{ '/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+## Continue learning
+
+Follow an ephemeral container request from audit through Pod configuration and runtime status in [Kubernetes Ephemeral Container Evidence]({{ '/wiki/kubernetes-ephemeral-container-evidence/' | relative_url }}).

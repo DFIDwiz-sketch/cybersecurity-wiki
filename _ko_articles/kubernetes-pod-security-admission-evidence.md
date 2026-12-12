@@ -107,3 +107,7 @@ partial_event: outcome_unobserved
 [이전 학습 · Kubernetes 감사 증거]({{ '/ko/wiki/kubernetes-audit-evidence/' | relative_url }}) · [다음 학습 · Kubernetes NetworkPolicy 증거]({{ '/ko/wiki/kubernetes-network-policy-evidence/' | relative_url }})
 
 [어드미션 웹훅의 정책 거부, 호출 오류, Fail-open 증거 구분하기]({{ '/ko/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+## 이어서 읽기
+
+임시 컨테이너 요청을 Pod 설정 및 실행 상태와 대조하는 방법은 [Kubernetes 임시 컨테이너 조사]({{ '/ko/wiki/kubernetes-ephemeral-container-evidence/' | relative_url }})에서 다룹니다.

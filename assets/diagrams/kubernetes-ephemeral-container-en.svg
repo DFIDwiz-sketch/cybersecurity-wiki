@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 400" width="344" height="400" role="img" xml:lang="en" aria-labelledby="title desc">
+  <title id="title">Ephemeral container evidence</title>
+  <desc id="desc">Four records help distinguish an API decision from a container's activity.</desc>
+  <rect width="344" height="400" rx="16" fill="#eff6ff"/>
+  <g stroke="#334e6b" stroke-width="2" fill="#fff">
+    <rect x="17" y="16" width="310" height="68" rx="9"/>
+    <rect x="17" y="116" width="310" height="68" rx="9"/>
+    <rect x="17" y="216" width="310" height="68" rx="9"/>
+    <rect x="17" y="316" width="310" height="68" rx="9"/>
+    <path d="M172 87v23m-5-6 5 6 5-6M172 187v23m-5-6 5 6 5-6M172 287v23m-5-6 5 6 5-6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#102a43" text-anchor="middle">
+    <text x="172" y="44" font-size="18" font-weight="700">API audit outcome</text>
+    <text x="172" y="66" font-size="14">Final status and dry-run flag</text>
+    <text x="172" y="144" font-size="18" font-weight="700">Pod configuration</text>
+    <text x="172" y="166" font-size="14">Pod UID and spec entry</text>
+    <text x="172" y="244" font-size="18" font-weight="700">Reported execution</text>
+    <text x="172" y="266" font-size="14">Same UID and container name</text>
+    <text x="172" y="344" font-size="18" font-weight="700">Observed activity</text>
+    <text x="172" y="366" font-size="14">Node and runtime telemetry</text>
+  </g>
+</svg>
