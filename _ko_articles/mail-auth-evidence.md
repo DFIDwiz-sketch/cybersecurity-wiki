@@ -196,3 +196,7 @@ python3 mail-auth.py
 ## 수신기는 DMARC 정책을 어떻게 찾을까요?
 
 DNS 트리 워크를 따라 적용할 정책을 찾고, 정책의 도메인과 완화 정렬의 조직 경계가 왜 다를 수 있는지 확인하세요. [DMARC 정책 찾기와 DNS 트리 워크]({{ '/ko/wiki/dmarc-policy-discovery-evidence/' | relative_url }})
+
+## DKIM 키 교체 이어서 조사하기
+
+[DKIM 선택자 교체]({{ '/ko/wiki/dkim-selector-rotation-evidence/' | relative_url }})

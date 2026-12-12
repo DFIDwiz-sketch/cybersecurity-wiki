@@ -118,3 +118,7 @@ for name, result in results:
 - 알고리즘과 키 크기 개정, 2018년 1월·9월. [RFC 8301](https://www.rfc-editor.org/rfc/rfc8301.html), [RFC 8463](https://www.rfc-editor.org/rfc/rfc8463.html)
 - 수신 인증 결과와 신뢰 경계, 2019년 5월. [RFC 8601](https://www.rfc-editor.org/rfc/rfc8601.html)
 - 2024년 2월부터 적용된 개인 Gmail 발신자 안내. [Google 발신자 가이드](https://support.google.com/mail/answer/81126?hl=en-GB)
+
+## 수신 서버가 사용한 공개키 확인하기
+
+[DKIM 선택자 교체]({{ '/ko/wiki/dkim-selector-rotation-evidence/' | relative_url }})

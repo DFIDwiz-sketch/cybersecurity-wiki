@@ -196,3 +196,7 @@ Practice canonicalization and the body comparison in [DKIM body hash evidence]({
 ## How a receiver finds the DMARC policy
 
 Follow the DNS Tree Walk to find an applicable policy and see why its domain can differ from the boundary used for relaxed alignment. [DMARC policy discovery and the DNS Tree Walk]({{ '/wiki/dmarc-policy-discovery-evidence/' | relative_url }})
+
+## Follow a DKIM key rollover
+
+[DKIM selector rotation]({{ '/wiki/dkim-selector-rotation-evidence/' | relative_url }})

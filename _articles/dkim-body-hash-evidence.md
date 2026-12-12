@@ -118,3 +118,7 @@ Reviewed December 3, 2026. Dates indicate the standards' publication or the star
 - Algorithm and key-size updates, January and September 2018. [RFC 8301](https://www.rfc-editor.org/rfc/rfc8301.html), [RFC 8463](https://www.rfc-editor.org/rfc/rfc8463.html)
 - Receiver authentication results and trust boundaries, May 2019. [RFC 8601](https://www.rfc-editor.org/rfc/rfc8601.html)
 - Personal Gmail sender guidelines effective from February 2024, reviewed as published. [Google sender guidance](https://support.google.com/mail/answer/81126?hl=en-GB)
+
+## Check which public key the receiver used
+
+[DKIM selector rotation]({{ '/wiki/dkim-selector-rotation-evidence/' | relative_url }})
