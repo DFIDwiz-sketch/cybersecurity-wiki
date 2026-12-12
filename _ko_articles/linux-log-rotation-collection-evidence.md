@@ -85,3 +85,7 @@ python3 rotation-continuity.py
 - Linux man-pages. 이름 변경 후에도 열린 디스크립터가 가리키는 객체와 잘라내기 전후 오프셋의 동작. [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html) · [truncate(2)](https://man7.org/linux/man-pages/man2/truncate.2.html)
 - Elastic Filebeat 문서, 파일 식별 방식과 9.0.0 이전 동작의 차이. [로그 회전 시 누락과 중복](https://www.elastic.co/docs/reference/beats/filebeat/file-log-rotation)
 - 검토일 기준 Fluent Bit Tail 문서. 파일 회전, 체크포인트와 대기열 정체. [Tail 입력](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail)
+
+## 저널 수집기 재시작 뒤 체크포인트 조사
+
+[Linux 저널 커서와 체크포인트]({{ '/ko/wiki/linux-journal-cursor-checkpoint-evidence/' | relative_url }})

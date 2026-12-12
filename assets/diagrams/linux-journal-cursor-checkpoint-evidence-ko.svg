@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 390" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">저널 체크포인트와 재시작</title>
+  <desc id="desc">항목을 읽고 목적지 적재를 확인한 뒤 커서를 저장합니다. 재시작하면 기준 항목을 확인합니다.</desc>
+  <rect width="420" height="390" rx="20" fill="#eef6ff"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="210" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#142946">저널 체크포인트와 재시작</text>
+    <g transform="translate(20 54)">
+      <rect width="380" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">1. 저널 항목 읽기</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">수집 범위와 커서 원문을 기록합니다.</text>
+    </g>
+    <path d="M210 122v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 137)">
+      <rect width="380" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">2. 목적지 적재 확인</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">이 항목이 영속 저장됐는지 확인합니다.</text>
+    </g>
+    <path d="M210 205v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 220)">
+      <rect width="380" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">3. 체크포인트 저장</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">연속으로 확인된 범위까지만 전진합니다.</text>
+    </g>
+    <path d="M210 288v13m-5-5 5 5 5-5" fill="none" stroke="#28639d" stroke-width="2"/>
+    <g transform="translate(20 303)">
+      <rect width="380" height="66" rx="10" fill="#fff" stroke="#527191" stroke-width="2"/>
+      <text x="14" y="26" font-size="19" font-weight="700" fill="#142946">4. 재시작 시 기준 항목 확인</text>
+      <text x="14" y="50" font-size="15" fill="#32475d">일치하면 다음부터 읽고, 없으면 조사합니다.</text>
+    </g>
+  </g>
+</svg>

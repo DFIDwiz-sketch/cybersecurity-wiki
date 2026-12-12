@@ -85,3 +85,7 @@ Reviewed 2026-12-04.
 - Linux man-pages contracts for open descriptors across rename and offsets on truncation. [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html) · [truncate(2)](https://man7.org/linux/man-pages/man2/truncate.2.html)
 - Elastic's Filebeat documentation, file identity and the historical distinction before version 9.0.0. [Lost or duplicate events during rotation](https://www.elastic.co/docs/reference/beats/filebeat/file-log-rotation)
 - Fluent Bit Tail documentation available on the review date, file rotation, checkpoints and backpressure. [Tail input](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail)
+
+## Investigate a journal checkpoint after restart
+
+[Linux journal cursor checkpoints]({{ '/wiki/linux-journal-cursor-checkpoint-evidence/' | relative_url }})
