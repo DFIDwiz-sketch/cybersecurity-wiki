@@ -93,3 +93,7 @@ python3 review-image.py
 - 이미지 가져오기 정책, 태그, 다중 아키텍처 이미지. [Kubernetes Images](https://kubernetes.io/docs/concepts/containers/images/)
 - Pod 명세·상태 필드와 승인된 런타임 점검. [Kubernetes Pod API](https://kubernetes.io/docs/reference/kubernetes-api/core/pod-v1/) · [Kubernetes crictl 가이드](https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/)
 - 객체 종류, 원본 바이트, 플랫폼과 콘텐츠 교환. [OCI 이미지 인덱스](https://github.com/opencontainers/image-spec/blob/v1.1.1/image-index.md) · [OCI 매니페스트](https://github.com/opencontainers/image-spec/blob/v1.1.1/manifest.md) · [OCI 디스크립터](https://github.com/opencontainers/image-spec/blob/v1.1.1/descriptor.md) · [OCI Distribution](https://github.com/opencontainers/distribution-spec/blob/v1.1.1/spec.md)
+
+## 이어서 읽기
+
+[OverlayFS와 OCI 레이어 조사]({{ '/ko/wiki/overlayfs-layer-evidence/' | relative_url }})에서 병합 경로에서 숨겨진 파일과 이전 레이어에 남은 바이트를 구분하는 방법을 살펴보세요.

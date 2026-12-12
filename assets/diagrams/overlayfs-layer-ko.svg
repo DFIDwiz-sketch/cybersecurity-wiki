@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 320" width="344" height="320" role="img" xml:lang="ko" aria-labelledby="title desc">
+  <title id="title">OverlayFS 레이어 증거</title>
+  <desc id="desc">이미지 아카이브 이력, 런타임 레이어, 대상 프로세스가 보는 경로는 각각 다른 증거를 남깁니다.</desc>
+  <rect width="344" height="320" rx="16" fill="#edf6f4"/>
+  <g fill="#fff" stroke="#275651" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="126" width="310" height="68" rx="8"/>
+    <rect x="17" y="236" width="310" height="68" rx="8"/>
+    <path d="M172 90v28m-6-7 6 7 6-7M172 200v28m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#163b37" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">OCI 이미지 아카이브</text>
+    <text x="172" y="67" font-size="14">레이어 순서와 이전 바이트</text>
+    <text x="172" y="155" font-size="18" font-weight="700">OverlayFS 마운트</text>
+    <text x="172" y="177" font-size="14">하위 레이어와 쓰기 가능한 상위</text>
+    <text x="172" y="265" font-size="18" font-weight="700">프로세스가 보는 경로</text>
+    <text x="172" y="287" font-size="14">병합 경로와 그 위의 마운트</text>
+  </g>
+</svg>

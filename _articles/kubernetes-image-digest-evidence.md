@@ -93,3 +93,7 @@ Reviewed December 7, 2026. Kubernetes behavior refers to the current upstream do
 - Pull policy, mutable tags and multi-architecture images. [Kubernetes Images](https://kubernetes.io/docs/concepts/containers/images/)
 - Pod spec and status, plus authorized runtime inspection guidance. [Kubernetes Pod API](https://kubernetes.io/docs/reference/kubernetes-api/core/pod-v1/) · [Kubernetes crictl guide](https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/)
 - Registry object kinds, exact bytes, platform matching and content exchange. [OCI image index](https://github.com/opencontainers/image-spec/blob/v1.1.1/image-index.md) · [OCI manifest](https://github.com/opencontainers/image-spec/blob/v1.1.1/manifest.md) · [OCI descriptor](https://github.com/opencontainers/image-spec/blob/v1.1.1/descriptor.md) · [OCI Distribution](https://github.com/opencontainers/distribution-spec/blob/v1.1.1/spec.md)
+
+## Continue learning
+
+[OverlayFS and OCI Layer Evidence]({{ '/wiki/overlayfs-layer-evidence/' | relative_url }}) explains how a hidden path can coexist with bytes retained in an earlier image layer.

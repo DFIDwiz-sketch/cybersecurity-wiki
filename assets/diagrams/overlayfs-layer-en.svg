@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 320" width="344" height="320" role="img" xml:lang="en" aria-labelledby="title desc">
+  <title id="title">Overlay filesystem evidence</title>
+  <desc id="desc">Image archive history, runtime layer state and the target process view answer different questions.</desc>
+  <rect width="344" height="320" rx="16" fill="#edf6f4"/>
+  <g fill="#fff" stroke="#275651" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="126" width="310" height="68" rx="8"/>
+    <rect x="17" y="236" width="310" height="68" rx="8"/>
+    <path d="M172 90v28m-6-7 6 7 6-7M172 200v28m-6-7 6 7 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#163b37" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">OCI image archives</text>
+    <text x="172" y="67" font-size="14">Ordered changesets and older bytes</text>
+    <text x="172" y="155" font-size="18" font-weight="700">OverlayFS mount</text>
+    <text x="172" y="177" font-size="14">Lower layers and writable upper</text>
+    <text x="172" y="265" font-size="18" font-weight="700">Process filesystem view</text>
+    <text x="172" y="287" font-size="14">Merged path and covering mounts</text>
+  </g>
+</svg>

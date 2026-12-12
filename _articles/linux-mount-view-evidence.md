@@ -121,3 +121,7 @@ Reviewed 2026-11-26. The procedure covers Linux procfs and Linux mount views, th
 - Descriptor mount identity. [proc_pid_fdinfo(5)](https://man7.org/linux/man-pages/man5/proc_pid_fdinfo.5.html)
 
 [Previous · Linux file permissions]({{ '/wiki/linux-file-permissions-evidence/' | relative_url }}) · [Next · Linux open file evidence]({{ '/wiki/linux-open-file-evidence/' | relative_url }})
+
+## Continue learning
+
+[OverlayFS and OCI Layer Evidence]({{ '/wiki/overlayfs-layer-evidence/' | relative_url }}) explains how a hidden path can coexist with bytes retained in an earlier image layer.

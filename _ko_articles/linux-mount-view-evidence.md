@@ -121,3 +121,7 @@ python3 linux-mount-view-lab.py
 - 파일 디스크립터의 마운트 식별값. [proc_pid_fdinfo(5)](https://man7.org/linux/man-pages/man5/proc_pid_fdinfo.5.html)
 
 [이전 · Linux 파일 권한 조사]({{ '/ko/wiki/linux-file-permissions-evidence/' | relative_url }}) · [다음 · Linux 열린 파일 조사]({{ '/ko/wiki/linux-open-file-evidence/' | relative_url }})
+
+## 이어서 읽기
+
+[OverlayFS와 OCI 레이어 조사]({{ '/ko/wiki/overlayfs-layer-evidence/' | relative_url }})에서 병합 경로에서 숨겨진 파일과 이전 레이어에 남은 바이트를 구분하는 방법을 살펴보세요.
