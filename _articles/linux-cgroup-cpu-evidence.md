@@ -86,3 +86,5 @@ Reviewed December 8, 2026. The cgroup and PSI semantics follow the current upstr
 ## Compare pressure over the incident interval
 
 Read CPU, memory and I/O stall totals over matched intervals, and keep missing samples separate from measured zeros. [Linux PSI interval evidence]({{ '/wiki/linux-psi-interval-evidence/' | relative_url }})
+
+[Follow Linux cgroup v2 I/O evidence]({{ '/wiki/linux-cgroup-io-evidence/' | relative_url }}) to compare per-device activity with time spent stalled on I/O.

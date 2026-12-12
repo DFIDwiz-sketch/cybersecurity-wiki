@@ -94,3 +94,5 @@ I/O some과 full 비율을 직접 계산하고, 값이 없거나 비교할 수 �
 - cgroup별 계측과 컨트롤러 파일, I/O 장치 식별자. [Linux 커널 cgroup v2 문서](https://docs.kernel.org/admin-guide/cgroup-v2.html)
 - PSI를 시작하거나 끄는 부팅 설정. [Linux 커널 명령줄 매개변수](https://docs.kernel.org/admin-guide/kernel-parameters.html)
 - 장치별 요청·대기열 통계와 Linux 5.0의 장치 작업 시간 계측 변경. [Linux 커널 I/O 통계 필드](https://docs.kernel.org/admin-guide/iostats.html)
+
+[Linux cgroup v2 I/O 증거]({{ '/ko/wiki/linux-cgroup-io-evidence/' | relative_url }})에서 장치별 활동량과 작업의 I/O 대기 시간을 대조합니다.

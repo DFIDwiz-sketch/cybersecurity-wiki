@@ -94,3 +94,5 @@ Reviewed 2026-12-09. These are maintained upstream Linux documents. The PSI page
 - Per-cgroup accounting, controller files and I/O device identifiers. [Linux kernel cgroup v2 documentation](https://docs.kernel.org/admin-guide/cgroup-v2.html)
 - Boot-time PSI tracking option. [Linux kernel command-line parameters](https://docs.kernel.org/admin-guide/kernel-parameters.html)
 - Per-device request and queue statistics, including change in busy-time accounting in Linux 5.0. [Linux kernel I/O statistics fields](https://docs.kernel.org/admin-guide/iostats.html)
+
+[Follow Linux cgroup v2 I/O evidence]({{ '/wiki/linux-cgroup-io-evidence/' | relative_url }}) to compare per-device activity with time spent stalled on I/O.

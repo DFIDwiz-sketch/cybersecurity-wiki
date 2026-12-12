@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="316" viewBox="0 0 344 316" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Linux cgroup I/O 증거</title>
+  <desc id="desc">같은 cgroup과 장치에서 얻은 두 스냅샷으로 I/O 활동량과 대기 시간을 비교하고 저장장치와 서비스 증거를 대조합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#405973"/>
+    </marker>
+  </defs>
+  <rect width="344" height="316" rx="13" fill="#f8fafc"/>
+  <g stroke="#88a5c8" fill="#e4effc">
+    <rect x="10" y="10" width="324" height="58" rx="9"/>
+    <rect x="10" y="125" width="154" height="60" rx="9"/>
+    <rect x="180" y="125" width="154" height="60" rx="9"/>
+    <rect x="10" y="238" width="324" height="66" rx="9" fill="#e7f3e9" stroke="#81ad91"/>
+  </g>
+  <g stroke="#405973" stroke-width="1.7" fill="none" marker-end="url(#arrow)">
+    <path d="M172 69v15H87v37"/>
+    <path d="M172 69v15h85v37"/>
+    <path d="M87 186v35h85v14"/>
+    <path d="M257 186v35h-85"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#142941">
+    <g font-size="15" font-weight="700">
+      <text x="172" y="36">같은 cgroup과 장치</text>
+      <text x="87" y="151">io.stat 증가분</text>
+      <text x="257" y="151">io.pressure 증가분</text>
+      <text x="172" y="264">추가 증거로 원인 확인</text>
+    </g>
+    <g font-size="13">
+      <text x="172" y="55">동일한 부팅·워크로드·장치 계층</text>
+      <text x="87" y="171">바이트와 작업 횟수</text>
+      <text x="257" y="171">대기 마이크로초</text>
+      <text x="172" y="208">같은 측정 구간</text>
+      <text x="172" y="286">I/O 정책 · 저장장치 지표 · 서비스 로그</text>
+    </g>
+  </g>
+</svg>
