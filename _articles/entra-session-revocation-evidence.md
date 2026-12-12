@@ -82,3 +82,7 @@ Reviewed 2026-11-27. The scope is Microsoft Graph v1.0 and the Microsoft Learn d
 - [Microsoft Entra · Revoke user access](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access) and [Continuous Access Evaluation](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation)
 - [Microsoft identity platform · Claims challenges](https://learn.microsoft.com/en-us/entra/identity-platform/claims-challenge)
 - [Microsoft Graph v1.0 · directoryAudit](https://learn.microsoft.com/en-us/graph/api/resources/directoryaudit?view=graph-rest-1.0) and [Entra sign-in log activity details](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details)
+
+## Continue learning
+
+[SCIM Deprovisioning Evidence]({{ '/wiki/scim-deprovisioning-evidence/' | relative_url }}) connects SaaS account changes to separately observed decisions for existing sessions.

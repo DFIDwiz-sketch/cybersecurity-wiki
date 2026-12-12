@@ -100,3 +100,7 @@ Reviewed 2026-11-22. The OASIS standard and approved errata describe the protoco
 - Scope of Entra sign-in logs. [Microsoft Learn · Sign-in logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins)
 
 [Related · OAuth and OpenID Connect evidence]({{ '/wiki/oauth-oidc-evidence/' | relative_url }}) · [Next · Microsoft Entra sign-in evidence]({{ '/wiki/entra-signin-evidence/' | relative_url }})
+
+## Continue learning
+
+[SCIM Deprovisioning Evidence]({{ '/wiki/scim-deprovisioning-evidence/' | relative_url }}) connects SaaS account changes to separately observed decisions for existing sessions.

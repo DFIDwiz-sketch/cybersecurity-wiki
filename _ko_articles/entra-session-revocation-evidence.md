@@ -82,3 +82,7 @@ python3 entra-session-revocation-evidence.py
 - [Microsoft Entra · 사용자 액세스 취소](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access), [연속 액세스 평가](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation)
 - [Microsoft ID 플랫폼 · 클레임 챌린지](https://learn.microsoft.com/en-us/entra/identity-platform/claims-challenge)
 - [Microsoft Graph v1.0 · directoryAudit](https://learn.microsoft.com/en-us/graph/api/resources/directoryaudit?view=graph-rest-1.0), [Entra 로그인 로그 세부 정보](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details)
+
+## 이어서 읽기
+
+[SCIM 프로비저닝 해제 조사]({{ '/ko/wiki/scim-deprovisioning-evidence/' | relative_url }})에서 SaaS 계정의 비활성화와 기존 세션의 접근 거부를 각각 확인하는 방법을 살펴보세요.

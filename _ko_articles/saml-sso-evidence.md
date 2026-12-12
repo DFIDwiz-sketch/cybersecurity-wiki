@@ -100,3 +100,7 @@ wrong_request: acs_unobserved
 - Entra 로그인 기록의 범위. [Microsoft Learn · 로그인 로그](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins)
 
 [관련 글 · OAuth와 OpenID Connect]({{ '/ko/wiki/oauth-oidc-evidence/' | relative_url }}) · [다음 학습 · Microsoft Entra 로그인 조사]({{ '/ko/wiki/entra-signin-evidence/' | relative_url }})
+
+## 이어서 읽기
+
+[SCIM 프로비저닝 해제 조사]({{ '/ko/wiki/scim-deprovisioning-evidence/' | relative_url }})에서 SaaS 계정의 비활성화와 기존 세션의 접근 거부를 각각 확인하는 방법을 살펴보세요.

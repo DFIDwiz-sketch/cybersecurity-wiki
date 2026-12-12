@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 406" width="344" height="406" role="img" xml:lang="en" aria-labelledby="title desc">
+  <title id="title">SCIM offboarding evidence</title>
+  <desc id="desc">A source assignment change is followed by the SCIM response and an account read. Verify the existing app session separately.</desc>
+  <rect width="344" height="406" rx="16" fill="#edf8f6"/>
+  <g fill="#fff" stroke="#275854" stroke-width="2">
+    <rect x="17" y="16" width="310" height="68" rx="8"/>
+    <rect x="17" y="118" width="310" height="68" rx="8"/>
+    <rect x="17" y="220" width="310" height="68" rx="8"/>
+    <rect x="17" y="322" width="310" height="68" rx="8"/>
+    <path d="M172 89v23m-5-6 5 6 5-6M172 191v23m-5-6 5 6 5-6M172 293v23m-5-6 5 6 5-6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#123632" text-anchor="middle">
+    <text x="172" y="45" font-size="18" font-weight="700">Source directory</text>
+    <text x="172" y="67" font-size="14">Assignment removed</text>
+    <text x="172" y="147" font-size="18" font-weight="700">SCIM write</text>
+    <text x="172" y="169" font-size="14">Target API response</text>
+    <text x="172" y="249" font-size="18" font-weight="700">Target account</text>
+    <text x="172" y="271" font-size="14">Same tenant, same ID, active=false</text>
+    <text x="172" y="351" font-size="18" font-weight="700">Application</text>
+    <text x="172" y="373" font-size="14">Existing session access decision</text>
+  </g>
+</svg>
