@@ -125,3 +125,5 @@ python3 kubernetes-probe-evidence.py
 ## 무엇이 종료됐는지 확인하기
 
 [Kubernetes 컨테이너 종료 조사]({{ '/ko/wiki/kubernetes-container-termination-evidence/' | relative_url }})에서 이어서 확인하세요. Pod UID와 컨테이너 ID를 기준으로 프로브가 일으킨 재시작, 다른 원인으로 인한 종료, Pod 교체를 구분합니다.
+
+[Kubernetes HPA와 확장 증거]({{ '/ko/wiki/kubernetes-hpa-scale-evidence/' | relative_url }})에서 추천 복제본 수, 규모 변경 쓰기, 실제 가용 용량의 근거를 구분합니다.

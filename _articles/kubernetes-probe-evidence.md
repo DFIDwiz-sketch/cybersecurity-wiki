@@ -125,3 +125,5 @@ To map that ready Pod to a numeric Service backend and check delivery, continue 
 ## Trace a container termination
 
 [Investigate Kubernetes container termination]({{ '/wiki/kubernetes-container-termination-evidence/' | relative_url }}). Use the Pod UID and container ID to distinguish a probe-triggered restart from another exit or a replacement Pod.
+
+[Kubernetes HPA scale evidence]({{ '/wiki/kubernetes-hpa-scale-evidence/' | relative_url }}) separates a replica recommendation, the scale write, and the evidence of available capacity.

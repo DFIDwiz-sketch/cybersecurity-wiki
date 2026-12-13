@@ -92,3 +92,5 @@ python3 kubernetes-quota-evidence.py
 - [감사 단계와 정책](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 
 [어드미션 웹훅의 정책 거부, 호출 오류, Fail-open 증거 구분하기]({{ '/ko/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+[Kubernetes HPA와 확장 증거]({{ '/ko/wiki/kubernetes-hpa-scale-evidence/' | relative_url }})에서 추천 복제본 수, 규모 변경 쓰기, 실제 가용 용량의 근거를 구분합니다.

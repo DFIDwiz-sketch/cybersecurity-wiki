@@ -163,3 +163,5 @@ UTC, 호출자, 컨텍스트, 대상과 결과를 기록하세요. 정책이 해
 ## 삭제된 소유자와 종속 객체의 UID 대조하기
 
 [Kubernetes 소유자 참조와 연쇄 삭제]({{ '/ko/wiki/kubernetes-owner-reference-evidence/' | relative_url }})에서 같은 이름의 교체, 포그라운드 대기, 백그라운드 정리, 고아화를 증거로 구분합니다.
+
+[Kubernetes HPA와 확장 증거]({{ '/ko/wiki/kubernetes-hpa-scale-evidence/' | relative_url }})에서 추천 복제본 수, 규모 변경 쓰기, 실제 가용 용량의 근거를 구분합니다.

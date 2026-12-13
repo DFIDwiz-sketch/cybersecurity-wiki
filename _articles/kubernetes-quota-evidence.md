@@ -92,3 +92,5 @@ Reviewed 2026-11-26. Policy definitions use the Kubernetes v1.36 documentation s
 - [Audit stages and policies](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 
 [Distinguish admission webhook denials, transport failures, and fail-open evidence]({{ '/wiki/kubernetes-admission-webhook-evidence/' | relative_url }})
+
+[Kubernetes HPA scale evidence]({{ '/wiki/kubernetes-hpa-scale-evidence/' | relative_url }}) separates a replica recommendation, the scale write, and the evidence of available capacity.

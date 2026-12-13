@@ -163,3 +163,5 @@ Follow an ephemeral container request from audit through Pod configuration and r
 ## Trace the deleted owner and its dependents by UID
 
 [Kubernetes owner references and cascading deletion]({{ '/wiki/kubernetes-owner-reference-evidence/' | relative_url }}) compares replacement, foreground waits, background cleanup and orphaning.
+
+[Kubernetes HPA scale evidence]({{ '/wiki/kubernetes-hpa-scale-evidence/' | relative_url }}) separates a replica recommendation, the scale write, and the evidence of available capacity.
