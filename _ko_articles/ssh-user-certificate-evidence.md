@@ -97,3 +97,7 @@ ssh-keygen -Q -f deployed-copy.krl sample-cert.pub
 ## 이어서 읽기
 
 [OpenSSH 에이전트 포워딩 조사]({{ '/ko/wiki/ssh-agent-forwarding-evidence/' | relative_url }})에서 중간 호스트의 소켓 기록과 목적지 인증 성공을 연결하는 방법을 살펴보세요.
+
+## 실제로 선택된 키 교환 확인하기
+
+[SSH 키 교환 협상 조사]({{ '/ko/wiki/ssh-kex-negotiation-evidence/' | relative_url }})

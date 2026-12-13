@@ -109,3 +109,7 @@ ssh-keygen -F new.lab.example.test -l -f ssh-lab-known-hosts.txt
 ## 호스트 CA와 인증서 검증하기
 
 [OpenSSH 호스트 인증서 조사]({{ '/ko/wiki/ssh-host-certificate-evidence/' | relative_url }})에서 서버 신원과 CA 범위, 유효기간, 사용자 권한을 구분합니다.
+
+## 실제로 선택된 키 교환 확인하기
+
+[SSH 키 교환 협상 조사]({{ '/ko/wiki/ssh-kex-negotiation-evidence/' | relative_url }})

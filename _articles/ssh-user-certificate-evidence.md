@@ -97,3 +97,7 @@ Reviewed 2026-11-22. The offline lab used Debian OpenSSH 10.0p2. Defaults, log d
 ## Continue learning
 
 [OpenSSH Agent Forwarding Evidence]({{ '/wiki/ssh-agent-forwarding-evidence/' | relative_url }}) explains how to connect intermediate-host socket evidence with authentication at the destination.
+
+## Verify which key exchange was negotiated
+
+[SSH key exchange negotiation evidence]({{ '/wiki/ssh-kex-negotiation-evidence/' | relative_url }})

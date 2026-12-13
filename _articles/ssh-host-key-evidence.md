@@ -109,3 +109,7 @@ Continue with [OpenSSH user certificate evidence]({{ '/wiki/ssh-user-certificate
 ## Verify a host CA and certificate
 
 [Investigate OpenSSH host certificates]({{ '/wiki/ssh-host-certificate-evidence/' | relative_url }}) to compare server identity, CA scope, certificate validity and user authorization.
+
+## Verify which key exchange was negotiated
+
+[SSH key exchange negotiation evidence]({{ '/wiki/ssh-kex-negotiation-evidence/' | relative_url }})
