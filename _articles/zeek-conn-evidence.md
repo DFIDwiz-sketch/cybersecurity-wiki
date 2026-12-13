@@ -127,3 +127,7 @@ Continue with [Zeek TLS certificate evidence]({{ '/wiki/zeek-tls-certificate-evi
 ## Read Zeek analyzer observations and policy notices
 
 Use capture and connection provenance to interpret unusual protocol observations and distinguish them from policy notices. [Zeek weird.log and notice.log evidence]({{ '/wiki/zeek-weird-notice-evidence/' | relative_url }})
+
+## Check for gaps in Zeek sensor coverage
+
+[Zeek capture loss and sensor statistics]({{ '/wiki/zeek-capture-loss-evidence/' | relative_url }}) shows how to align ACK gap estimates and capture counters by sensor, worker and time.

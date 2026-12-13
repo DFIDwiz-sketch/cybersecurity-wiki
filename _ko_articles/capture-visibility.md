@@ -115,3 +115,7 @@ Arkime에서 받은 파일이라면 [Arkime PCAP 내보내기 조사]({{ '/ko/wi
 ## 센서별 캡처 시각 비교하기
 
 [PCAPNG 타임스탬프와 패킷 순서]({{ '/ko/wiki/pcapng-timestamp-evidence/' | relative_url }})
+
+## Zeek 센서의 관측 공백 확인하기
+
+[Zeek 캡처 손실과 센서 통계]({{ '/ko/wiki/zeek-capture-loss-evidence/' | relative_url }})로 ACK 공백과 캡처 드롭을 같은 센서·워커의 시간 구간에서 대조할 수 있습니다.

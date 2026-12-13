@@ -127,3 +127,7 @@ python3 zeek-conn-review.py
 ## Zeek 분석기 관찰과 정책 알림 이어서 읽기
 
 캡처와 연결의 출처를 확인해 예상 밖 프로토콜 관찰과 정책 알림을 구분하세요. [Zeek weird.log와 notice.log의 근거]({{ '/ko/wiki/zeek-weird-notice-evidence/' | relative_url }})
+
+## Zeek 센서의 관측 공백 확인하기
+
+[Zeek 캡처 손실과 센서 통계]({{ '/ko/wiki/zeek-capture-loss-evidence/' | relative_url }})로 ACK 공백과 캡처 드롭을 같은 센서·워커의 시간 구간에서 대조할 수 있습니다.

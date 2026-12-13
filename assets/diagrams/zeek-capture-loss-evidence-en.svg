@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="378" viewBox="0 0 620 378" role="img" aria-labelledby="title desc">
+  <title id="title">Align Zeek measurement windows</title>
+  <desc id="desc">A 15-minute capture-loss window matches three 5-minute stats windows from the same sensor and worker. Another worker's report stays separate.</desc>
+  <rect x="1" y="1" width="618" height="376" rx="20" fill="#101c2e" stroke="#445970" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="42" fill="#f1f7ff" font-size="25" font-weight="700">Same vantage point · UTC</text>
+    <text x="32" y="114" fill="#e3f2ff" font-size="20" font-weight="650">Capture loss · 24 gaps in 1,200 ACKs</text>
+    <text x="32" y="198" fill="#def8ef" font-size="20" font-weight="650">Sensor statistics · reported drops per window</text>
+    <g stroke="#526783" stroke-dasharray="4 5">
+      <path d="M32 148v84M218 148v84M402 148v84M588 148v84"/>
+    </g>
+    <rect x="32" y="126" width="556" height="22" rx="6" fill="#69b8ed"/>
+    <rect x="32" y="210" width="182" height="49" rx="7" fill="#183e38" stroke="#6bd5b0"/>
+    <rect x="218" y="210" width="180" height="49" rx="7" fill="#285e4a" stroke="#8cebc3"/>
+    <rect x="402" y="210" width="186" height="49" rx="7" fill="#183e38" stroke="#6bd5b0"/>
+    <g fill="#e7f3ff" font-size="17" font-weight="600">
+      <text x="32" y="79">12:00</text><text x="218" y="79" text-anchor="middle">12:05</text>
+      <text x="402" y="79" text-anchor="middle">12:10</text><text x="588" y="79" text-anchor="end">12:15</text>
+    </g>
+    <g fill="#f2fff9" font-size="22" font-weight="700" text-anchor="middle">
+      <text x="123" y="242">0 drops</text><text x="308" y="242">37 drops</text><text x="495" y="242">0 drops</text>
+    </g>
+    <path d="M32 278h556" stroke="#536987"/>
+    <text x="32" y="314" fill="#ffe2b1" font-size="22" font-weight="650">Separate vantage point</text>
+    <text x="32" y="344" fill="#e4edf7" font-size="19">Keep another sensor or worker's stats separate</text>
+  </g>
+</svg>

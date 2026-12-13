@@ -115,3 +115,7 @@ Use capture and connection provenance to interpret unusual protocol observations
 ## Compare timestamps across capture points
 
 [PCAPNG timestamps and packet order]({{ '/wiki/pcapng-timestamp-evidence/' | relative_url }})
+
+## Check for gaps in Zeek sensor coverage
+
+[Zeek capture loss and sensor statistics]({{ '/wiki/zeek-capture-loss-evidence/' | relative_url }}) shows how to align ACK gap estimates and capture counters by sensor, worker and time.
