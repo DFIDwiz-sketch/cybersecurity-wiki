@@ -123,3 +123,7 @@ python3 dns-negative-cache-review.py dns-negative-cache-cases.json --check
 ## DNS 만료 응답 조사하기
 
 [DNS Serve Stale]({{ '/ko/wiki/dns-serve-stale-evidence/' | relative_url }})에서 일반 TTL 만료, 임시 만료 응답, 업스트림 복구를 시간순으로 확인합니다.
+
+## NSEC 구간으로 합성된 부정 응답 확인하기
+
+[DNSSEC 부재 증명과 캐시 합성]({{ '/ko/wiki/dnssec-nsec-synthesis-evidence/' | relative_url }})에서 질의 이름과 와일드카드의 부재, 유형 비트맵, 증명이 만료되는 시점을 따로 확인합니다.

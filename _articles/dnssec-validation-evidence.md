@@ -105,3 +105,7 @@ Reviewed 21 November 2026. The RFC dates describe the covered standards. Use the
 Compare the sending resolver’s DNSSEC result with the MX certificate association in [SMTP DANE and TLSA]({{ '/wiki/smtp-dane-evidence/' | relative_url }}).
 
 Continue with [DNS wildcard evidence]({{ '/wiki/dns-wildcard-evidence/' | relative_url }}) to distinguish synthesized answers from explicit records and read the RRSIG Labels field in signed answers.
+
+## Verify a negative answer synthesized from NSEC ranges
+
+[DNSSEC denial of existence and cache synthesis]({{ '/wiki/dnssec-nsec-synthesis-evidence/' | relative_url }}) shows how to check name and wildcard denials, type bitmaps and proof lifetimes.

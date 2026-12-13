@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="418" viewBox="0 0 640 418" role="img" aria-labelledby="title desc">
+  <title id="title">NSEC로 두 이름의 부재 확인</title>
+  <desc id="desc">첫 구간은 beta를, 두 번째 구간은 적용 가능한 와일드카드 이름을 포함합니다.</desc>
+  <rect x="1" y="1" width="638" height="416" rx="20" fill="#101c2e" stroke="#465d7b" stroke-width="2"/>
+  <rect x="25" y="25" width="590" height="139" rx="11" fill="#192f46"/>
+  <rect x="25" y="183" width="590" height="139" rx="11" fill="#203b35"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="47" y="64" font-size="24" font-weight="700" fill="#f0f7ff">질의 이름을 포함하는 구간</text>
+    <text x="47" y="222" font-size="24" font-weight="700" fill="#f0fff8">와일드카드 이름을 포함하는 구간</text>
+    <path d="M63 106h514" stroke="#83c9ff" stroke-width="4"/>
+    <path d="M63 264h514" stroke="#8ee1bb" stroke-width="4"/>
+    <g fill="#192f46" stroke="#83c9ff" stroke-width="3"><circle cx="63" cy="106" r="7"/><circle cx="577" cy="106" r="7"/></g>
+    <g fill="#203b35" stroke="#8ee1bb" stroke-width="3"><circle cx="63" cy="264" r="7"/><circle cx="577" cy="264" r="7"/></g>
+    <circle cx="320" cy="106" r="8" fill="#d6efff"/>
+    <circle cx="320" cy="264" r="8" fill="#d5ffeb"/>
+    <g fill="#f1f7ff" font-size="18" font-weight="650">
+      <text x="54" y="145">alpha</text><text x="320" y="145" text-anchor="middle">beta · 구간 내부</text><text x="586" y="145" text-anchor="end">omega</text>
+      <text x="54" y="303">lab.example.</text><text x="320" y="303" text-anchor="middle">* · 구간 내부</text><text x="586" y="303" text-anchor="end">alpha</text>
+    </g>
+    <text x="42" y="375" font-size="22" font-weight="700" fill="#ffe4b5">두 증명이 모두 유효할 때 NXDOMAIN 근거가 성립</text>
+  </g>
+</svg>

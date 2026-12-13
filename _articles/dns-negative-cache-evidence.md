@@ -123,3 +123,7 @@ Reviewed 2026-11-21. The standards have different publication dates and scopes. 
 ## Investigate expired DNS answers
 
 [DNS Serve Stale]({{ '/wiki/dns-serve-stale-evidence/' | relative_url }}) follows ordinary TTL expiry, temporary stale responses and upstream recovery.
+
+## Verify a negative answer synthesized from NSEC ranges
+
+[DNSSEC denial of existence and cache synthesis]({{ '/wiki/dnssec-nsec-synthesis-evidence/' | relative_url }}) shows how to check name and wildcard denials, type bitmaps and proof lifetimes.
