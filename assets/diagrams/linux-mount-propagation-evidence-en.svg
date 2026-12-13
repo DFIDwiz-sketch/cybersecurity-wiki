@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Linux mount propagation direction</title>
+  <desc id="desc">The two mounts in peer group 31 share child events in both directions. The shared-and-slave mount receives from 31 and shares with peer group 45.</desc>
+  <rect x="1" y="1" width="638" height="418" rx="21" fill="#101c2e" stroke="#475e78" stroke-width="2"/>
+  <rect x="28" y="28" width="584" height="141" rx="13" fill="#1a344c"/>
+  <rect x="50" y="85" width="201" height="61" rx="8" fill="#244361" stroke="#7bc5ff"/>
+  <rect x="389" y="85" width="201" height="61" rx="8" fill="#244361" stroke="#7bc5ff"/>
+  <path d="M268 115h104m-104 0 10-7m-10 7 10 7m94-7-10-7m10 7-10 7M150 146v92m0 0-8-10m8 10 8-10" fill="none" stroke="#b4e1ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="50" y="252" width="540" height="107" rx="11" fill="#173c35" stroke="#84d5b5"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="51" y="64" font-size="24" font-weight="700" fill="#edf7ff">Shared peer group 31</text>
+    <text x="150" y="122" text-anchor="middle" font-size="22" font-weight="650" fill="#f0f8ff">Host view</text>
+    <text x="490" y="122" text-anchor="middle" font-size="22" font-weight="650" fill="#f0f8ff">Other peer</text>
+    <text x="173" y="221" font-size="21" fill="#d0eaff">Receives from group 31</text>
+    <text x="72" y="289" font-size="23" font-weight="700" fill="#eefff6">Service-side mount</text>
+    <text x="72" y="320" font-size="21" fill="#ddf8ee">master:31 · shared:45</text>
+    <text x="72" y="345" font-size="17" fill="#ddf8ee">Shares with peers in group 45</text>
+    <text x="49" y="390" font-size="20" fill="#ffe5bd">The master link does not send back to group 31</text>
+  </g>
+</svg>

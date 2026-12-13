@@ -125,3 +125,7 @@ python3 linux-mount-view-lab.py
 ## 이어서 읽기
 
 [OverlayFS와 OCI 레이어 조사]({{ '/ko/wiki/overlayfs-layer-evidence/' | relative_url }})에서 병합 경로에서 숨겨진 파일과 이전 레이어에 남은 바이트를 구분하는 방법을 살펴보세요.
+
+## 두 마운트 뷰 사이의 전파 방향 확인하기
+
+[Linux 마운트 전파 증거]({{ '/ko/wiki/linux-mount-propagation-evidence/' | relative_url }})에서 공유 그룹과 수신 방향을 읽고 실제 변경의 시간과 주체를 대조합니다.

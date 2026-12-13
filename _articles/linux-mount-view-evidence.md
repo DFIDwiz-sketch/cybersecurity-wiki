@@ -125,3 +125,7 @@ Reviewed 2026-11-26. The procedure covers Linux procfs and Linux mount views, th
 ## Continue learning
 
 [OverlayFS and OCI Layer Evidence]({{ '/wiki/overlayfs-layer-evidence/' | relative_url }}) explains how a hidden path can coexist with bytes retained in an earlier image layer.
+
+## Check propagation direction between mount views
+
+[Linux mount propagation evidence]({{ '/wiki/linux-mount-propagation-evidence/' | relative_url }}) shows how to read peer groups, trace direction and corroborate a mount event separately.

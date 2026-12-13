@@ -120,3 +120,7 @@ python3 linux-open-file-lab.py
 [Linux 로그 회전 누락과 중복 조사]({{ '/ko/wiki/linux-log-rotation-collection-evidence/' | relative_url }})에서 파일 교체, copytruncate, 체크포인트와 적재 기록을 대조합니다.
 
 [쿠버네티스 설정 파일 투영 조사]({{ '/ko/wiki/kubernetes-config-projection-evidence/' | relative_url }})에서 새로 연 경로와 기존 프로세스가 읽은 설정이 다른 경우를 살펴보세요.
+
+## 두 마운트 뷰 사이의 전파 방향 확인하기
+
+[Linux 마운트 전파 증거]({{ '/ko/wiki/linux-mount-propagation-evidence/' | relative_url }})에서 공유 그룹과 수신 방향을 읽고 실제 변경의 시간과 주체를 대조합니다.

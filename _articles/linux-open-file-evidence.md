@@ -120,3 +120,7 @@ Use [Linux mount namespace evidence]({{ '/wiki/linux-mount-view-evidence/' | rel
 [Investigate missing and duplicate log events]({{ '/wiki/linux-log-rotation-collection-evidence/' | relative_url }}) by comparing rename-and-reopen, copytruncate, reader checkpoints and destination records.
 
 [Investigate Kubernetes configuration projection]({{ '/wiki/kubernetes-config-projection-evidence/' | relative_url }}) when a fresh pathname read and a long-running process report different configuration.
+
+## Check propagation direction between mount views
+
+[Linux mount propagation evidence]({{ '/wiki/linux-mount-propagation-evidence/' | relative_url }}) shows how to read peer groups, trace direction and corroborate a mount event separately.
