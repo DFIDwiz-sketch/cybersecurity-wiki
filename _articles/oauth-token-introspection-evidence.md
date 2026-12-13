@@ -95,3 +95,5 @@ Reviewed 2026-12-04. Exact wire semantics come from the protocol specifications.
 - [RFC 7009, section 2.2](https://www.rfc-editor.org/rfc/rfc7009.html#section-2.2) · August 2013, revocation response semantics and propagation.
 - [RFC 6750, section 3.1](https://www.rfc-editor.org/rfc/rfc6750.html#section-3.1) · October 2012, bearer-resource errors. Read with the updated security guidance in RFC 9700.
 - [RFC 9700, section 4.10](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10) · January 2025, current OAuth security BCP on audience restriction and sender constraint.
+
+[OAuth token exchange and current actor]({{ '/wiki/oauth-token-exchange-actor-evidence/' | relative_url }}) distinguishes the issued credential's subject, the delegation history, and the API's decision.

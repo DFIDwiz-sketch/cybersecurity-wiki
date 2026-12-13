@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">대리 API 호출의 증거 흐름</title>
+  <desc id="desc">인가 서버가 주체와 대리자 증거를 확인해 API용 토큰을 발급합니다. 정책은 최상위 클레임과 현재 대리자를 판단에 쓰고 이전 대리자는 이력으로 남깁니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 7 3 0 6Z" fill="#2e6571"/>
+    </marker>
+  </defs>
+  <rect width="640" height="420" rx="19" fill="#eff7f9"/>
+  <g fill="none" stroke="#2e6571" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M320 81V106"/>
+    <path d="M320 176V202"/>
+    <path d="M320 272V293H164V330"/>
+    <path d="M320 293H476V330"/>
+  </g>
+  <g stroke="#8fb3be" stroke-width="1.5">
+    <rect x="99" y="13" width="442" height="68" rx="11" fill="#fff"/>
+    <rect x="99" y="108" width="442" height="68" rx="11" fill="#fff"/>
+    <rect x="99" y="204" width="442" height="68" rx="11" fill="#fff"/>
+    <rect x="13" y="332" width="302" height="74" rx="11" fill="#d9efea"/>
+    <rect x="325" y="332" width="302" height="74" rx="11" fill="#e3edf3"/>
+  </g>
+  <g fill="#153d46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700">
+    <text x="320" y="41">교환 클라이언트</text>
+    <text x="320" y="136">인가 서버</text>
+    <text x="320" y="232">리소스 API</text>
+    <text x="164" y="361">인가 결정</text>
+    <text x="476" y="361">조사 이력</text>
+  </g>
+  <g fill="#244d58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20">
+    <text x="320" y="67">주체와 대리자 증거 제출</text>
+    <text x="320" y="162">입력 검증 · 대상과 권한 부여</text>
+    <text x="320" y="258">발급 토큰 검증</text>
+    <text x="164" y="389">최상위 클레임 + 현재 대리자</text>
+    <text x="476" y="389">이전 대리자만 기록</text>
+  </g>
+</svg>

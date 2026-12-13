@@ -95,3 +95,5 @@ python3 review-introspection.py introspection-cases.json
 - [RFC 7009, 2.2절](https://www.rfc-editor.org/rfc/rfc7009.html#section-2.2) · 2013년 8월, 취소 응답의 의미와 전파.
 - [RFC 6750, 3.1절](https://www.rfc-editor.org/rfc/rfc6750.html#section-3.1) · 2012년 10월, 베어러 토큰을 받는 리소스의 오류. RFC 9700의 보안 지침과 함께 읽으세요.
 - [RFC 9700, 4.10절](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10) · 2025년 1월, 대상 API 제한과 발신자 바인딩에 관한 OAuth 보안 모범 사례.
+
+[OAuth 토큰 교환과 현재 대리자]({{ '/ko/wiki/oauth-token-exchange-actor-evidence/' | relative_url }})에서 발급된 자격 증명의 주체, 위임 이력, API 인가 결정을 구분합니다.

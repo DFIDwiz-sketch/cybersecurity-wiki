@@ -139,3 +139,5 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 ## 로그인에 쓰인 발급자 확인하기
 
 [OIDC 검색과 발급자 연결]({{ '/ko/wiki/oidc-issuer-binding-evidence/' | relative_url }})에서 신뢰한 발급자를 메타데이터 조회부터 콜백과 ID 토큰 검증까지 추적합니다.
+
+[OAuth 토큰 교환과 현재 대리자]({{ '/ko/wiki/oauth-token-exchange-actor-evidence/' | relative_url }})에서 발급된 자격 증명의 주체, 위임 이력, API 인가 결정을 구분합니다.
