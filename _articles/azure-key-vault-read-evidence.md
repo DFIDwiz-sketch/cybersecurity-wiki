@@ -124,3 +124,7 @@ Reviewed 2026-11-26. REST behavior follows Microsoft Key Vault Secrets API versi
 ## Trace an Azure managed identity
 
 If the caller is a managed identity, trace its workload assignments and match the proper principal using [Azure managed identity evidence]({{ '/wiki/azure-managed-identity-evidence/' | relative_url }}).
+
+## Check Key Vault recovery and application access
+
+[Azure Key Vault recovery evidence]({{ '/wiki/azure-key-vault-recovery-evidence/' | relative_url }})

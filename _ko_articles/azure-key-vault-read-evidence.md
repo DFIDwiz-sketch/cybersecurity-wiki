@@ -124,3 +124,7 @@ python3 azure-key-vault-read-evidence.py
 ## Azure 관리 ID의 호출 근거 확인하기
 
 호출자가 관리 ID라면 [Azure 관리 ID 조사]({{ '/ko/wiki/azure-managed-identity-evidence/' | relative_url }})에서 워크로드 연결 이력과 올바른 주체 식별자를 대조하는 방법을 확인하세요.
+
+## Key Vault 복구와 서비스 접근 확인하기
+
+[Azure Key Vault 복구 조사]({{ '/ko/wiki/azure-key-vault-recovery-evidence/' | relative_url }})

@@ -118,3 +118,7 @@ JSON을 복사한 뒤 첫 사례의 대상 요청 ID만 바꾸세요. 워크로�
 - [Microsoft Learn · Entra 진단 로그 라우팅](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-diagnostic-settings)
 - [Azure Monitor · Azure 활동 로그](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log)
 - Azure CLI · [VM ID 조회](https://learn.microsoft.com/en-us/cli/azure/vm/identity#az-vm-identity-show), [사용자 할당 ID 조회](https://learn.microsoft.com/en-us/cli/azure/identity#az-identity-show).
+
+## Key Vault 복구와 서비스 접근 확인하기
+
+[Azure Key Vault 복구 조사]({{ '/ko/wiki/azure-key-vault-recovery-evidence/' | relative_url }})

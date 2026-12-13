@@ -118,3 +118,7 @@ Reviewed **2026-11-27**. Product behavior and CLI syntax follow the Microsoft Le
 - [Microsoft Learn · Entra diagnostic routing](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-diagnostic-settings)
 - [Azure Monitor · Activity Log](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log)
 - Azure CLI reference · [VM identity](https://learn.microsoft.com/en-us/cli/azure/vm/identity#az-vm-identity-show) and [user-assigned identity](https://learn.microsoft.com/en-us/cli/azure/identity#az-identity-show).
+
+## Check Key Vault recovery and application access
+
+[Azure Key Vault recovery evidence]({{ '/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
