@@ -88,3 +88,7 @@ Reviewed 2026-12-04. This chapter uses upstream `policy/v1` behavior, with Kuber
 - [Kubernetes Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) and [PDB configuration](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) · budget scope, selectors, rounding and unhealthy Pod policy.
 - [PDB v1 API reference](https://kubernetes.io/docs/reference/kubernetes-api/policy/pod-disruption-budget-v1/) and [v1.25 migration guide](https://kubernetes.io/docs/reference/using-api/deprecation-guide/#poddisruptionbudget-v125) · status field meanings and historical selector behavior.
 - [Eviction implementation, v1.36.0](https://github.com/kubernetes/kubernetes/blob/v1.36.0/pkg/registry/core/pod/storage/eviction.go#L413-L456), [audit implementation, v1.36.0](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/audit/request.go), and [Kubernetes auditing](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/) · evidence collection and version-specific response shape.
+
+## Identify what stopped
+
+[Investigate Kubernetes container termination]({{ '/wiki/kubernetes-container-termination-evidence/' | relative_url }}). Compare container termination with node-pressure eviction and check whether a new Pod UID appeared.

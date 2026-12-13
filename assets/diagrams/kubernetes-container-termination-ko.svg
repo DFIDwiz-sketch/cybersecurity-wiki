@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">종료 범위부터 확인합니다</title>
+  <desc id="desc">이전 Pod UID와 현재 Pod UID 비교. 같은 UID + 새 컨테이너 ID. 같은 Pod의 새 실행 인스턴스. 다른 Pod UID. 다른 Pod 객체. 관련 기록을 대조해 원인 확인. 런타임 · kubelet · 커널 · API 감사.</desc>
+  <rect width="620" height="320" rx="18" fill="#f4f8fd"/>
+  <g fill="none" stroke="#436181" stroke-width="2.5">
+    <path d="M310 80v15H165v21m145-21h145v21M165 184v20h145v19m145-39v20H310"/>
+    <path d="m159 110 6 6 6-6m278 0 6 6 6-6M304 217l6 6 6-6"/>
+  </g>
+  <rect x="105" y="26" width="410" height="54" rx="10" fill="#163457"/>
+  <rect x="30" y="116" width="270" height="68" rx="10" fill="#deefe9" stroke="#357967"/>
+  <rect x="320" y="116" width="270" height="68" rx="10" fill="#e5edfa" stroke="#436b9c"/>
+  <rect x="105" y="223" width="410" height="65" rx="10" fill="#163457"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17">
+    <text x="310" y="59" fill="#fff" font-weight="700">이전 Pod UID와 현재 Pod UID 비교</text>
+    <g fill="#163457">
+      <text x="165" y="143" font-weight="700">같은 UID + 새 컨테이너 ID</text>
+      <text x="165" y="168">같은 Pod의 새 실행 인스턴스</text>
+      <text x="455" y="143" font-weight="700">다른 Pod UID</text>
+      <text x="455" y="168">다른 Pod 객체</text>
+      <text x="310" y="309" font-size="13">식별자로 기록을 연결하고 시각과 출처로 원인을 뒷받침합니다.</text>
+    </g>
+    <text x="310" y="249" fill="#fff" font-weight="700">관련 기록을 대조해 원인 확인</text>
+    <text x="310" y="273" fill="#e8f2ff">런타임 · kubelet · 커널 · API 감사</text>
+  </g>
+</svg>

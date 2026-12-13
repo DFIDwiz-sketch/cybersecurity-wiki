@@ -121,3 +121,7 @@ If a rollout stalls, use [Kubernetes ResourceQuota]({{ '/wiki/kubernetes-quota-e
 ## Trace the Service backend
 
 To map that ready Pod to a numeric Service backend and check delivery, continue with [EndpointSlice evidence]({{ '/wiki/kubernetes-endpointslice-routing-evidence/' | relative_url }}).
+
+## Trace a container termination
+
+[Investigate Kubernetes container termination]({{ '/wiki/kubernetes-container-termination-evidence/' | relative_url }}). Use the Pod UID and container ID to distinguish a probe-triggered restart from another exit or a replacement Pod.

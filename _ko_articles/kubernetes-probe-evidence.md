@@ -121,3 +121,7 @@ python3 kubernetes-probe-evidence.py
 ## Service 백엔드 확인하기
 
 준비된 Pod가 어느 Service 백엔드 포트에 연결되는지 확인하려면 [EndpointSlice 증거]({{ '/ko/wiki/kubernetes-endpointslice-routing-evidence/' | relative_url }})로 이어서 학습하세요.
+
+## 무엇이 종료됐는지 확인하기
+
+[Kubernetes 컨테이너 종료 조사]({{ '/ko/wiki/kubernetes-container-termination-evidence/' | relative_url }})에서 이어서 확인하세요. Pod UID와 컨테이너 ID를 기준으로 프로브가 일으킨 재시작, 다른 원인으로 인한 종료, Pod 교체를 구분합니다.

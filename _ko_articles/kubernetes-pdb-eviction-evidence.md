@@ -88,3 +88,7 @@ python3 review-pdb-evictions.py pdb-eviction-cases.json
 - [Kubernetes 중단](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) 및 [PDB 설정](https://kubernetes.io/docs/tasks/run-application/configure-pdb/) · 적용 범위, 선택자, 백분율 올림과 비정상 Pod 정책.
 - [PDB v1 API 명세](https://kubernetes.io/docs/reference/kubernetes-api/policy/pod-disruption-budget-v1/) 및 [v1.25 마이그레이션 안내](https://kubernetes.io/docs/reference/using-api/deprecation-guide/#poddisruptionbudget-v125) · 상태 필드와 과거 선택자 동작.
 - [v1.36.0 퇴거 구현](https://github.com/kubernetes/kubernetes/blob/v1.36.0/pkg/registry/core/pod/storage/eviction.go#L413-L456), [v1.36.0 감사 구현](https://github.com/kubernetes/kubernetes/blob/v1.36.0/staging/src/k8s.io/apiserver/pkg/audit/request.go), [Kubernetes 감사](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/) · 응답 필드와 수집 조건.
+
+## 무엇이 종료됐는지 확인하기
+
+[Kubernetes 컨테이너 종료 조사]({{ '/ko/wiki/kubernetes-container-termination-evidence/' | relative_url }})에서 이어서 확인하세요. 컨테이너 종료와 노드 자원 압박에 따른 퇴거를 구분하고 새 Pod UID가 생겼는지 확인합니다.

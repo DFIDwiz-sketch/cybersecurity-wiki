@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Identify the scope of the termination</title>
+  <desc id="desc">Compare the earlier and current Pod UIDs. Same UID + new container ID. New instance in the same Pod. Different Pod UID. Different Pod object. Correlate records to establish the cause. Runtime · kubelet · kernel · API audit.</desc>
+  <rect width="620" height="320" rx="18" fill="#f4f8fd"/>
+  <g fill="none" stroke="#436181" stroke-width="2.5">
+    <path d="M310 80v15H165v21m145-21h145v21M165 184v20h145v19m145-39v20H310"/>
+    <path d="m159 110 6 6 6-6m278 0 6 6 6-6M304 217l6 6 6-6"/>
+  </g>
+  <rect x="105" y="26" width="410" height="54" rx="10" fill="#163457"/>
+  <rect x="30" y="116" width="270" height="68" rx="10" fill="#deefe9" stroke="#357967"/>
+  <rect x="320" y="116" width="270" height="68" rx="10" fill="#e5edfa" stroke="#436b9c"/>
+  <rect x="105" y="223" width="410" height="65" rx="10" fill="#163457"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17">
+    <text x="310" y="59" fill="#fff" font-weight="700">Compare the earlier and current Pod UIDs</text>
+    <g fill="#163457">
+      <text x="165" y="143" font-weight="700">Same UID + new container ID</text>
+      <text x="165" y="168">New instance in the same Pod</text>
+      <text x="455" y="143" font-weight="700">Different Pod UID</text>
+      <text x="455" y="168">Different Pod object</text>
+      <text x="310" y="309" font-size="13">Identity links records to the right object. Timing and source support the cause.</text>
+    </g>
+    <text x="310" y="249" fill="#fff" font-weight="700">Correlate records to establish the cause</text>
+    <text x="310" y="273" fill="#e8f2ff">Runtime · kubelet · kernel · API audit</text>
+  </g>
+</svg>
