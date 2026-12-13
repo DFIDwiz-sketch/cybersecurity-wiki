@@ -108,3 +108,5 @@ Reviewed 2026-12-04 against the AWS CloudTrail documentation available on that d
 - Read-only configuration and delivery checks. [Managing trails with the AWS CLI](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-additional-cli-commands.html) · [GetTrailStatus](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_GetTrailStatus.html) · [Log file examples](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-examples.html)
 
 [Trace which writer committed an S3 conditional update]({{ '/wiki/s3-conditional-write-evidence/' | relative_url }})
+
+[Reconcile late and corrected CloudTrail records]({{ '/wiki/cloudtrail-addendum-evidence/' | relative_url }}) to update an investigation timeline from raw records and delivery timestamps.

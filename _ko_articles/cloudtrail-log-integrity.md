@@ -118,3 +118,5 @@ aws cloudtrail validate-logs \
 [CloudTrail에서 S3 Object Lock 이벤트 홀드 해제 추적하기]({{ '/ko/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
 
 [KMS grant 증거의 수집 범위]({{ '/ko/wiki/aws-kms-grant-lifecycle-evidence/' | relative_url }})에서 쓰기 전용 트레일에 권한 생성은 남고 키 사용이 빠질 수 있는 경우를 확인하세요.
+
+[늦게 도착한 CloudTrail 이벤트와 정정된 필드 대조]({{ '/ko/wiki/cloudtrail-addendum-evidence/' | relative_url }})에서 원시 기록과 전달 시각으로 조사 타임라인을 갱신하는 방법을 확인하세요.

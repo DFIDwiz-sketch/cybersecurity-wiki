@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">CloudTrail 보완 기록 대조</title>
+  <desc id="desc">원시 증거를 보존한 뒤 정정은 원본과 대조하고, 지연과 장애는 수집 범위를 확인합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 7 3 0 6Z" fill="#36776f"/>
+    </marker>
+  </defs>
+  <rect width="640" height="400" rx="20" fill="#eef6f5"/>
+  <g fill="none" stroke="#36776f" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M320 106V125H166V144"/>
+    <path d="M320 106V125H474V144"/>
+    <path d="M166 253V275H320V299"/>
+    <path d="M474 253V275H320V299"/>
+  </g>
+  <g stroke="#83aca7" stroke-width="1.5">
+    <rect x="122" y="24" width="396" height="82" rx="12" fill="#fff"/>
+    <rect x="26" y="146" width="280" height="107" rx="12" fill="#fff"/>
+    <rect x="334" y="146" width="280" height="107" rx="12" fill="#fff"/>
+    <rect x="92" y="301" width="456" height="74" rx="12" fill="#d9eee9"/>
+  </g>
+  <g fill="#173f3b" font-family="system-ui, sans-serif" text-anchor="middle" font-size="22" font-weight="700">
+    <text x="320" y="57">원시 레코드 보존</text>
+    <text x="166" y="179">UPDATED_DATA</text>
+    <text x="474" y="179">전달 지연 또는 장애</text>
+    <text x="320" y="332">사고 타임라인 갱신</text>
+  </g>
+  <g fill="#234c47" font-family="system-ui, sans-serif" text-anchor="middle" font-size="22">
+    <text x="320" y="86">이벤트 · 파일 전달 · 적재 시각</text>
+    <text x="166" y="209">원본 이벤트 연결 확인</text>
+    <text x="166" y="238">정정된 필드 검토</text>
+    <text x="474" y="209">전달 상태와 수집 범위 확인</text>
+    <text x="474" y="238">독립 자료와 대조</text>
+    <text x="320" y="360">원본 위치와 이전 판단 보존</text>
+  </g>
+</svg>

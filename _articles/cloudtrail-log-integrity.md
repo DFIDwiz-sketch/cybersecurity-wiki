@@ -118,3 +118,5 @@ For a worked identity investigation after verifying coverage, see [AWS STS Sourc
 [Trace an S3 Object Lock event-hold release in CloudTrail]({{ '/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
 
 [Verify KMS grant evidence coverage]({{ '/wiki/aws-kms-grant-lifecycle-evidence/' | relative_url }}) to see why a write-only trail can capture grant creation and omit key use.
+
+[Reconcile late and corrected CloudTrail records]({{ '/wiki/cloudtrail-addendum-evidence/' | relative_url }}) to update an investigation timeline from raw records and delivery timestamps.

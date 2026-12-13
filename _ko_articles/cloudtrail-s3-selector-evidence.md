@@ -108,3 +108,5 @@ JSON 사본에서 선택기가 검사하는 접두사 끝의 슬래시를 빼고
 - 읽기 전용 설정 조회와 로그 전달 확인. [AWS CLI로 트레일 관리](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-additional-cli-commands.html) · [GetTrailStatus](https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_GetTrailStatus.html) · [로그 파일 예시](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-examples.html)
 
 [S3 조건부 쓰기에서 어느 갱신이 반영됐는지 확인하기]({{ '/ko/wiki/s3-conditional-write-evidence/' | relative_url }})
+
+[늦게 도착한 CloudTrail 이벤트와 정정된 필드 대조]({{ '/ko/wiki/cloudtrail-addendum-evidence/' | relative_url }})에서 원시 기록과 전달 시각으로 조사 타임라인을 갱신하는 방법을 확인하세요.
