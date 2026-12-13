@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="394" viewBox="0 0 640 394" role="img" aria-labelledby="title desc">
+  <title id="title">A detection job and a late-indexed event</title>
+  <desc id="desc">The event occurred within the search window and was indexed after the original job completed.</desc>
+  <rect x="1" y="1" width="638" height="392" rx="20" fill="#111c2c" stroke="#465d76" stroke-width="2"/>
+  <rect x="25" y="28" width="590" height="139" rx="12" fill="#1d344d"/>
+  <rect x="25" y="182" width="590" height="187" rx="12" fill="#203941"/>
+  <g font-family="system-ui, sans-serif" fill="#edf7ff">
+    <text x="46" y="64" font-size="23" font-weight="700">Event-time search window · UTC</text>
+    <path d="M51 109h531" stroke="#8ecfff" stroke-width="4"/>
+    <path d="M51 100v18" stroke="#8ecfff" stroke-width="3"/>
+    <circle cx="582" cy="109" r="7" fill="#1d344d" stroke="#8ecfff" stroke-width="3"/>
+    <circle cx="560" cy="109" r="6" fill="#fff0c8"/>
+    <text x="553" y="94" text-anchor="end" fill="#fff0c8" font-size="19" font-weight="650">10:04:50 event time</text>
+    <text x="47" y="145" font-size="18">10:00</text><text x="590" y="145" text-anchor="end" font-size="18">10:05</text>
+    <text x="46" y="221" font-size="23" font-weight="700">Job and indexing sequence · UTC</text>
+    <path d="M93 263h454" stroke="#a3ded0" stroke-width="3"/>
+    <g fill="#c7efe5"><circle cx="93" cy="263" r="6"/><circle cx="246" cy="263" r="6"/><circle cx="397" cy="263" r="6"/></g>
+    <circle cx="547" cy="263" r="7" fill="#ffd48e"/>
+    <g text-anchor="middle" fill="#e5fff8" font-size="18" font-weight="650">
+      <text x="93" y="251">Due</text><text x="246" y="251">Dispatched</text>
+      <text x="397" y="251">Completed</text><text x="547" y="251" fill="#ffe5b1">Indexed</text>
+      <text x="93" y="293">10:05:00</text><text x="246" y="293">10:05:40</text>
+      <text x="397" y="293">10:05:55</text><text x="547" y="293">10:06:15</text>
+    </g>
+    <text x="47" y="341" fill="#ffe5b1" font-size="20" font-weight="700">The event is indexed after the job ends</text>
+  </g>
+</svg>

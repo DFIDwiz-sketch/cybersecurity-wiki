@@ -77,3 +77,7 @@ JavaScript 런타임으로 파일을 실행해 확인했습니다. 이 실습은
 
 - [Splunk Enterprise 10.0 · 시간 수정자](https://help.splunk.com/en/splunk-enterprise/search/spl-search-reference/10.0/time-format-variables-and-modifiers/time-modifiers).
 - [Splunk Enterprise 10.0 · 타임스탬프 지정](https://help.splunk.com/en/splunk-enterprise/get-started/get-data-in/10.0/configure-timestamps/how-timestamp-assignment-works).
+
+## 예약 탐지의 실행 공백 추적하기
+
+[Splunk 예약 탐지 공백]({{ '/ko/wiki/splunk-scheduled-detection-gap-evidence/' | relative_url }})에서 예정 시각, 실제 검색 범위, 늦게 들어온 이벤트, 경보 전달을 각각 확인합니다.

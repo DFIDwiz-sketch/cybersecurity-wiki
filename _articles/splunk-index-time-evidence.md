@@ -77,3 +77,7 @@ Reviewed 2026-12-04. The SPL example follows the Splunk Enterprise 10.0 docs. Co
 
 - [Splunk Enterprise 10.0 · Time modifiers](https://help.splunk.com/en/splunk-enterprise/search/spl-search-reference/10.0/time-format-variables-and-modifiers/time-modifiers).
 - [Splunk Enterprise 10.0 · Timestamp assignment](https://help.splunk.com/en/splunk-enterprise/get-started/get-data-in/10.0/configure-timestamps/how-timestamp-assignment-works).
+
+## Trace a gap in scheduled detection
+
+[Splunk scheduled detection gaps]({{ '/wiki/splunk-scheduled-detection-gap-evidence/' | relative_url }}) connects the due time, effective search bounds, late arrival and delivery evidence.

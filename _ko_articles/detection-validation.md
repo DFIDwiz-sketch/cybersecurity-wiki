@@ -125,3 +125,7 @@ python3 detection-validation.py
 [이벤트 수와 고유 계정 수 비교]({{ '/ko/wiki/sigma-correlation-count-evidence/' | relative_url }})에서 규칙을 변환해 평가하기 전에 그룹, 시간 경계, 중복과 필드 누락을 점검합니다.
 
 수집된 이벤트에서 필드만 빠지거나 비어 있는 경우에는 [Sigma 필드 존재 여부]({{ '/ko/wiki/sigma-field-presence-evidence/' | relative_url }})에서 원본과 색인 표현을 비교해 보세요.
+
+## 예약 탐지의 실행 공백 추적하기
+
+[Splunk 예약 탐지 공백]({{ '/ko/wiki/splunk-scheduled-detection-gap-evidence/' | relative_url }})에서 예정 시각, 실제 검색 범위, 늦게 들어온 이벤트, 경보 전달을 각각 확인합니다.
