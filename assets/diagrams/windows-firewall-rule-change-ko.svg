@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">방화벽 증거의 세 관점</title>
+  <desc id="desc">로컬 규칙 작업. 4946 · 4947 · 4948. 그룹 정책 처리. 4954는 갱신 때도 기록. 규칙 식별자와 정책 출처 대조. ActiveStore에서 현재 적용 정책 확인. 실제 트래픽은 별도로 확인. WFP 판단과 애플리케이션 결과.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M160 113v28h150v34m150-62v28H310m0 104v29"/>
+  </g>
+  <rect x="26" y="25" width="269" height="88" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <rect x="325" y="25" width="269" height="88" rx="10" fill="#fff0df" stroke="#a07031"/>
+  <rect x="92" y="175" width="436" height="70" rx="10" fill="#e4edfa" stroke="#436b9c"/>
+  <rect x="92" y="274" width="436" height="58" rx="10" fill="#173856"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="160" y="59" font-weight="700">로컬 규칙 작업</text>
+    <text x="160" y="86">4946 · 4947 · 4948</text>
+    <text x="460" y="59" font-weight="700">그룹 정책 처리</text>
+    <text x="460" y="86">4954는 갱신 때도 기록</text>
+    <text x="310" y="205" font-weight="700">규칙 식별자와 정책 출처 대조</text>
+    <text x="310" y="229">ActiveStore에서 현재 적용 정책 확인</text>
+    <text x="310" y="300" font-weight="700" fill="white">실제 트래픽은 별도로 확인</text>
+    <text x="310" y="321" fill="#e6f2ff">WFP 판단과 애플리케이션 결과</text>
+  </g>
+</svg>

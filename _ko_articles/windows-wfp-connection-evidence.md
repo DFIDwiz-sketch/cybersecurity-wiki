@@ -108,3 +108,7 @@ python3 windows-wfp-review.py windows-wfp-cases.xml
 
 이전 학습 · [Windows 보안 로그]({{ '/ko/wiki/windows-logs/' | relative_url }})  
 다음 학습 · [Sysmon 프로세스·네트워크 증거]({{ '/ko/wiki/sysmon-investigation/' | relative_url }}) · [방화벽과 NAT 증거]({{ '/ko/wiki/firewall-nat-evidence/' | relative_url }})
+
+## 방화벽 규칙 변경 추적하기
+
+[Windows 방화벽 규칙 변경 조사]({{ '/ko/wiki/windows-firewall-rule-change-evidence/' | relative_url }})에서 로컬 규칙 이벤트와 그룹 정책 처리를 구분하고 유효 방화벽 정책 및 트래픽 증거와 대조하는 방법을 확인하세요.

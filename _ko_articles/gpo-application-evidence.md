@@ -121,3 +121,7 @@ python3 gpo-evidence-review.py
 ## 그룹 정책 루프백 추적
 
 공용 PC에서 병합 또는 바꾸기를 쓴다면 [최종 사용자 설정의 출처 찾기]({{ '/ko/wiki/gpo-loopback-evidence/' | relative_url }})로 이어서 보세요.
+
+## 방화벽 규칙 변경 추적하기
+
+[Windows 방화벽 규칙 변경 조사]({{ '/ko/wiki/windows-firewall-rule-change-evidence/' | relative_url }})에서 로컬 규칙 이벤트와 그룹 정책 처리를 구분하고 유효 방화벽 정책 및 트래픽 증거와 대조하는 방법을 확인하세요.

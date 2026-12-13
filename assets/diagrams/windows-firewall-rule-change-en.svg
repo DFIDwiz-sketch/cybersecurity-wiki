@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Firewall evidence from three views</title>
+  <desc id="desc">Local rule operations. 4946 · 4947 · 4948. Group Policy processing. 4954 can appear on refresh. Compare rule identity and policy source. ActiveStore is the current effective view. Check observed traffic separately. WFP decision and application outcome.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M160 113v28h150v34m150-62v28H310m0 104v29"/>
+  </g>
+  <rect x="26" y="25" width="269" height="88" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <rect x="325" y="25" width="269" height="88" rx="10" fill="#fff0df" stroke="#a07031"/>
+  <rect x="92" y="175" width="436" height="70" rx="10" fill="#e4edfa" stroke="#436b9c"/>
+  <rect x="92" y="274" width="436" height="58" rx="10" fill="#173856"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="160" y="59" font-weight="700">Local rule operations</text>
+    <text x="160" y="86">4946 · 4947 · 4948</text>
+    <text x="460" y="59" font-weight="700">Group Policy processing</text>
+    <text x="460" y="86">4954 can appear on refresh</text>
+    <text x="310" y="205" font-weight="700">Compare rule identity and policy source</text>
+    <text x="310" y="229">ActiveStore is the current effective view</text>
+    <text x="310" y="300" font-weight="700" fill="white">Check observed traffic separately</text>
+    <text x="310" y="321" fill="#e6f2ff">WFP decision and application outcome</text>
+  </g>
+</svg>

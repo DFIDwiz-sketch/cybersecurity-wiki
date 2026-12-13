@@ -121,3 +121,7 @@ Use [Active Directory replication evidence]({{ '/wiki/ad-replication-change-evid
 ## Trace Group Policy loopback
 
 [Prove which user policy won]({{ '/wiki/gpo-loopback-evidence/' | relative_url }}) when a shared computer supplies the user's settings through Merge or Replace.
+
+## Trace a firewall rule change
+
+[Windows firewall rule changes]({{ '/wiki/windows-firewall-rule-change-evidence/' | relative_url }}) explains how to connect local rule events and Group Policy processing to effective firewall policy and traffic evidence.

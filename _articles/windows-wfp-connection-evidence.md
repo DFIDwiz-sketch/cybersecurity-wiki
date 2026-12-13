@@ -108,3 +108,7 @@ Reviewed **2026-11-25**. Microsoft’s Windows 10 audit examples (2021 documenta
 
 Previous · [Windows Security logs]({{ '/wiki/windows-logs/' | relative_url }})  
 Next · [Sysmon process and network evidence]({{ '/wiki/sysmon-investigation/' | relative_url }}) · [Firewall and NAT evidence]({{ '/wiki/firewall-nat-evidence/' | relative_url }})
+
+## Trace a firewall rule change
+
+[Windows firewall rule changes]({{ '/wiki/windows-firewall-rule-change-evidence/' | relative_url }}) explains how to connect local rule events and Group Policy processing to effective firewall policy and traffic evidence.

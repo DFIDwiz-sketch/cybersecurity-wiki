@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Events>
+  <!-- Synthetic teaching fixture. Not exported from a Windows endpoint. -->
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4948</EventID>
+      <Version>0</Version>
+      <EventRecordID>40</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:03:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000001}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4946</EventID>
+      <Version>0</Version>
+      <EventRecordID>12</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:00:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000001}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4946</EventID>
+      <Version>0</Version>
+      <EventRecordID>30</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:02:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000002}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4954</EventID>
+      <Version>0</Version>
+      <EventRecordID>8</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T09:59:00.0000000Z" />
+    </System>
+    <EventData />
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4947</EventID>
+      <Version>0</Version>
+      <EventRecordID>20</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:01:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000001}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4947</EventID>
+      <Version>0</Version>
+      <EventRecordID>10</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-b.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:01:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000001}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4954</EventID>
+      <Version>0</Version>
+      <EventRecordID>42</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:04:00.0000000Z" />
+    </System>
+    <EventData />
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Synthetic-Other-Provider" />
+      <EventID>4947</EventID>
+      <Version>0</Version>
+      <EventRecordID>50</EventRecordID>
+      <Channel>Application</Channel>
+      <Computer>lab-a.example</Computer>
+      <TimeCreated SystemTime="2026-12-13T10:05:00.0000000Z" />
+    </System>
+    <EventData>
+      <Data Name="RuleName">Telemetry collector</Data>
+      <Data Name="RuleId">{10101010-0000-4000-8000-000000000001}</Data>
+      <Data Name="ProfileChanged">Domain</Data>
+    </EventData>
+  </Event>
+</Events>
