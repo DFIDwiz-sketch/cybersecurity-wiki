@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">OIDC 로그인에 발급자 연결하기</title>
+  <desc id="desc">승인된 발급자로 시작. 메타데이터의 발급자 확인. 이번 로그인에 발급자 연결. 코드 교환 전 응답 iss 검사. ID 토큰과 발급자 검증. 불일치하면 해당 단계에서 중단.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M310 61v20m-5-5 5 5 5-5"/>
+    <path d="M310 121v20m-5-5 5 5 5-5"/>
+    <path d="M310 181v20m-5-5 5 5 5-5"/>
+    <path d="M310 241v20m-5-5 5 5 5-5"/>
+  </g>
+  <g font-family="sans-serif" font-size="18" text-anchor="middle" fill="#173856">
+    <rect x="79" y="21" width="462" height="40" rx="8" fill="#173856" stroke="#436b9c"/>
+    <text x="310" y="47" font-weight="700" fill="#ffffff">승인된 발급자로 시작</text>
+    <rect x="79" y="81" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="107" font-weight="700">메타데이터의 발급자 확인</text>
+    <rect x="79" y="141" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="167" font-weight="700">이번 로그인에 발급자 연결</text>
+    <rect x="79" y="201" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="227" font-weight="700">코드 교환 전 응답 iss 검사</text>
+    <rect x="79" y="261" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="287" font-weight="700">ID 토큰과 발급자 검증</text>
+    <text x="310" y="333" font-size="16" fill="#694313">불일치하면 해당 단계에서 중단</text>
+  </g>
+</svg>

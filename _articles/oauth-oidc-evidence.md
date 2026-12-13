@@ -135,3 +135,7 @@ Continue with [JWT key rotation evidence]({{ '/wiki/jwt-key-rotation-evidence/' 
 If token status and the API outcome differ, see the [OAuth token introspection investigation]({{ '/wiki/oauth-token-introspection-evidence/' | relative_url }}) for fresh responses, cache evidence and local policy.
 
 Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evidence/' | relative_url }}) to compare the token binding with the client certificate after a successful TLS handshake.
+
+## Verify which provider the login used
+
+[OIDC discovery and issuer binding]({{ '/wiki/oidc-issuer-binding-evidence/' | relative_url }}) follows the trusted issuer through metadata retrieval, the callback and ID token validation.

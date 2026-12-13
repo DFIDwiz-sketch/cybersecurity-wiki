@@ -135,3 +135,7 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 토큰 상태 조회와 API의 접근 결정이 엇갈렸다면 [OAuth 토큰 인트로스펙션 조사]({{ '/ko/wiki/oauth-token-introspection-evidence/' | relative_url }})에서 새 응답, 캐시, 로컬 정책을 대조해 보세요.
 
 [OAuth mTLS 토큰 바인딩]({{ '/ko/wiki/oauth-mtls-token-binding-evidence/' | relative_url }})에서 연결이 성립한 뒤에도 토큰과 최종 인증서의 지문을 대조해야 하는 이유를 확인하세요.
+
+## 로그인에 쓰인 발급자 확인하기
+
+[OIDC 검색과 발급자 연결]({{ '/ko/wiki/oidc-issuer-binding-evidence/' | relative_url }})에서 신뢰한 발급자를 메타데이터 조회부터 콜백과 ID 토큰 검증까지 추적합니다.

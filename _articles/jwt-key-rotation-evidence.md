@@ -97,3 +97,7 @@ Reviewed 2026-11-26. The guide covers asymmetric JWT signing, the RFC 9068 acces
 - Conditional HTTP responses and cached representations. [RFC 9111, June 2022](https://www.rfc-editor.org/rfc/rfc9111.html#section-4.3.4)
 
 [Previous · OAuth and OIDC evidence]({{ '/wiki/oauth-oidc-evidence/' | relative_url }}) · [Next · Entra sign-in evidence]({{ '/wiki/entra-signin-evidence/' | relative_url }}) · [Background · Public-key cryptography]({{ '/wiki/public-key-cryptography/' | relative_url }})
+
+## Verify which provider the login used
+
+[OIDC discovery and issuer binding]({{ '/wiki/oidc-issuer-binding-evidence/' | relative_url }}) follows the trusted issuer through metadata retrieval, the callback and ID token validation.

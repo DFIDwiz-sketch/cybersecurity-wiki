@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Bind an OIDC login to its issuer</title>
+  <desc id="desc">Start with an approved issuer. Load metadata and compare its issuer. Bind the issuer to this login. Check response iss before exchange. Verify the ID token and its issuer. Stop at any mismatch.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M310 61v20m-5-5 5 5 5-5"/>
+    <path d="M310 121v20m-5-5 5 5 5-5"/>
+    <path d="M310 181v20m-5-5 5 5 5-5"/>
+    <path d="M310 241v20m-5-5 5 5 5-5"/>
+  </g>
+  <g font-family="sans-serif" font-size="18" text-anchor="middle" fill="#173856">
+    <rect x="79" y="21" width="462" height="40" rx="8" fill="#173856" stroke="#436b9c"/>
+    <text x="310" y="47" font-weight="700" fill="#ffffff">Start with an approved issuer</text>
+    <rect x="79" y="81" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="107" font-weight="700">Load metadata and compare its issuer</text>
+    <rect x="79" y="141" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="167" font-weight="700">Bind the issuer to this login</text>
+    <rect x="79" y="201" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="227" font-weight="700">Check response iss before exchange</text>
+    <rect x="79" y="261" width="462" height="40" rx="8" fill="#e4edfa" stroke="#436b9c"/>
+    <text x="310" y="287" font-weight="700">Verify the ID token and its issuer</text>
+    <text x="310" y="333" font-size="16" fill="#694313">Stop at any mismatch</text>
+  </g>
+</svg>

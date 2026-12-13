@@ -97,3 +97,7 @@ python3 jwt-key-rotation-evidence.py
 - 조건부 HTTP 응답과 캐시 항목 갱신. [RFC 9111, 2022년 6월](https://www.rfc-editor.org/rfc/rfc9111.html#section-4.3.4)
 
 [이전 · OAuth와 OIDC 조사]({{ '/ko/wiki/oauth-oidc-evidence/' | relative_url }}) · [다음 · Entra 로그인 조사]({{ '/ko/wiki/entra-signin-evidence/' | relative_url }}) · [기초 · 공개키 암호화]({{ '/ko/wiki/public-key-cryptography/' | relative_url }})
+
+## 로그인에 쓰인 발급자 확인하기
+
+[OIDC 검색과 발급자 연결]({{ '/ko/wiki/oidc-issuer-binding-evidence/' | relative_url }})에서 신뢰한 발급자를 메타데이터 조회부터 콜백과 ID 토큰 검증까지 추적합니다.
