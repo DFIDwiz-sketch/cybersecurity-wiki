@@ -118,3 +118,7 @@ python3 s3-read-review.py
 ## 트레일의 읽기 수집 범위 확인
 
 읽기 기록이 보이지 않으면 [S3 데이터 이벤트 선택기 조사]({{ '/ko/wiki/cloudtrail-s3-selector-evidence/' | relative_url }})에서 당시 수집 범위, 원본 전달과 검색을 각각 확인하세요.
+
+## 특정 객체 버전의 바이트 검증하기
+
+[Amazon S3 객체 체크섬 조사]({{ '/ko/wiki/s3-object-checksum-evidence/' | relative_url }})에서 ETag와 전체·복합 체크섬을 구분하고 다운로드 바이트를 확인하는 방법을 다룹니다.

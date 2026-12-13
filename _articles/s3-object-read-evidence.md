@@ -118,3 +118,7 @@ AWS general purpose S3 and CloudTrail documentation reviewed on 20 November 2026
 ## Check whether the trail was collecting the read
 
 [Trace S3 data event selectors]({{ '/wiki/cloudtrail-s3-selector-evidence/' | relative_url }}) to check historical coverage, source delivery and search when a read record is missing.
+
+## Verify the exact object version
+
+[Amazon S3 object checksum evidence]({{ '/wiki/s3-object-checksum-evidence/' | relative_url }}) distinguishes ETags from full-object and composite checksums and explains how to verify downloaded bytes.

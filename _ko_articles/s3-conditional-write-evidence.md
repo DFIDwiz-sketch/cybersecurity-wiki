@@ -99,3 +99,7 @@ python3 compare-conditional-writes.py
 - 작업별 동작, 정책 조건, 멀티파트 최종 응답, ETag와 체크섬. [조건부 쓰기](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html) · [버킷 정책의 조건 강제](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes-enforce.html) · [멀티파트 완료](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CompleteMultipartUpload.html) · [ETag와 체크섬](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity-upload.html)
 - 수집 조건과 로그 필드. [CloudTrail S3 이벤트](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging-s3-info.html) · [CloudTrail 이벤트 형식](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) · [S3 액세스 로그 형식](https://docs.aws.amazon.com/AmazonS3/latest/userguide/LogFormat.html) · [액세스 로그 전달](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ServerLogs.html)
 - 메타데이터·버전 이력을 읽는 CLI 명령. [head-object](https://docs.aws.amazon.com/cli/latest/reference/s3api/head-object.html) · [list-object-versions](https://docs.aws.amazon.com/cli/latest/reference/s3api/list-object-versions.html)
+
+## 특정 객체 버전의 바이트 검증하기
+
+[Amazon S3 객체 체크섬 조사]({{ '/ko/wiki/s3-object-checksum-evidence/' | relative_url }})에서 ETag와 전체·복합 체크섬을 구분하고 다운로드 바이트를 확인하는 방법을 다룹니다.

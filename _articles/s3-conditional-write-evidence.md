@@ -99,3 +99,7 @@ Reviewed 2026-12-05. AWS product and CLI references describe the documentation a
 - Current operation behavior, policy conditions, multipart response, and checksum limits. [Conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html) · [Enforcement](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes-enforce.html) · [Multipart completion](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CompleteMultipartUpload.html) · [ETag and checksums](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity-upload.html)
 - Collection requirements and log fields. [S3 CloudTrail events](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging-s3-info.html) · [CloudTrail record format](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) · [S3 access log format](https://docs.aws.amazon.com/AmazonS3/latest/userguide/LogFormat.html) · [Access log delivery](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ServerLogs.html)
 - Read-only CLI operations for metadata and version history. [head-object](https://docs.aws.amazon.com/cli/latest/reference/s3api/head-object.html) · [list-object-versions](https://docs.aws.amazon.com/cli/latest/reference/s3api/list-object-versions.html)
+
+## Verify the exact object version
+
+[Amazon S3 object checksum evidence]({{ '/wiki/s3-object-checksum-evidence/' | relative_url }}) distinguishes ETags from full-object and composite checksums and explains how to verify downloaded bytes.

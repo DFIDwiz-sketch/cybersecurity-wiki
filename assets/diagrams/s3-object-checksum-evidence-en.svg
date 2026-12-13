@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Two scopes for SHA-256</title>
+  <desc id="desc">Start with the same object version. One path hashes all bytes once. The other hashes upload parts, concatenates the raw digests in order, then hashes again.</desc>
+  <rect width="620" height="354" rx="18" fill="#f4f8fd"/>
+  <path d="M310 76v20H163v22m147-22h147v22M163 258v22h147v20m147-42v22H310"
+        stroke="#41617c" stroke-width="2.5" fill="none"/>
+  <rect x="100" y="24" width="420" height="52" rx="10" fill="#173856"/>
+  <rect x="27" y="118" width="272" height="140" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <rect x="321" y="118" width="272" height="140" rx="10" fill="#e3edfc" stroke="#426b9b"/>
+  <rect x="100" y="300" width="420" height="38" rx="10" fill="#173856"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="310" y="56" fill="white" font-weight="700">Same object version</text>
+    <text x="163" y="145" font-weight="700">Full-byte SHA-256</text>
+    <text x="163" y="175" font-weight="400">All bytes in order</text>
+    <text x="163" y="205" font-weight="400">Hash the entire byte stream</text>
+    <text x="457" y="145" font-weight="700">Composite SHA-256</text>
+    <text x="457" y="175" font-weight="400">Hash original parts separately</text>
+    <text x="457" y="205" font-weight="400">Join raw digests in part order</text>
+    <text x="457" y="235" font-weight="400">Hash the joined digests</text>
+    <text x="310" y="325" fill="white">Encode the resulting digest as Base64</text>
+  </g>
+</svg>
