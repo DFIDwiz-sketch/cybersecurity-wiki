@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Name checks on one HTTPS hop</title>
+  <desc id="desc">SNI helps select the TLS configuration. The listener chooses a certificate. Client checks SAN against its reference. Name or path failure stops this exchange. HTTP endpoint evaluates request authority. Inspect the actual response on this hop.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M310 104v45m0 65v43"/>
+    <path d="m304 143 6 6 6-6m-12 108 6 6 6-6"/>
+  </g>
+  <rect x="70" y="39" width="480" height="65" rx="10" fill="#173856"/>
+  <rect x="70" y="149" width="480" height="65" rx="10" fill="#e4edfa" stroke="#436b9c"/>
+  <rect x="70" y="257" width="480" height="65" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="310" y="67" font-weight="700" fill="white">SNI helps select the TLS configuration</text>
+    <text x="310" y="91" fill="#e6f2ff">The listener chooses a certificate</text>
+    <text x="310" y="177" font-weight="700">Client checks SAN against its reference</text>
+    <text x="310" y="201">Name or path failure stops this exchange</text>
+    <text x="310" y="285" font-weight="700">HTTP endpoint evaluates request authority</text>
+    <text x="310" y="309">Inspect the actual response on this hop</text>
+  </g>
+</svg>

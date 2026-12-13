@@ -201,3 +201,7 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 - [RFC 3161 타임스탬프]({{ '/ko/wiki/rfc3161-timestamp-evidence/' | relative_url }})로 TSA 인증서의 용도와 토큰의 서명·시각·해시를 대조합니다.
 
 [TLS 1.3 인증서 압축]({{ '/ko/wiki/tls-certificate-compression-evidence/' | relative_url }})에서 압축 지원 표시와 실제 메시지, 인증서 검증 결과를 대조해 보세요.
+
+## 공유 TLS 종단 조사하기
+
+[TLS 가상 호스트 조사]({{ '/ko/wiki/tls-virtual-host-evidence/' | relative_url }})에서 SNI에 따른 인증서 선택, SAN 유형별 이름 대조와 HTTP 라우팅을 일곱 가지 실습으로 비교합니다.

@@ -153,3 +153,7 @@ python3 tls-handshake-evidence.py
 TLS 버전별 암호 스위트와 최신 TLS 1.3 명세는 [TLS 암호 스위트 조사]({{ '/ko/wiki/tls-cipher-suite-evidence/' | relative_url }})에서 이어서 볼 수 있습니다.
 
 [TLS 1.3 인증서 압축]({{ '/ko/wiki/tls-certificate-compression-evidence/' | relative_url }})에서 압축 지원 표시와 실제 메시지, 인증서 검증 결과를 대조해 보세요.
+
+## 공유 TLS 종단 조사하기
+
+[TLS 가상 호스트 조사]({{ '/ko/wiki/tls-virtual-host-evidence/' | relative_url }})에서 SNI에 따른 인증서 선택, SAN 유형별 이름 대조와 HTTP 라우팅을 일곱 가지 실습으로 비교합니다.
