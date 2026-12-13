@@ -93,3 +93,5 @@ python3 pcapng-timestamp-evidence.py
 - IETF PCAPNG 초안 개정 06, §§4.1–4.4. 섹션, 인터페이스 ID, 타임스탬프 해상도와 오프셋. [PCAPNG 포맷](https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-pcapng-06)
 - Wireshark 사용자 가이드의 캡처·표시 시각과 기존 PCAP 포맷 해상도. [타임스탬프](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTimestamps.html) · [시각 표시 형식](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkTimeFormatsSection.html)
 - Wireshark 명령과 필드 참고자료. [TShark 매뉴얼](https://www.wireshark.org/docs/man-pages/tshark.html) · [프레임 필드](https://www.wireshark.org/docs/dfref/f/frame.html)
+
+[TCP 타임스탬프 옵션]({{ '/ko/wiki/tcp-timestamp-option-evidence/' | relative_url }})에서 TCP 종단의 틱과 캡처 시각을 구별하고 지연 ACK를 읽는 방법을 확인하세요.

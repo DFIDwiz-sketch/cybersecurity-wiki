@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">TCP 타임스탬프의 방향</title>
+  <desc id="desc">SYN이 제안한 값을 SYN-ACK가 돌려줍니다. 두 데이터 세그먼트 뒤의 ACK는 앞선 세그먼트의 값을 돌려줄 수 있습니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 7 3 0 6Z" fill="#186a6e"/>
+    </marker>
+  </defs>
+  <rect width="640" height="400" rx="18" fill="#f2f9f8"/>
+  <rect x="114" y="45" width="412" height="129" rx="11" fill="#fff"/>
+  <rect x="114" y="184" width="412" height="163" rx="11" fill="#fff"/>
+  <rect x="40" y="356" width="560" height="35" rx="9" fill="#ddf2ed"/>
+  <g stroke="#547776" stroke-width="2" stroke-dasharray="5 4">
+    <path d="M114 37V346 M526 37V346"/>
+  </g>
+  <g fill="none" stroke="#186a6e" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M115 112H523"/>
+    <path d="M525 154H117"/>
+    <path d="M115 245H523"/>
+    <path d="M115 287H523"/>
+    <path d="M525 329H117"/>
+  </g>
+  <g fill="#113b3b" font-family="system-ui,sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="114" y="29">클라이언트 시계</text>
+    <text x="526" y="29">서버 시계</text>
+    <text x="320" y="72">연결 설정</text>
+    <text x="320" y="206">데이터 교환</text>
+  </g>
+  <g fill="#153b43" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">
+    <text x="320" y="102">SYN · TSval 1000</text>
+    <text x="320" y="144">SYN-ACK · TSecr 1000</text>
+    <text x="320" y="236">첫 데이터 · TSval 1008</text>
+    <text x="320" y="278">둘째 데이터 · TSval 1009</text>
+    <text x="320" y="320">ACK 1201 · TSecr 1008</text>
+    <text x="320" y="380">센서 시각: 첫 데이터 8 ms · ACK 39 ms</text>
+  </g>
+</svg>

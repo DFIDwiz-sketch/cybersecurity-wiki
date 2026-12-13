@@ -93,3 +93,5 @@ Reviewed December 13, 2026. The PCAPNG format reference is an IETF Internet-Draf
 - IETF PCAPNG draft revision 06, §§4.1–4.4. Sections, interface IDs, timestamp resolution and offset. [PCAPNG format](https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-pcapng-06)
 - Wireshark User's Guide, capture and display timing, including classic PCAP format resolution. [Time stamps](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTimestamps.html) · [Time display formats](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkTimeFormatsSection.html)
 - Wireshark's command and field references. [TShark manual](https://www.wireshark.org/docs/man-pages/tshark.html) · [Frame fields](https://www.wireshark.org/docs/dfref/f/frame.html)
+
+[TCP timestamp option evidence]({{ '/wiki/tcp-timestamp-option-evidence/' | relative_url }}) explains how to separate endpoint ticks from capture time and interpret a delayed ACK.

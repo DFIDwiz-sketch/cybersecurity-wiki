@@ -117,3 +117,5 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 [Read Happy Eyeballs evidence]({{ '/wiki/happy-eyeballs-connection-evidence/' | relative_url }}) to distinguish parallel address attempts from the connection that carried a request.
 
 [TCP keepalive evidence]({{ '/wiki/tcp-keepalive-evidence/' | relative_url }}) explains how to attribute a timeout to the socket, the application or an intermediary.
+
+[TCP timestamp option evidence]({{ '/wiki/tcp-timestamp-option-evidence/' | relative_url }}) explains how to separate endpoint ticks from capture time and interpret a delayed ACK.

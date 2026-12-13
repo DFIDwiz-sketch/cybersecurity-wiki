@@ -117,3 +117,5 @@ python3 tcp-evidence.py
 [Happy Eyeballs 증거 읽기]({{ '/ko/wiki/happy-eyeballs-connection-evidence/' | relative_url }})에서 여러 주소로 시도한 연결과 실제 요청을 처리한 연결을 구분합니다.
 
 타임아웃이 소켓, 앱, 중간 장비 중 어디에서 발생했는지는 [TCP keepalive 조사]({{ '/ko/wiki/tcp-keepalive-evidence/' | relative_url }})에서 이어서 확인할 수 있습니다.
+
+[TCP 타임스탬프 옵션]({{ '/ko/wiki/tcp-timestamp-option-evidence/' | relative_url }})에서 TCP 종단의 틱과 캡처 시각을 구별하고 지연 ACK를 읽는 방법을 확인하세요.
