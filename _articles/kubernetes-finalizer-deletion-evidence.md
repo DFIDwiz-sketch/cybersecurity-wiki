@@ -123,3 +123,7 @@ Reviewed December 2, 2026. These are the upstream Kubernetes documentation pages
 - Owner references, foreground and background propagation, and blocking dependents. [Garbage collection](https://kubernetes.io/docs/concepts/architecture/garbage-collection/)
 - Request stages, audit levels and collection requirements. [Kubernetes auditing](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 - Object UID and read-only JSONPath output. [Object names and IDs](https://kubernetes.io/docs/concepts/overview/working-with-objects/names/), [kubectl JSONPath support](https://kubernetes.io/docs/reference/kubectl/jsonpath/)
+
+## Trace the deleted owner and its dependents by UID
+
+[Kubernetes owner references and cascading deletion]({{ '/wiki/kubernetes-owner-reference-evidence/' | relative_url }}) compares replacement, foreground waits, background cleanup and orphaning.

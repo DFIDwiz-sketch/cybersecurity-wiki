@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="402" viewBox="0 0 640 402" role="img" aria-labelledby="title desc">
+  <title id="title">Follow Kubernetes owners by UID</title>
+  <desc id="desc">A Pod points to ReplicaSet r1. The ReplicaSet points to Deployment d1. A replacement named the same but with UID d2 is separate.</desc>
+  <rect x="1" y="1" width="638" height="400" rx="20" fill="#101c2e" stroke="#465e7c" stroke-width="2"/>
+  <rect x="31" y="24" width="578" height="55" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="31" y="131" width="578" height="55" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="31" y="238" width="578" height="55" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="31" y="323" width="578" height="57" rx="10" fill="#352b23" stroke="#e5b17c"/>
+  <path d="M55 79v42l-6-8m6 8 6-8M55 186v42l-6-8m6 8 6-8" fill="none" stroke="#bce3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" fill="#eef7ff">
+    <text x="53" y="58" font-size="24" font-weight="700">Pod · UID p1</text>
+    <text x="76" y="109" font-size="20">ownerReferences → r1</text>
+    <text x="53" y="165" font-size="24" font-weight="700">ReplicaSet · UID r1</text>
+    <text x="76" y="216" font-size="20">ownerReferences → d1</text>
+    <text x="53" y="273" font-size="24" font-weight="700">Original Deployment · UID d1</text>
+    <text x="53" y="348" font-size="21" font-weight="700" fill="#ffecd0">Same-name Deployment · UID d2</text>
+    <text x="53" y="370" font-size="17" fill="#ffecd0">Existing reference still points to d1</text>
+  </g>
+</svg>

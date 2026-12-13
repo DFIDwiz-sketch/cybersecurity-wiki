@@ -123,3 +123,7 @@ for case, result in results:
 - 소유자 참조와 전경·배경 삭제 전파 및 종속 객체. [가비지 컬렉션](https://kubernetes.io/docs/concepts/architecture/garbage-collection/)
 - 요청 단계, 감사 수준, 수집 요건. [Kubernetes 감사](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
 - 객체 UID와 읽기 전용 JSONPath 출력. [객체 이름과 ID](https://kubernetes.io/docs/concepts/overview/working-with-objects/names/), [kubectl JSONPath](https://kubernetes.io/docs/reference/kubectl/jsonpath/)
+
+## 삭제된 소유자와 종속 객체의 UID 대조하기
+
+[Kubernetes 소유자 참조와 연쇄 삭제]({{ '/ko/wiki/kubernetes-owner-reference-evidence/' | relative_url }})에서 같은 이름의 교체, 포그라운드 대기, 백그라운드 정리, 고아화를 증거로 구분합니다.

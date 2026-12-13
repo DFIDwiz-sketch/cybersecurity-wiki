@@ -159,3 +159,7 @@ For controller failover, use [Kubernetes Lease leader handoff evidence]({{ '/wik
 Follow an ephemeral container request from audit through Pod configuration and runtime status in [Kubernetes Ephemeral Container Evidence]({{ '/wiki/kubernetes-ephemeral-container-evidence/' | relative_url }}).
 
 [Follow projected ConfigMap and Secret updates]({{ '/wiki/kubernetes-config-projection-evidence/' | relative_url }}) after a successful API write to establish what each app replica actually uses.
+
+## Trace the deleted owner and its dependents by UID
+
+[Kubernetes owner references and cascading deletion]({{ '/wiki/kubernetes-owner-reference-evidence/' | relative_url }}) compares replacement, foreground waits, background cleanup and orphaning.
