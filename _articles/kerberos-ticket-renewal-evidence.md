@@ -119,3 +119,7 @@ Reviewed December 2, 2026. Protocol defaults and historical event examples shoul
 - Windows Event 4770 version 0 and its audit subcategory. The example schema documentation was updated September 2021. [Event 4770](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4770), [Audit Kerberos Service Ticket Operations](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-kerberos-service-ticket-operations)
 - Initial TGT auditing, including the updated 4768 schema on Windows Server 2016 and later after the January 2025 security update. [Event 4768](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4768)
 - Cache inspection across Windows Server 2016–2025 and Windows 10–11, and MIT Kerberos release documentation. [Windows klist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/klist), [MIT klist](https://web.mit.edu/kerberos/krb5-latest/doc/user/user_commands/klist.html), [MIT kinit renewal notes](https://web.mit.edu/kerberos/krb5-latest/doc/user/user_commands/kinit.html)
+
+## Follow Kerberos ticket fingerprints across DCs
+
+[Kerberos ticket hash evidence]({{ '/wiki/kerberos-ticket-hash-evidence/' | relative_url }}) shows how to link a 4768 response with a 4769 request and check service acceptance separately.

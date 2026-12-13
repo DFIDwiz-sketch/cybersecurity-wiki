@@ -414,3 +414,7 @@ AD queries need the **RSAT ActiveDirectory PowerShell module** and appropriate p
 **Next suggested guide:** **NTLM Authentication and Attacks**—NTLMv1/v2, NetNTLM, NTLM Relay, Pass-the-Hash, Responder and Kerberos comparisons.
 
 Compare ticket expiration and renewal deadlines with clock and KDC records in [Kerberos ticket renewal]({{ '/wiki/kerberos-ticket-renewal-evidence/' | relative_url }}).
+
+## Follow Kerberos ticket fingerprints across DCs
+
+[Kerberos ticket hash evidence]({{ '/wiki/kerberos-ticket-hash-evidence/' | relative_url }}) shows how to link a 4768 response with a 4769 request and check service acceptance separately.

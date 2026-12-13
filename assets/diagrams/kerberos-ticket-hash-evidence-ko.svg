@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Kerberos 티켓 지문 따라가기</title>
+  <desc id="desc">DC-A의 4768 응답 A와 DC-B의 4769 요청 A를 비교합니다. 4769 응답 B와 서비스 측 접근 결정은 별개입니다.</desc>
+  <rect x="1" y="1" width="638" height="418" rx="22" fill="#101c2e" stroke="#465e7c" stroke-width="2"/>
+  <rect x="28" y="23" width="584" height="88" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="28" y="177" width="584" height="108" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="28" y="326" width="584" height="71" rx="10" fill="#243329" stroke="#86caa2"/>
+  <path d="M55 111v50l-7-8m7 8 7-8M55 285v29l-7-8m7 8 7-8" fill="none" stroke="#bce3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" fill="#eef7ff">
+    <text x="51" y="59" font-weight="700" font-size="24">DC-A · 이벤트 4768</text>
+    <text x="51" y="91" font-size="21">TGT를 반환 · ResponseTicket = A</text>
+    <text x="82" y="147" fill="#c8e9ff" font-weight="650" font-size="21">같은 렐름에서 전체 지문 A 비교</text>
+    <text x="51" y="209" font-weight="700" font-size="24">DC-B · 이벤트 4769</text>
+    <text x="51" y="240" font-size="21">TGT 제시 · RequestTicketHash = A</text>
+    <text x="51" y="269" font-size="21">새 티켓 반환 · ResponseTicketHash = B</text>
+    <text x="51" y="355" font-weight="700" font-size="23">서비스 · 별도 기록</text>
+    <text x="51" y="381" font-size="20">인증 수락과 작업 허용 여부를 확인</text>
+  </g>
+</svg>

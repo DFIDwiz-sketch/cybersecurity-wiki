@@ -119,3 +119,7 @@ for name, result in results:
 - Windows 4770 버전 0 원본 필드와 감사 범주. 이벤트 예시 문서는 2021년 9월 갱신. [이벤트 4770](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4770), [Kerberos 서비스 티켓 작업 감사](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-kerberos-service-ticket-operations)
 - 최초 TGT 감사. Windows Server 2016 이상에서 2025년 1월 보안 업데이트를 적용한 환경의 개정 필드도 포함합니다. [이벤트 4768](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4768)
 - Windows Server 2016–2025·Windows 10–11의 캐시 조회와 MIT Kerberos 릴리스 문서. [Windows klist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/klist), [MIT klist](https://web.mit.edu/kerberos/krb5-latest/doc/user/user_commands/klist.html), [MIT kinit 갱신 설명](https://web.mit.edu/kerberos/krb5-latest/doc/user/user_commands/kinit.html)
+
+## Kerberos 티켓 해시로 발급 기록 연결하기
+
+[Windows 이벤트 4768과 4769의 티켓 해시]({{ '/ko/wiki/kerberos-ticket-hash-evidence/' | relative_url }})에서 KDC의 발급과 제시를 연결하고 서비스 측 기록과 구분하는 방법을 실습합니다.

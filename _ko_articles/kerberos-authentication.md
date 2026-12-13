@@ -398,3 +398,7 @@ PowerShell의 `Get-ADUser` 등에는 **RSAT ActiveDirectory 모듈**이 필요�
 **다음 주제:** NTLM 인증 완전 가이드 — NTLMv1/v2, NetNTLM, NTLM Relay, Pass-the-Hash, Responder와 Kerberos 차이.
 
 [Kerberos 티켓 갱신]({{ '/ko/wiki/kerberos-ticket-renewal-evidence/' | relative_url }})에서 티켓 만료와 갱신 한계를 시계 및 KDC 기록과 대조하는 방법을 살펴보세요.
+
+## Kerberos 티켓 해시로 발급 기록 연결하기
+
+[Windows 이벤트 4768과 4769의 티켓 해시]({{ '/ko/wiki/kerberos-ticket-hash-evidence/' | relative_url }})에서 KDC의 발급과 제시를 연결하고 서비스 측 기록과 구분하는 방법을 실습합니다.

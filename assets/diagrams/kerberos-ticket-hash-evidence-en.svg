@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Trace Kerberos ticket fingerprints</title>
+  <desc id="desc">Compare 4768 response A on DC-A and 4769 request A on DC-B. The 4769 response B and the service access decision are separate.</desc>
+  <rect x="1" y="1" width="638" height="418" rx="22" fill="#101c2e" stroke="#465e7c" stroke-width="2"/>
+  <rect x="28" y="23" width="584" height="88" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="28" y="177" width="584" height="108" rx="10" fill="#1b344f" stroke="#76bdf2"/>
+  <rect x="28" y="326" width="584" height="71" rx="10" fill="#243329" stroke="#86caa2"/>
+  <path d="M55 111v50l-7-8m7 8 7-8M55 285v29l-7-8m7 8 7-8" fill="none" stroke="#bce3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" fill="#eef7ff">
+    <text x="51" y="59" font-weight="700" font-size="24">DC-A · Event 4768</text>
+    <text x="51" y="91" font-size="21">TGT returned · ResponseTicket = A</text>
+    <text x="82" y="147" fill="#c8e9ff" font-weight="650" font-size="21">Compare full fingerprint A in the same realm</text>
+    <text x="51" y="209" font-weight="700" font-size="24">DC-B · Event 4769</text>
+    <text x="51" y="240" font-size="21">TGT presented · RequestTicketHash = A</text>
+    <text x="51" y="269" font-size="21">New ticket returned · ResponseTicketHash = B</text>
+    <text x="51" y="355" font-weight="700" font-size="23">Service · Separate audit</text>
+    <text x="51" y="381" font-size="20">Check authentication and the access decision</text>
+  </g>
+</svg>
