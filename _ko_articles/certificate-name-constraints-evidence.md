@@ -73,3 +73,5 @@ python3 name-constraints-lab.py
 - [RFC 5280 §4.2.1.10](https://www.rfc-editor.org/rfc/rfc5280.html#section-4.2.1.10) 및 [§6.1](https://www.rfc-editor.org/rfc/rfc5280.html#section-6.1) · 이름 유형, 허용·제외 하위 트리, 경로 검증.
 - [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525.html) · TLS 서비스 신원과 유형이 지정된 식별자.
 - [OpenSSL 3.5 X.509 확장 설정](https://docs.openssl.org/3.5/man5/x509v3_config/), [검증 옵션](https://docs.openssl.org/3.5/man1/openssl-verification-options/), [검증 오류](https://docs.openssl.org/3.5/man3/X509_STORE_CTX_get_error/) · 설정 구문과 구현에서 관측할 수 있는 증거.
+
+[X.509 경로 길이와 CA 키 교체]({{ '/ko/wiki/x509-path-length-evidence/' | relative_url }})에서 직접 발급, 하위 CA 위임, 같은 이름의 키 교체 경로를 비교합니다.

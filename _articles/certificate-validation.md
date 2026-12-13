@@ -205,3 +205,5 @@ Compare the compression offer, the actual certificate message and the verificati
 ## Trace a shared TLS endpoint
 
 [TLS virtual host evidence]({{ '/wiki/tls-virtual-host-evidence/' | relative_url }}) compares SNI selection, typed SAN matching and HTTP routing through seven executed controls.
+
+[X.509 path length and CA rollover]({{ '/wiki/x509-path-length-evidence/' | relative_url }}) compares direct issuance, subordinate CA delegation, and same-name key rollover.

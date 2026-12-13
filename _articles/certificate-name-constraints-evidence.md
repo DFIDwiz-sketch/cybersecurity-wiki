@@ -73,3 +73,5 @@ Reviewed 2026-12-04. The PKIX extension is described by the May 2008 profile and
 - [RFC 5280 §4.2.1.10](https://www.rfc-editor.org/rfc/rfc5280.html#section-4.2.1.10) and [§6.1](https://www.rfc-editor.org/rfc/rfc5280.html#section-6.1) · name forms, permitted and excluded subtrees and validation state.
 - [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525.html) · TLS service identity and the use of typed identifiers.
 - [OpenSSL 3.5 X.509 extension configuration](https://docs.openssl.org/3.5/man5/x509v3_config/), [verification options](https://docs.openssl.org/3.5/man1/openssl-verification-options/) and [validation errors](https://docs.openssl.org/3.5/man3/X509_STORE_CTX_get_error/) · syntax and implementation-visible evidence.
+
+[X.509 path length and CA rollover]({{ '/wiki/x509-path-length-evidence/' | relative_url }}) compares direct issuance, subordinate CA delegation, and same-name key rollover.
