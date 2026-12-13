@@ -90,3 +90,5 @@ Reviewed 2026-12-03. The 2002–2018 standards define roles and handshakes. Use 
 
 Next · [SMTP delivery from queue to mailbox]({{ '/wiki/smtp-delivery-evidence/' | relative_url }})  
 Related · [TLS handshake evidence]({{ '/wiki/tls-handshake-evidence/' | relative_url }})
+
+[SMTP PIPELINING and ordered replies]({{ '/wiki/smtp-pipelining-reply-evidence/' | relative_url }}) shows how to align grouped commands to logical replies and separate recipient decisions from final acceptance.

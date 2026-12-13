@@ -110,3 +110,5 @@ translation_url: /wiki/smtp-delivery-evidence/
 [DSN 원본에서 수신자별 배달 결과 확인하기]({{ '/ko/wiki/smtp-dsn-recipient-evidence/' | relative_url }})
 
 [MX 조회와 Null MX로 SMTP 경로 조사하기]({{ '/ko/wiki/smtp-mx-routing-evidence/' | relative_url }}).
+
+[SMTP PIPELINING과 응답 순서]({{ '/ko/wiki/smtp-pipelining-reply-evidence/' | relative_url }})에서 한 번에 보낸 명령을 논리적 응답과 차례대로 맞추고 수신자 단계와 최종 수락을 대조합니다.

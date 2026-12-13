@@ -110,3 +110,5 @@ Use [MTA-STS and TLS-RPT evidence]({{ '/wiki/smtp-mta-sts-evidence/' | relative_
 [Correlate per-recipient results in the original DSN]({{ '/wiki/smtp-dsn-recipient-evidence/' | relative_url }})
 
 [Investigate SMTP routing with MX and Null MX evidence]({{ '/wiki/smtp-mx-routing-evidence/' | relative_url }}).
+
+[SMTP PIPELINING and ordered replies]({{ '/wiki/smtp-pipelining-reply-evidence/' | relative_url }}) shows how to align grouped commands to logical replies and separate recipient decisions from final acceptance.

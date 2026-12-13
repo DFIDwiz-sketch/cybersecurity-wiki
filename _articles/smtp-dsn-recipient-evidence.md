@@ -98,3 +98,5 @@ Reviewed 2026-12-05. The RFC publication dates describe the standards. The regis
 - Python 3.12 standard library. [email.parser](https://docs.python.org/3.12/library/email.parser.html)
 
 [Investigate SMTP routing with MX and Null MX evidence]({{ '/wiki/smtp-mx-routing-evidence/' | relative_url }}).
+
+[SMTP PIPELINING and ordered replies]({{ '/wiki/smtp-pipelining-reply-evidence/' | relative_url }}) shows how to align grouped commands to logical replies and separate recipient decisions from final acceptance.

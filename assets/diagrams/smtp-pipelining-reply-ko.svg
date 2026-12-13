@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">SMTP 명령과 응답 대조</title>
+  <desc id="desc">MAIL과 두 RCPT, DATA의 응답을 순서대로 맞춥니다. 한 수신자만 수락됩니다. 본문 종료 뒤의 응답에서 이 구간의 메시지 수락을 확인합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 7 3 0 6Z" fill="#2b6772"/>
+    </marker>
+  </defs>
+  <rect width="640" height="420" rx="19" fill="#eff7f9"/>
+  <rect x="21" y="53" width="598" height="225" rx="12" fill="#fff" stroke="#8fb3be" stroke-width="1.5"/>
+  <path d="M37 107H603 M37 162H603 M37 217H603" stroke="#dce9ec" stroke-width="2"/>
+  <g fill="none" stroke="#2b6772" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M282 82H340 M282 137H340 M282 192H340 M282 247H340 M320 280V320"/>
+  </g>
+  <rect x="85" y="322" width="470" height="83" rx="12" fill="#d9efea" stroke="#8fb3be" stroke-width="1.5"/>
+  <g fill="#153d46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22">
+    <text x="173" y="35" font-weight="700">명령 순서</text>
+    <text x="463" y="35" font-weight="700">논리적 응답 순서</text>
+    <text x="164" y="90">MAIL FROM</text>
+    <text x="164" y="145">RCPT TO · Alex</text>
+    <text x="164" y="200">RCPT TO · Robin</text>
+    <text x="164" y="255">DATA</text>
+    <text x="465" y="90">250 · 발신자 수락</text>
+    <text x="465" y="145">250 · Alex 수락</text>
+    <text x="465" y="200" fill="#7c3529">550 · Robin 거부</text>
+    <text x="465" y="255">354 · 본문 전송 허가</text>
+    <text x="320" y="354" font-weight="700">DATA 종료</text>
+    <text x="320" y="384">250 · 이 전달 구간에서 수락</text>
+  </g>
+</svg>

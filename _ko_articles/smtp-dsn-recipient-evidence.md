@@ -98,3 +98,5 @@ python3 review-dsn.py training-dsn.eml --self-test
 - Python 3.12 표준 라이브러리. [email.parser](https://docs.python.org/3.12/library/email.parser.html)
 
 [MX 조회와 Null MX로 SMTP 경로 조사하기]({{ '/ko/wiki/smtp-mx-routing-evidence/' | relative_url }}).
+
+[SMTP PIPELINING과 응답 순서]({{ '/ko/wiki/smtp-pipelining-reply-evidence/' | relative_url }})에서 한 번에 보낸 명령을 논리적 응답과 차례대로 맞추고 수신자 단계와 최종 수락을 대조합니다.

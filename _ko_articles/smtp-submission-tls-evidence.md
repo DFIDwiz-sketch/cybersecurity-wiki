@@ -90,3 +90,5 @@ python3 smtp_submission_tls_lab.py
 
 다음 학습 · [SMTP 전송 큐에서 사서함까지 추적]({{ '/ko/wiki/smtp-delivery-evidence/' | relative_url }})  
 연결 학습 · [TLS 핸드셰이크 증거]({{ '/ko/wiki/tls-handshake-evidence/' | relative_url }})
+
+[SMTP PIPELINING과 응답 순서]({{ '/ko/wiki/smtp-pipelining-reply-evidence/' | relative_url }})에서 한 번에 보낸 명령을 논리적 응답과 차례대로 맞추고 수신자 단계와 최종 수락을 대조합니다.
