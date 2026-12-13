@@ -81,3 +81,5 @@ python3 splunk-scheduled-detection-gap-lab.py
 - 스케줄링 모드와 유예. [Splunk 10.6 예약 보고서 우선순위](https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/reporting-manual/10.6/report-management/configure-the-priority-of-scheduled-reports) · [Cisco 검색 헤드 클러스터의 예약 검색 건너뜀 조사](https://www.cisco.com/c/en/us/support/docs/observability/splunk-platform/splunk-enterprise/4/SPLK050332-troubleshooting-scheduled-skipped-searches-in-sear.html)
 - 스케줄러와 이벤트 시간 범위. [Splunk Enterprise 10.6 Scheduler Activity](https://help.splunk.com/en/splunk-enterprise/administer/monitor/10.6/monitoring-console-dashboard-reference/search-scheduler-activity) · [SPL 시간 수정자](https://help.splunk.com/en/splunk-enterprise/search/spl-search-reference/10.6/time-format-variables-and-modifiers/time-modifiers)
 - 트리거, 빈도 제한 및 후속 실행 설정. [Splunk 10.4 예약 경보](https://help.splunk.com/en/splunk-enterprise/alert-and-respond/alerting-manual/10.4/create-alerts/create-scheduled-alerts)
+
+[OTLP 로그 전달과 부분 수락]({{ '/ko/wiki/otlp-log-delivery-evidence/' | relative_url }})에서 인덱스에 도달하기 전의 수락·거부·전달 근거를 구분합니다.

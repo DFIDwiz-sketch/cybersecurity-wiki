@@ -81,3 +81,5 @@ JavaScript 런타임으로 파일을 실행해 확인했습니다. 이 실습은
 ## 예약 탐지의 실행 공백 추적하기
 
 [Splunk 예약 탐지 공백]({{ '/ko/wiki/splunk-scheduled-detection-gap-evidence/' | relative_url }})에서 예정 시각, 실제 검색 범위, 늦게 들어온 이벤트, 경보 전달을 각각 확인합니다.
+
+[OTLP 로그 전달과 부분 수락]({{ '/ko/wiki/otlp-log-delivery-evidence/' | relative_url }})에서 인덱스에 도달하기 전의 수락·거부·전달 근거를 구분합니다.

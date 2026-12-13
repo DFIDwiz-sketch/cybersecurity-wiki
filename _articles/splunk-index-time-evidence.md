@@ -81,3 +81,5 @@ Reviewed 2026-12-04. The SPL example follows the Splunk Enterprise 10.0 docs. Co
 ## Trace a gap in scheduled detection
 
 [Splunk scheduled detection gaps]({{ '/wiki/splunk-scheduled-detection-gap-evidence/' | relative_url }}) connects the due time, effective search bounds, late arrival and delivery evidence.
+
+[OTLP log delivery and partial success]({{ '/wiki/otlp-log-delivery-evidence/' | relative_url }}) separates receiver acceptance, rejection and forwarding before records reach the index.
