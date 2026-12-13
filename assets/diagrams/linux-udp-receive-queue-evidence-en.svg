@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">UDP receiver path</title>
+  <desc id="desc">Capture observes the datagram. Kernel tries to enqueue it. Space in queue. Process reads the datagram. Short read can set MSG_TRUNC. Queue full. Kernel discards the datagram. Socket drop count can rise.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M310 68v39m0 62v28H159v34m151-34h151v34"/>
+    <path d="m304 101 6 6 6-6m-163 124 6 6 6-6m290 0 6 6 6-6"/>
+  </g>
+  <rect x="92" y="22" width="436" height="46" rx="10" fill="#173856"/>
+  <rect x="92" y="107" width="436" height="62" rx="10" fill="#e4edfa" stroke="#436b9c"/>
+  <rect x="23" y="231" width="272" height="101" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <rect x="325" y="231" width="272" height="101" rx="10" fill="#fff0df" stroke="#a07031"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="310" y="51" font-weight="700" fill="white">Capture observes the datagram</text>
+    <text x="310" y="144" font-weight="700">Kernel tries to enqueue it</text>
+    <text x="159" y="258" font-weight="700">Space in queue</text>
+    <text x="159" y="283">Process reads the datagram</text>
+    <text x="159" y="310">Short read can set MSG_TRUNC</text>
+    <text x="461" y="258" font-weight="700">Queue full</text>
+    <text x="461" y="283">Kernel discards the datagram</text>
+    <text x="461" y="310">Socket drop count can rise</text>
+  </g>
+</svg>

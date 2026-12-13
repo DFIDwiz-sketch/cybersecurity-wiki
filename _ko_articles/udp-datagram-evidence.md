@@ -89,3 +89,7 @@ python3 udp-datagram-evidence.py
 [Traceroute와 ICMP 조사]({{ '/ko/wiki/icmp-hop-evidence/' | relative_url }})에서 IPv4·IPv6 캡처의 UDP 원본과 인용 패킷을 대조합니다.
 
 [패킷 체크섬 증거]({{ '/ko/wiki/packet-checksum-offload-evidence/' | relative_url }})에서 IPv4·IPv6의 체크섬 규칙과 송신 오프로딩의 영향을 비교해 보세요.
+
+## UDP 수신 큐에서 발생한 손실 조사하기
+
+[Linux UDP 수신 큐 조사]({{ '/ko/wiki/linux-udp-receive-queue-evidence/' | relative_url }})에서 드롭을 소켓에 연결하고 큐 초과와 애플리케이션 읽기 잘림을 구분하는 방법을 확인하세요.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">UDP 수신 경로</title>
+  <desc id="desc">캡처 지점에서 데이터그램 관측. 커널이 소켓 큐에 넣으려 함. 큐에 공간이 있음. 프로세스가 데이터그램을 읽음. 짧게 읽으면 MSG_TRUNC 가능. 큐가 가득 참. 커널이 데이터그램을 버림. 소켓 드롭 수 증가 가능.</desc>
+  <rect width="620" height="354" rx="18" fill="#f3f8fc"/>
+  <g fill="none" stroke="#416181" stroke-width="2.5">
+    <path d="M310 68v39m0 62v28H159v34m151-34h151v34"/>
+    <path d="m304 101 6 6 6-6m-163 124 6 6 6-6m290 0 6 6 6-6"/>
+  </g>
+  <rect x="92" y="22" width="436" height="46" rx="10" fill="#173856"/>
+  <rect x="92" y="107" width="436" height="62" rx="10" fill="#e4edfa" stroke="#436b9c"/>
+  <rect x="23" y="231" width="272" height="101" rx="10" fill="#dff2e9" stroke="#397663"/>
+  <rect x="325" y="231" width="272" height="101" rx="10" fill="#fff0df" stroke="#a07031"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="17" fill="#173856">
+    <text x="310" y="51" font-weight="700" fill="white">캡처 지점에서 데이터그램 관측</text>
+    <text x="310" y="144" font-weight="700">커널이 소켓 큐에 넣으려 함</text>
+    <text x="159" y="258" font-weight="700">큐에 공간이 있음</text>
+    <text x="159" y="283">프로세스가 데이터그램을 읽음</text>
+    <text x="159" y="310">짧게 읽으면 MSG_TRUNC 가능</text>
+    <text x="461" y="258" font-weight="700">큐가 가득 참</text>
+    <text x="461" y="283">커널이 데이터그램을 버림</text>
+    <text x="461" y="310">소켓 드롭 수 증가 가능</text>
+  </g>
+</svg>

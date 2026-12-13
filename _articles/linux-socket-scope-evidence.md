@@ -102,3 +102,7 @@ Reviewed 2026-11-22. The Linux man-pages and kernel documentation describe the i
 ## Identify the peer of a Unix socket
 
 [Linux Unix socket peer credentials]({{ '/wiki/linux-unix-peer-credentials-evidence/' | relative_url }}) explains what the kernel records at connection setup and how services apply operation-level authorization.
+
+## Investigate UDP receive-queue drops
+
+[Linux UDP receive-queue evidence]({{ '/wiki/linux-udp-receive-queue-evidence/' | relative_url }}) shows how to connect drops to a socket and distinguish queue overflow from application truncation.

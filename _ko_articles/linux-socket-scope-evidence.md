@@ -102,3 +102,7 @@ python3 linux-socket-scope-lab.py
 ## 유닉스 소켓의 통신 상대 확인하기
 
 [유닉스 소켓의 상대 프로세스와 SO_PEERCRED]({{ '/ko/wiki/linux-unix-peer-credentials-evidence/' | relative_url }})에서 연결 시점의 커널 정보로 상대를 확인하고 작업별 권한을 판정하는 방법을 살펴봅니다.
+
+## UDP 수신 큐에서 발생한 손실 조사하기
+
+[Linux UDP 수신 큐 조사]({{ '/ko/wiki/linux-udp-receive-queue-evidence/' | relative_url }})에서 드롭을 소켓에 연결하고 큐 초과와 애플리케이션 읽기 잘림을 구분하는 방법을 확인하세요.

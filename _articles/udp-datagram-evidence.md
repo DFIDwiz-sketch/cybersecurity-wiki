@@ -89,3 +89,7 @@ Reviewed November 23, 2026. RFC 768 defines the wire header (1980). RFC 8085 pro
 Continue with [Traceroute and ICMP evidence]({{ '/wiki/icmp-hop-evidence/' | relative_url }}) to compare original and quoted UDP packets in an IPv4 and IPv6 capture.
 
 Use [Packet checksum evidence]({{ '/wiki/packet-checksum-offload-evidence/' | relative_url }}) to compare IPv4 and IPv6 UDP checksums and account for sender-side offload.
+
+## Investigate UDP receive-queue drops
+
+[Linux UDP receive-queue evidence]({{ '/wiki/linux-udp-receive-queue-evidence/' | relative_url }}) shows how to connect drops to a socket and distinguish queue overflow from application truncation.
