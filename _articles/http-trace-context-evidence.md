@@ -97,3 +97,7 @@ Reviewed 2026-11-27. The header examples follow the W3C Level 1 Recommendation o
 - OpenTelemetry [HTTP spans and resend conventions](https://opentelemetry.io/docs/specs/semconv/http/http-spans/#http-request-retries-and-redirects).
 
 [Previous · Trace a reverse proxy response]({{ '/wiki/http-proxy-response-evidence/' | relative_url }}) · [Next · Build an incident timeline]({{ '/wiki/incident-timeline-evidence/' | relative_url }}) · [HTTP evidence fundamentals]({{ '/wiki/http-evidence/' | relative_url }})
+
+## Verify a Proxy-Status report
+
+[Read the Proxy-Status chain]({{ '/wiki/http-proxy-status-evidence/' | relative_url }})

@@ -97,3 +97,7 @@ python3 review_trace.py cases.json
 - OpenTelemetry [HTTP 스팬과 재전송 규약](https://opentelemetry.io/docs/specs/semconv/http/http-spans/#http-request-retries-and-redirects).
 
 [이전 · 역방향 프록시 응답 추적]({{ '/ko/wiki/http-proxy-response-evidence/' | relative_url }}) · [다음 · 사고 타임라인 만들기]({{ '/ko/wiki/incident-timeline-evidence/' | relative_url }}) · [HTTP 증거 기초]({{ '/ko/wiki/http-evidence/' | relative_url }})
+
+## Proxy-Status 보고의 출처 찾기
+
+[HTTP Proxy-Status 읽기]({{ '/ko/wiki/http-proxy-status-evidence/' | relative_url }})

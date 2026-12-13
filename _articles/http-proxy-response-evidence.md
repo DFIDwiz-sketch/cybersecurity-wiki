@@ -115,3 +115,7 @@ Use [HSTS evidence]({{ '/wiki/http-hsts-evidence/' | relative_url }}) to disting
 [Compare the actual TCP peer and the address reported by PROXY protocol]({{ '/wiki/proxy-protocol-evidence/' | relative_url }})
 
 For an upstream read timeout on a still-open socket, [separate TCP keepalive from the application deadline]({{ '/wiki/tcp-keepalive-evidence/' | relative_url }}).
+
+## Verify a Proxy-Status report
+
+[Read the Proxy-Status chain]({{ '/wiki/http-proxy-status-evidence/' | relative_url }})
