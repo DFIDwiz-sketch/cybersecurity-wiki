@@ -124,3 +124,5 @@ Use [Linux mount namespace evidence]({{ '/wiki/linux-mount-view-evidence/' | rel
 ## Check propagation direction between mount views
 
 [Linux mount propagation evidence]({{ '/wiki/linux-mount-propagation-evidence/' | relative_url }}) shows how to read peer groups, trace direction and corroborate a mount event separately.
+
+[Linux file seals and memfd evidence]({{ '/wiki/linux-file-seals-evidence/' | relative_url }}) shows how to test when an anonymous open object's contents and size became stable.

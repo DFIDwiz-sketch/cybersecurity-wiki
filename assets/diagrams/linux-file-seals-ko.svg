@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">memfd 보고서의 변경 가능 시점</title>
+  <desc id="desc">미래 쓰기 씰은 새 쓰기를 막습니다. 기존 공유 매핑을 해제한 뒤에는 파일 쓰기와 크기 변경을 막는 씰을 적용할 수 있습니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 7 3 0 6Z" fill="#326670"/>
+    </marker>
+  </defs>
+  <rect width="640" height="420" rx="19" fill="#eff7f9"/>
+  <g fill="none" stroke="#326670" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M320 80V110"/>
+    <path d="M320 182V214"/>
+    <path d="M320 286V318"/>
+  </g>
+  <g stroke="#8fb3be" stroke-width="1.5">
+    <rect x="65" y="11" width="510" height="69" rx="11" fill="#fff"/>
+    <rect x="65" y="112" width="510" height="70" rx="11" fill="#fff3e7"/>
+    <rect x="65" y="216" width="510" height="70" rx="11" fill="#fff"/>
+    <rect x="65" y="320" width="510" height="77" rx="11" fill="#dcf0e9"/>
+  </g>
+  <g fill="#163e46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="23" font-weight="700">
+    <text x="320" y="40">생산자가 보고서를 작성</text>
+    <text x="320" y="142">F_SEAL_FUTURE_WRITE 설정</text>
+    <text x="320" y="246">기존 쓰기 매핑 해제</text>
+    <text x="320" y="351">수신자가 같은 객체를 확인</text>
+  </g>
+  <g fill="#244d58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22">
+    <text x="320" y="67">같은 inode · 쓰기 가능 공유 매핑</text>
+    <text x="320" y="169">새 쓰기는 차단 · 기존 매핑은 쓰기 가능</text>
+    <text x="320" y="273">쓰기·크기 증가·크기 감소 씰 설정</text>
+    <text x="320" y="380">씰 마스크 확인 후 크기와 해시 기록</text>
+  </g>
+</svg>

@@ -87,3 +87,5 @@ Reviewed December 3, 2026. These references describe upstream Linux and util-lin
 - Linux man-pages, [open(2)](https://man7.org/linux/man-pages/man2/open.2.html), [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html) and [fcntl locking](https://man7.org/linux/man-pages/man2/F_OFD_SETLK.2const.html) · local ownership, byte-range conflicts and historical NFS/SMB changes.
 - Linux man-pages, [proc_locks(5)](https://man7.org/linux/man-pages/man5/proc_locks.5.html) and [proc_pid_fdinfo(5)](https://man7.org/linux/man-pages/man5/proc_pid_fdinfo.5.html) · namespace filtering since Linux 4.9, OFD PID reporting corrected in Linux 4.14, and per-descriptor fields.
 - util-linux, [lslocks(8)](https://man7.org/linux/man-pages/man8/lslocks.8.html) · output and limits of path and holder attribution in the upstream manual.
+
+[Linux file seals and memfd evidence]({{ '/wiki/linux-file-seals-evidence/' | relative_url }}) shows how to test when an anonymous open object's contents and size became stable.

@@ -100,3 +100,5 @@ python3 check-verity-digest.py
 
 - 검토일 당시 Linux 업스트림 문서. Linux 5.4 이후 파일시스템별 지원 조건, 다이제스트 구조, 오류 코드와 인증 정책. [fs-verity](https://docs.kernel.org/filesystems/fsverity.html) · [dm-verity](https://docs.kernel.org/admin-guide/device-mapper/verity.html)
 - Debian Bookworm 매뉴얼과 업스트림 fsverity-utils. 측정·계산 명령과 2021년 6월 개정으로 고정한 다이제스트 테스트 벡터. [fsverity(1)](https://manpages.debian.org/bookworm/fsverity/fsverity.1.en.html) · [업스트림 도구](https://github.com/ebiggers/fsverity-utils) · [libfsverity 테스트 벡터](https://github.com/ebiggers/fsverity-utils/blob/3b7ac7d54a75cc17a4272cf3b3346561f00af68d/programs/test_compute_digest.c)
+
+[Linux 파일 씰과 memfd]({{ '/ko/wiki/linux-file-seals-evidence/' | relative_url }})에서 열린 익명 객체의 내용과 크기가 언제부터 바뀌지 않는지 확인합니다.

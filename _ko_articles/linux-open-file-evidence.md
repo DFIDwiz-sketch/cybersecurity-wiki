@@ -124,3 +124,5 @@ python3 linux-open-file-lab.py
 ## 두 마운트 뷰 사이의 전파 방향 확인하기
 
 [Linux 마운트 전파 증거]({{ '/ko/wiki/linux-mount-propagation-evidence/' | relative_url }})에서 공유 그룹과 수신 방향을 읽고 실제 변경의 시간과 주체를 대조합니다.
+
+[Linux 파일 씰과 memfd]({{ '/ko/wiki/linux-file-seals-evidence/' | relative_url }})에서 열린 익명 객체의 내용과 크기가 언제부터 바뀌지 않는지 확인합니다.

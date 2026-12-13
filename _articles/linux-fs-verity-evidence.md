@@ -100,3 +100,5 @@ Reviewed 2026-12-05. Consult the version matching the deployed kernel and filesy
 
 - Linux upstream, current documentation at review. Filesystem support from Linux 5.4 onward, digest format, status codes, and authentication policy options. [fs-verity](https://docs.kernel.org/filesystems/fsverity.html) · [dm-verity](https://docs.kernel.org/admin-guide/device-mapper/verity.html)
 - Debian Bookworm manual and upstream fsverity-utils. CLI measure/digest behavior and fixed reference data, with the vector source pinned to its June 2021 revision. [fsverity(1)](https://manpages.debian.org/bookworm/fsverity/fsverity.1.en.html) · [Upstream utility](https://github.com/ebiggers/fsverity-utils) · [libfsverity test vectors](https://github.com/ebiggers/fsverity-utils/blob/3b7ac7d54a75cc17a4272cf3b3346561f00af68d/programs/test_compute_digest.c)
+
+[Linux file seals and memfd evidence]({{ '/wiki/linux-file-seals-evidence/' | relative_url }}) shows how to test when an anonymous open object's contents and size became stable.

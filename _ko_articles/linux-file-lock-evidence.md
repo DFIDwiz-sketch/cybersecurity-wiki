@@ -87,3 +87,5 @@ Linux 6.18.64, Python 3.12.16과 로컬 저장소에서 여덟 항목을 실행�
 - Linux man-pages의 [open(2)](https://man7.org/linux/man-pages/man2/open.2.html), [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html), [fcntl 잠금](https://man7.org/linux/man-pages/man2/F_OFD_SETLK.2const.html) · 로컬 잠금의 소유 단위와 범위 충돌, NFS·SMB의 버전별 변경.
 - Linux man-pages의 [proc_locks(5)](https://man7.org/linux/man-pages/man5/proc_locks.5.html), [proc_pid_fdinfo(5)](https://man7.org/linux/man-pages/man5/proc_pid_fdinfo.5.html) · Linux 4.9부터의 네임스페이스 필터, 4.14에서 수정된 OFD PID 표시, 디스크립터별 필드.
 - util-linux의 [lslocks(8)](https://man7.org/linux/man-pages/man8/lslocks.8.html) · 업스트림 도구의 출력 형식과 경로·잠금 보유자 표시의 한계.
+
+[Linux 파일 씰과 memfd]({{ '/ko/wiki/linux-file-seals-evidence/' | relative_url }})에서 열린 익명 객체의 내용과 크기가 언제부터 바뀌지 않는지 확인합니다.
