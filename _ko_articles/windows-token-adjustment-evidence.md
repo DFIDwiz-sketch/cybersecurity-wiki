@@ -100,3 +100,7 @@ python3 windows-token-adjustment-lab.py
 - [Microsoft · AdjustTokenPrivileges](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-adjusttokenprivileges)
 - [Microsoft · 이벤트 4672](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4672) · [이벤트 4673](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4673) · [이벤트 4704](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4704)
 - [Microsoft · 이벤트 4674](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4674) · [이벤트 4705](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4705)
+
+## 사용자 권한이 할당된 정책 추적하기
+
+[Windows 사용자 권한 할당]({{ '/ko/wiki/windows-user-rights-assignment-evidence/' | relative_url }})에서 4704·4705의 대상 SID와 권한 목록을 읽고, 정책 변경과 토큰·실제 사용 증거를 구분합니다.

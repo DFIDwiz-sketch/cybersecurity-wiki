@@ -125,3 +125,7 @@ python3 gpo-evidence-review.py
 ## 방화벽 규칙 변경 추적하기
 
 [Windows 방화벽 규칙 변경 조사]({{ '/ko/wiki/windows-firewall-rule-change-evidence/' | relative_url }})에서 로컬 규칙 이벤트와 그룹 정책 처리를 구분하고 유효 방화벽 정책 및 트래픽 증거와 대조하는 방법을 확인하세요.
+
+## 사용자 권한이 할당된 정책 추적하기
+
+[Windows 사용자 권한 할당]({{ '/ko/wiki/windows-user-rights-assignment-evidence/' | relative_url }})에서 4704·4705의 대상 SID와 권한 목록을 읽고, 정책 변경과 토큰·실제 사용 증거를 구분합니다.

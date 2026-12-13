@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="396" viewBox="0 0 640 396" role="img" aria-labelledby="title desc">
+  <title id="title">Three stages of Windows privilege evidence</title>
+  <desc id="desc">Check assignment or removal in policy, examine the new logon and token, then corroborate the actual operation and outcome.</desc>
+  <rect x="1" y="1" width="638" height="394" rx="20" fill="#111c2d" stroke="#456085" stroke-width="2"/>
+  <rect x="31" y="23" width="578" height="118" rx="11" fill="#1b3852" stroke="#7bc8f1"/>
+  <rect x="31" y="171" width="578" height="82" rx="11" fill="#234239" stroke="#86ddba"/>
+  <rect x="31" y="284" width="578" height="82" rx="11" fill="#3b3529" stroke="#e8bf86"/>
+  <path d="M65 142v19l-6-6m6 6 6-6M65 254v19l-6-6m6 6 6-6" fill="none" stroke="#e4eefb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" fill="#f0f7ff">
+    <text x="53" y="58" font-size="25" font-weight="700">Policy change</text>
+    <text x="53" y="91" font-size="22">4704 · assignment   /   4705 · removal</text>
+    <text x="53" y="120" font-size="19" fill="#d3eafa">Target SID and privilege list</text>
+    <text x="53" y="207" font-size="25" font-weight="700">Logon and token</text>
+    <text x="53" y="235" font-size="20" fill="#dcfaed">Privileges present in the new context</text>
+    <text x="53" y="320" font-size="25" font-weight="700">Operation and outcome</text>
+    <text x="53" y="348" font-size="20" fill="#ffecd0">Use process and resource evidence</text>
+  </g>
+</svg>

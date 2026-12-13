@@ -100,3 +100,7 @@ Reviewed 2026-12-12. The historical 4703 XML is a version 0 example from 2015. T
 - [Microsoft · AdjustTokenPrivileges](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-adjusttokenprivileges)
 - [Microsoft · Event 4672](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4672) · [Event 4673](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4673) · [Event 4704](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4704)
 - [Microsoft · Event 4674](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4674) · [Event 4705](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4705)
+
+## Trace the policy behind a user privilege
+
+[Windows user rights assignment]({{ '/wiki/windows-user-rights-assignment-evidence/' | relative_url }}) shows how to read the target SID and privilege list in events 4704 and 4705, and distinguish policy from token and usage evidence.

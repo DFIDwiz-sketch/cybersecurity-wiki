@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="396" viewBox="0 0 640 396" role="img" aria-labelledby="title desc">
+  <title id="title">Windows 사용자 권한 증거의 세 단계</title>
+  <desc id="desc">할당과 제거를 정책에서 확인하고, 새 로그온과 토큰을 조사한 뒤 실제 작업과 결과를 독립적으로 확인합니다.</desc>
+  <rect x="1" y="1" width="638" height="394" rx="20" fill="#111c2d" stroke="#456085" stroke-width="2"/>
+  <rect x="31" y="23" width="578" height="118" rx="11" fill="#1b3852" stroke="#7bc8f1"/>
+  <rect x="31" y="171" width="578" height="82" rx="11" fill="#234239" stroke="#86ddba"/>
+  <rect x="31" y="284" width="578" height="82" rx="11" fill="#3b3529" stroke="#e8bf86"/>
+  <path d="M65 142v19l-6-6m6 6 6-6M65 254v19l-6-6m6 6 6-6" fill="none" stroke="#e4eefb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" fill="#f0f7ff">
+    <text x="53" y="58" font-size="25" font-weight="700">정책 변경</text>
+    <text x="53" y="91" font-size="22">4704 · 할당   /   4705 · 제거</text>
+    <text x="53" y="120" font-size="19" fill="#d3eafa">대상 SID와 변경된 권한</text>
+    <text x="53" y="207" font-size="25" font-weight="700">로그온과 토큰</text>
+    <text x="53" y="235" font-size="20" fill="#dcfaed">새 보안 컨텍스트에 포함된 권한</text>
+    <text x="53" y="320" font-size="25" font-weight="700">동작과 결과</text>
+    <text x="53" y="348" font-size="20" fill="#ffecd0">프로세스·자원 감사로 실제 사용 확인</text>
+  </g>
+</svg>

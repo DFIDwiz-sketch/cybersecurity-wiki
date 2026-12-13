@@ -125,3 +125,7 @@ Use [Active Directory replication evidence]({{ '/wiki/ad-replication-change-evid
 ## Trace a firewall rule change
 
 [Windows firewall rule changes]({{ '/wiki/windows-firewall-rule-change-evidence/' | relative_url }}) explains how to connect local rule events and Group Policy processing to effective firewall policy and traffic evidence.
+
+## Trace the policy behind a user privilege
+
+[Windows user rights assignment]({{ '/wiki/windows-user-rights-assignment-evidence/' | relative_url }}) shows how to read the target SID and privilege list in events 4704 and 4705, and distinguish policy from token and usage evidence.
