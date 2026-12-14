@@ -116,3 +116,5 @@ Continue with [HTTP digest evidence]({{ '/wiki/http-digest-evidence/' | relative
 [Compare cache validation and conditional HTTP writes]({{ '/wiki/http-precondition-evidence/' | relative_url }})
 
 Read [HTTP CORS evidence]({{ '/wiki/http-cors-evidence/' | relative_url }}) to compare cached origin variants with the browser's separate preflight permission cache.
+
+[Read Cache-Status across cache layers and distinguish saved reports from current requests]({{ '/wiki/http-cache-status-chain-evidence/' | relative_url }})

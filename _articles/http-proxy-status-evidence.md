@@ -100,3 +100,5 @@ Reviewed December 13, 2026. RFC 9209 was published in June 2022. RFC 9651 (Septe
 - IETF HTTP proxy diagnostics, registered error semantics and security considerations. [RFC 9209](https://www.rfc-editor.org/rfc/rfc9209.html) · [IANA HTTP Proxy Status registry](https://www.iana.org/assignments/http-proxy-status/http-proxy-status.xhtml)
 - IETF Structured Fields lists and parsing. [RFC 9651](https://www.rfc-editor.org/rfc/rfc9651.html)
 - Envoy HTTP connection manager diagnostic fields. [ProxyStatusConfig](https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/filters/network/http_connection_manager/v3/http_connection_manager.proto.html)
+
+[Compare Cache-Status · trace cache reuse, forwarding and stored hop history]({{ '/wiki/http-cache-status-chain-evidence/' | relative_url }})

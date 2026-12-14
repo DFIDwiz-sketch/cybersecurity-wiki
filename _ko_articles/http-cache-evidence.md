@@ -116,3 +116,5 @@ python3 http-cache-review.py
 [캐시 재검증과 HTTP 조건부 쓰기 비교하기]({{ '/ko/wiki/http-precondition-evidence/' | relative_url }})
 
 [HTTP CORS 증거]({{ '/ko/wiki/http-cors-evidence/' | relative_url }})에서 출처별 캐시 응답과 브라우저의 사전 허용 결과 캐시를 구분하세요.
+
+[Cache-Status 심화 · 저장된 홉 보고와 현재 요청 구분하기]({{ '/ko/wiki/http-cache-status-chain-evidence/' | relative_url }})

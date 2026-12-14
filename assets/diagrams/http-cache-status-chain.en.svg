@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 363" width="560" height="363" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Cache-Status across two requests</title>
+  <desc id="desc">An edge forwards once, then reuses the stored response with its earlier shield report.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#365266"/></marker>
+  </defs>
+  <rect width="560" height="363" rx="16" fill="#edf4f7"/>
+  <g fill="#fff" stroke="#8aa6b4" stroke-width="1.5">
+    <rect x="14" y="12" width="532" height="163" rx="10"/>
+    <rect x="14" y="188" width="532" height="163" rx="10"/>
+  </g>
+  <g stroke="#476674" stroke-width="1.5">
+    <rect x="55" y="60" width="148" height="39" rx="8" fill="#ffedd9"/>
+    <rect x="354" y="60" width="151" height="39" rx="8" fill="#e0f4eb"/>
+    <rect x="55" y="236" width="148" height="39" rx="8" fill="#e0f4eb"/>
+    <rect x="354" y="236" width="151" height="39" rx="8" fill="#f0f3f7" stroke-dasharray="5 4"/>
+    <rect x="55" y="121" width="450" height="37" rx="8" fill="#e4edf6"/>
+    <rect x="55" y="297" width="450" height="37" rx="8" fill="#e4edf6"/>
+  </g>
+  <g stroke="#365266" stroke-width="2" fill="none">
+    <path d="M203 80h150" marker-end="url(#arrow)"/>
+    <path d="M430 99v14H129v7" marker-end="url(#arrow)"/>
+    <path d="M129 275v21" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="system-ui,sans-serif" text-anchor="middle" fill="#172f41">
+    <g font-size="22" font-weight="700"><text x="280" y="42">1. First request · warm-fill</text><text x="280" y="218">2. Next request · later-edge-hit</text></g>
+    <g font-size="17" font-weight="650">
+      <text x="129" y="85">Edge misses</text><text x="429" y="85">Shield hits</text>
+      <text x="129" y="261">Edge hits</text><text x="429" y="261">No new shield request</text>
+    </g>
+    <g font-size="18"><text x="280" y="145">Edge stores response + shield report</text><text x="280" y="321">Client gets the old shield report + new edge hit</text></g>
+  </g>
+</svg>

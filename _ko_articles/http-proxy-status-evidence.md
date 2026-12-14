@@ -98,3 +98,5 @@ python3 http-proxy-status-evidence.py
 - IETF 프록시 진단 필드, 오류 의미와 보안 고려사항. [RFC 9209](https://www.rfc-editor.org/rfc/rfc9209.html) · [IANA HTTP Proxy Status 레지스트리](https://www.iana.org/assignments/http-proxy-status/http-proxy-status.xhtml)
 - IETF 구조화 필드의 목록과 해석 규칙. [RFC 9651](https://www.rfc-editor.org/rfc/rfc9651.html)
 - Envoy HTTP 연결 관리자의 진단 필드 설정. [ProxyStatusConfig](https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/filters/network/http_connection_manager/v3/http_connection_manager.proto.html)
+
+[Cache-Status 비교 · 캐시 재사용·전달·저장된 홉 이력 읽기]({{ '/ko/wiki/http-cache-status-chain-evidence/' | relative_url }})
