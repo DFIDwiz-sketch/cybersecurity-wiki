@@ -121,3 +121,5 @@ Use [Kubernetes probe evidence]({{ '/wiki/kubernetes-probe-evidence/' | relative
 ## Compare pressure over the incident interval
 
 Read CPU, memory and I/O stall totals over matched intervals, and keep missing samples separate from measured zeros. [Linux PSI interval evidence]({{ '/wiki/linux-psi-interval-evidence/' | relative_url }})
+
+Continue with [Linux cgroup v2 PID limits]({{ '/wiki/linux-cgroup-pids-evidence/' | relative_url }}) to identify the cgroup boundary that blocked a new process or thread.

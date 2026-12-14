@@ -121,3 +121,5 @@ python3 linux-cgroup-memory-evidence.py linux-cgroup-memory-cases.json
 ## 장애 구간의 자원 대기 비교하기
 
 같은 구간의 CPU·메모리·I/O 누적 대기 시간을 비교하고, 샘플 누락과 실제 측정값 0을 구분하세요. [Linux PSI 구간 비교]({{ '/ko/wiki/linux-psi-interval-evidence/' | relative_url }})
+
+[Linux cgroup v2 PID 제한]({{ '/ko/wiki/linux-cgroup-pids-evidence/' | relative_url }})에서 새 프로세스나 스레드를 막은 cgroup을 찾는 방법을 이어서 학습합니다.

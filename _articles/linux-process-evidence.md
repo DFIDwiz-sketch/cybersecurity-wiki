@@ -149,3 +149,5 @@ To connect process evidence to a supervised runtime cycle, see [systemd service 
 Use [Linux process exit evidence]({{ '/wiki/linux-process-exit-evidence/' | relative_url }}) to distinguish exit codes and signals and compare the outcomes reported by Bash and systemd.
 
 [Compare Linux time namespaces]({{ '/wiki/linux-time-namespace-evidence/' | relative_url }}) when the same task has different start ticks in two collectors.
+
+Continue with [Linux cgroup v2 PID limits]({{ '/wiki/linux-cgroup-pids-evidence/' | relative_url }}) to identify the cgroup boundary that blocked a new process or thread.

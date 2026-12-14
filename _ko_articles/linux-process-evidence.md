@@ -149,3 +149,5 @@ p02·p03·p06의 차이를 설명하고, p04에 관점 변환이 필요한 이�
 [Linux 프로세스 종료 증거]({{ '/ko/wiki/linux-process-exit-evidence/' | relative_url }})에서 종료 코드와 시그널을 구분하고, Bash 파이프라인과 systemd가 보고한 결과를 대조해 보세요.
 
 같은 프로세스의 시작 틱이 수집기마다 다르면 [Linux 시간 네임스페이스 조사]({{ '/ko/wiki/linux-time-namespace-evidence/' | relative_url }})에서 읽는 쪽의 시간 관점을 확인하세요.
+
+[Linux cgroup v2 PID 제한]({{ '/ko/wiki/linux-cgroup-pids-evidence/' | relative_url }})에서 새 프로세스나 스레드를 막은 cgroup을 찾는 방법을 이어서 학습합니다.
