@@ -86,3 +86,5 @@ XML은 가상 자료입니다. 충돌 대조 표시는 조사자가 이미 같�
 - Microsoft Learn · [보안 이벤트 4689](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4689), [프로세스 종료 감사](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-process-termination)
 - Microsoft Learn · [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess), [애플리케이션 충돌 조사](https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-application-service-crashing-behavior), [NTSTATUS 값](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55)
 - Microsoft Learn · [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon), [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent)
+
+[Windows 오류 보고(WER) 조사]({{ '/ko/wiki/windows-wer-crash-evidence/' | relative_url }})에서 충돌 이벤트를 보고서와 연결하고 로컬 덤프와 전송 여부를 확인하는 방법을 이어서 학습합니다.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">충돌 조사 증거 흐름</title>
+  <desc id="desc">프로세스 실행 기록과 충돌 이벤트를 맞춘 뒤 오류 보고와 로컬 덤프를 각각 확인합니다.</desc>
+  <rect width="600" height="440" rx="22" fill="#101827"/>
+  <path d="M300 100v24M300 204v22h-156v24m156-24h156v24" fill="none" stroke="#a5b4cf" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="48" y="24" width="504" height="76" rx="12" fill="#1f3451" stroke="#93c5fd"/>
+    <text x="300" y="55" fill="#eff6ff" font-size="22" font-weight="700">프로세스 실행 범위</text>
+    <text x="300" y="81" fill="#dbeafe" font-size="17">호스트·부팅·PID·시작 시각·실행 파일</text>
+    <rect x="48" y="124" width="504" height="80" rx="12" fill="#1f3451" stroke="#93c5fd"/>
+    <text x="300" y="157" fill="#eff6ff" font-size="22" font-weight="700">Application Error 1000</text>
+    <text x="300" y="183" fill="#dbeafe" font-size="17">충돌 기록과 예외 정보</text>
+    <rect x="22" y="250" width="244" height="108" rx="12" fill="#183b3b" stroke="#5eead4"/>
+    <text x="144" y="283" fill="#f0fdfa" font-size="21" font-weight="700">WER 보고</text>
+    <text x="144" y="312" fill="#ccfbf1" font-size="17">1001 및 보고서 ID</text>
+    <text x="144" y="336" fill="#ccfbf1" font-size="17">전송 여부는 별도 확인</text>
+    <rect x="334" y="250" width="244" height="108" rx="12" fill="#3b293d" stroke="#f0abfc"/>
+    <text x="456" y="283" fill="#fdf4ff" font-size="21" font-weight="700">로컬 덤프</text>
+    <text x="456" y="312" fill="#fae8ff" font-size="17">LocalDumps 설정</text>
+    <text x="456" y="336" fill="#fae8ff" font-size="17">파일과 수집 정보</text>
+    <text x="300" y="405" fill="#e2e8f0" font-size="18">보고서 전송과 덤프 생성을 각각 확인합니다.</text>
+  </g>
+</svg>

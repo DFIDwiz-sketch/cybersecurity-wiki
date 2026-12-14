@@ -112,3 +112,5 @@ registration_only: registration_only
 ## 그룹 관리 서비스 계정 조사하기
 
 [Active Directory gMSA 조사]({{ '/ko/wiki/ad-gmsa-evidence/' | relative_url }})에서 조회 자격을 실제 서비스 로그온과 워크로드 상태에 연결합니다.
+
+[Windows 오류 보고(WER) 조사]({{ '/ko/wiki/windows-wer-crash-evidence/' | relative_url }})에서 충돌 이벤트를 보고서와 연결하고 로컬 덤프와 전송 여부를 확인하는 방법을 이어서 학습합니다.

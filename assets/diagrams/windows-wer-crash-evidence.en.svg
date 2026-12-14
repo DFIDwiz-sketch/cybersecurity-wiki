@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">From a crash to evidence</title>
+  <desc id="desc">Correlate the process with the crash record, then check the report and local dump independently.</desc>
+  <rect width="600" height="440" rx="22" fill="#101827"/>
+  <path d="M300 100v24M300 204v22h-156v24m156-24h156v24" fill="none" stroke="#a5b4cf" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="48" y="24" width="504" height="76" rx="12" fill="#1f3451" stroke="#93c5fd"/>
+    <text x="300" y="55" fill="#eff6ff" font-size="22" font-weight="700">Process lifetime</text>
+    <text x="300" y="81" fill="#dbeafe" font-size="17">Host, boot, PID, start time and image</text>
+    <rect x="48" y="124" width="504" height="80" rx="12" fill="#1f3451" stroke="#93c5fd"/>
+    <text x="300" y="157" fill="#eff6ff" font-size="22" font-weight="700">Application Error 1000</text>
+    <text x="300" y="183" fill="#dbeafe" font-size="17">Crash record and exception context</text>
+    <rect x="22" y="250" width="244" height="108" rx="12" fill="#183b3b" stroke="#5eead4"/>
+    <text x="144" y="283" fill="#f0fdfa" font-size="21" font-weight="700">WER report</text>
+    <text x="144" y="312" fill="#ccfbf1" font-size="17">1001 and Report ID</text>
+    <text x="144" y="336" fill="#ccfbf1" font-size="17">Delivery needs evidence</text>
+    <rect x="334" y="250" width="244" height="108" rx="12" fill="#3b293d" stroke="#f0abfc"/>
+    <text x="456" y="283" fill="#fdf4ff" font-size="21" font-weight="700">Local dump</text>
+    <text x="456" y="312" fill="#fae8ff" font-size="17">LocalDumps settings</text>
+    <text x="456" y="336" fill="#fae8ff" font-size="17">File and capture details</text>
+    <text x="300" y="405" fill="#e2e8f0" font-size="18">Treat report delivery and dump capture as separate findings.</text>
+  </g>
+</svg>

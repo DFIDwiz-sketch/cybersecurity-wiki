@@ -112,3 +112,5 @@ Use [Windows scheduled task runtime evidence]({{ '/wiki/windows-scheduled-task-r
 ## Investigate group managed service accounts
 
 [Active Directory gMSA Evidence]({{ '/wiki/ad-gmsa-evidence/' | relative_url }}) connects retrieval eligibility to actual service logon and workload health.
+
+Continue with [Windows Error Reporting evidence]({{ '/wiki/windows-wer-crash-evidence/' | relative_url }}) to connect a crash event to its report and independently verify local dump capture and report delivery.
