@@ -111,3 +111,5 @@ Reviewed November 26, 2026. The primary standards are from 2007–2021. Use the 
 [Previous · IPv6 router advertisements]({{ '/wiki/ipv6-router-advertisement-evidence/' | relative_url }}) · [Compare · ARP and IPv4 conflicts]({{ '/wiki/arp-address-evidence/' | relative_url }}) · [Related · VLAN capture evidence]({{ '/wiki/vlan-capture-evidence/' | relative_url }})
 
 [Correlate IPv6 addresses and delegated prefixes with DHCPv6 lease history]({{ '/wiki/dhcpv6-lease-evidence/' | relative_url }})
+
+[Investigate Enhanced DAD · nonce, reflection and capture duplicates]({{ '/wiki/ipv6-enhanced-dad-evidence/' | relative_url }})

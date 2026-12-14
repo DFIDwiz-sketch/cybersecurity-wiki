@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 378" width="540" height="378" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Enhanced DAD evidence</title>
+  <desc id="desc">Follow one attempt from probe through receipt to the endpoint's recorded address state.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#3b5469"/></marker>
+  </defs>
+  <rect width="540" height="378" rx="14" fill="#eef5f8"/>
+  <g stroke="#3b5469" stroke-width="2" fill="none">
+    <path d="M270 72V95" marker-end="url(#arrow)"/>
+    <path d="M270 152v20H94v17" marker-end="url(#arrow)"/>
+    <path d="M270 172h176v17" marker-end="url(#arrow)"/>
+    <path d="M270 172v17" marker-end="url(#arrow)"/>
+    <path d="M94 269v26h352v-26"/>
+    <path d="M270 269v46" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#46687a" stroke-width="1.5">
+    <rect x="126" y="16" width="288" height="56" rx="9" fill="#fff"/>
+    <rect x="126" y="96" width="288" height="56" rx="9" fill="#fff"/>
+    <rect x="12" y="190" width="164" height="79" rx="9" fill="#dff4ed"/>
+    <rect x="188" y="190" width="164" height="79" rx="9" fill="#ffedd8"/>
+    <rect x="364" y="190" width="164" height="79" rx="9" fill="#e5edf8"/>
+    <rect x="126" y="316" width="288" height="49" rx="9" fill="#fff"/>
+  </g>
+  <g fill="#162c3c" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="270" y="40" font-size="19" font-weight="700">Send DAD probe</text>
+    <text x="270" y="60" font-size="16">Target address + nonce</text>
+    <text x="270" y="120" font-size="19" font-weight="700">Compare capture evidence</text>
+    <text x="270" y="140" font-size="16">Same link, candidate and attempt</text>
+    <text x="94" y="214" font-size="17" font-weight="700">Local receive</text>
+    <text x="94" y="234" font-size="15">Matching nonce</text>
+    <text x="94" y="254" font-size="15">Reflection clue</text>
+    <text x="270" y="214" font-size="17" font-weight="700">Local receive</text>
+    <text x="270" y="234" font-size="14">Other nonce / valid NA</text>
+    <text x="270" y="254" font-size="15">Conflict signal</text>
+    <text x="446" y="214" font-size="17" font-weight="700">Mirror only</text>
+    <text x="446" y="234" font-size="15">Extra copy</text>
+    <text x="446" y="254" font-size="15">Receipt unknown</text>
+    <text x="270" y="338" font-size="18" font-weight="700">Check endpoint result</text>
+    <text x="270" y="356" font-size="15">Assigned / failed / unknown</text>
+  </g>
+</svg>

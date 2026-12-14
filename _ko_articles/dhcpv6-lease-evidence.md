@@ -90,3 +90,5 @@ python3 review_leases.py cases.json
 - ISC [Kea 3.2.1 · DHCPv6 Legal Logging 항목](https://kea.readthedocs.io/en/kea-3.2.1/arm/hooks.html#dhcpv6-log-entries).
 
 [이전 · IPv4 DHCP 임대 증거]({{ '/ko/wiki/dhcp-lease-evidence/' | relative_url }}) · [다음 · IPv6 Router Advertisement]({{ '/ko/wiki/ipv6-router-advertisement-evidence/' | relative_url }}) · [Neighbor Discovery로 대조]({{ '/ko/wiki/ipv6-neighbor-discovery-evidence/' | relative_url }})
+
+[임대 주소가 검사 중 상태에 머무를 때 단말의 DAD 확인]({{ '/ko/wiki/ipv6-enhanced-dad-evidence/' | relative_url }})

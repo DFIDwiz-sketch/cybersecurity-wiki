@@ -90,3 +90,5 @@ Reviewed 2026-11-27. RFC 9915 is the January 2026 Internet Standard that superse
 - ISC [Kea 3.2.1 · DHCPv6 legal log entries](https://kea.readthedocs.io/en/kea-3.2.1/arm/hooks.html#dhcpv6-log-entries).
 
 [Previous · IPv4 DHCP lease evidence]({{ '/wiki/dhcp-lease-evidence/' | relative_url }}) · [Next · IPv6 Router Advertisements]({{ '/wiki/ipv6-router-advertisement-evidence/' | relative_url }}) · [Corroborate with Neighbor Discovery]({{ '/wiki/ipv6-neighbor-discovery-evidence/' | relative_url }})
+
+[Check endpoint DAD when a leased address stays tentative]({{ '/wiki/ipv6-enhanced-dad-evidence/' | relative_url }})
