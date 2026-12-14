@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">DNS transaction evidence</title>
+  <desc id="desc">Four stages from the received request to the revision served.</desc>
+  <rect width="600" height="420" rx="18" fill="#0f172a"/>
+  <path d="M45 63v295" stroke="#94a3b8" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="77" y="23" width="501" height="79" rx="12" fill="#233457" stroke="#93c5fd"/>
+    <circle cx="45" cy="62" r="10" fill="#93c5fd"/>
+    <text x="97" y="53" fill="#f8fafc" font-size="23" font-weight="700">1. Receive the request</text>
+    <text x="97" y="81" fill="#e2e8f0" font-size="18">Record peer, operation, zone and view.</text>
+    <rect x="77" y="121" width="501" height="79" rx="12" fill="#143840" stroke="#5eead4"/>
+    <circle cx="45" cy="160" r="10" fill="#5eead4"/>
+    <text x="97" y="151" fill="#f8fafc" font-size="23" font-weight="700">2. Verify TSIG</text>
+    <text x="97" y="179" fill="#e2e8f0" font-size="18">Check key, MAC, time and truncation policy.</text>
+    <rect x="77" y="219" width="501" height="79" rx="12" fill="#382643" stroke="#f0abfc"/>
+    <circle cx="45" cy="258" r="10" fill="#f0abfc"/>
+    <text x="97" y="249" fill="#f8fafc" font-size="23" font-weight="700">3. Authorize the transfer</text>
+    <text x="97" y="277" fill="#e2e8f0" font-size="18">Apply the effective policy for that zone and view.</text>
+    <rect x="77" y="317" width="501" height="79" rx="12" fill="#223748" stroke="#fcd34d"/>
+    <circle cx="45" cy="356" r="10" fill="#fcd34d"/>
+    <text x="97" y="347" fill="#f8fafc" font-size="23" font-weight="700">4. Confirm what the secondary serves</text>
+    <text x="97" y="375" fill="#e2e8f0" font-size="18">Match transfer completion to the served serial.</text>
+  </g>
+</svg>

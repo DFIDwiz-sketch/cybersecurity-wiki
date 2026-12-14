@@ -86,3 +86,5 @@ Reviewed 2026-12-04. Protocol references cover 1987–2024. BIND behavior is bas
 - [RFC 1982](https://www.rfc-editor.org/rfc/rfc1982.html), [RFC 1996](https://www.rfc-editor.org/rfc/rfc1996.html) and [RFC 1995](https://www.rfc-editor.org/rfc/rfc1995.html) (1996) · serial comparison, NOTIFY and incremental transfer. Some of these texts use historical primary/secondary terminology.
 - [RFC 5936](https://www.rfc-editor.org/rfc/rfc5936.html) (2010), [RFC 8945](https://www.rfc-editor.org/rfc/rfc8945.html) (2020) and [RFC 9103](https://www.rfc-editor.org/rfc/rfc9103.html) (2021) · full transfer, current TSIG specification and transfer over TLS.
 - [ISC BIND 9.20.31 configuration reference](https://bind9.readthedocs.io/en/v9.20.31/reference.html) · transfer controls and logging categories.
+
+Continue with [DNS TSIG and zone transfer evidence]({{ '/wiki/dns-tsig-evidence/' | relative_url }}) to separate transaction authentication from transfer authorization and interpret key, MAC and time failures.

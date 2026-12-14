@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">DNS 트랜잭션 조사 흐름</title>
+  <desc id="desc">요청 수신부터 실제로 제공하는 리비전까지 네 단계를 확인합니다.</desc>
+  <rect width="600" height="420" rx="18" fill="#0f172a"/>
+  <path d="M45 63v295" stroke="#94a3b8" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="77" y="23" width="501" height="79" rx="12" fill="#233457" stroke="#93c5fd"/>
+    <circle cx="45" cy="62" r="10" fill="#93c5fd"/>
+    <text x="97" y="53" fill="#f8fafc" font-size="23" font-weight="700">1. 요청 수신</text>
+    <text x="97" y="81" fill="#e2e8f0" font-size="18">상대 서버, 작업 종류, 존과 뷰를 기록합니다.</text>
+    <rect x="77" y="121" width="501" height="79" rx="12" fill="#143840" stroke="#5eead4"/>
+    <circle cx="45" cy="160" r="10" fill="#5eead4"/>
+    <text x="97" y="151" fill="#f8fafc" font-size="23" font-weight="700">2. TSIG 검증</text>
+    <text x="97" y="179" fill="#e2e8f0" font-size="18">키, MAC, 시간, MAC 길이 정책을 확인합니다.</text>
+    <rect x="77" y="219" width="501" height="79" rx="12" fill="#382643" stroke="#f0abfc"/>
+    <circle cx="45" cy="258" r="10" fill="#f0abfc"/>
+    <text x="97" y="249" fill="#f8fafc" font-size="23" font-weight="700">3. 전송 권한 확인</text>
+    <text x="97" y="277" fill="#e2e8f0" font-size="18">해당 존과 뷰에 실제 적용된 정책을 봅니다.</text>
+    <rect x="77" y="317" width="501" height="79" rx="12" fill="#223748" stroke="#fcd34d"/>
+    <circle cx="45" cy="356" r="10" fill="#fcd34d"/>
+    <text x="97" y="347" fill="#f8fafc" font-size="23" font-weight="700">4. 보조 서버의 응답 확인</text>
+    <text x="97" y="375" fill="#e2e8f0" font-size="18">전송 완료와 실제 SOA 일련번호를 연결합니다.</text>
+  </g>
+</svg>

@@ -86,3 +86,5 @@ Python 3.12에서 여덟 건의 판정을 검증했습니다. 파일을 열 수 
 - [RFC 1982](https://www.rfc-editor.org/rfc/rfc1982.html), [RFC 1996](https://www.rfc-editor.org/rfc/rfc1996.html), [RFC 1995](https://www.rfc-editor.org/rfc/rfc1995.html)(1996) · 일련번호 비교, NOTIFY, 증분 전송. 일부 문서에서는 주·보조 서버에 예전 용어를 사용합니다.
 - [RFC 5936](https://www.rfc-editor.org/rfc/rfc5936.html)(2010), [RFC 8945](https://www.rfc-editor.org/rfc/rfc8945.html)(2020), [RFC 9103](https://www.rfc-editor.org/rfc/rfc9103.html)(2021) · 전체 전송, 현행 TSIG 명세와 TLS 기반 전송.
 - [ISC BIND 9.20.31 설정 매뉴얼](https://bind9.readthedocs.io/en/v9.20.31/reference.html) · 전송 제어와 로그 분류.
+
+[DNS TSIG와 존 전송 조사]({{ '/ko/wiki/dns-tsig-evidence/' | relative_url }})에서 트랜잭션 인증과 전송 권한을 구분하고, 키·MAC·시간 오류를 확인하는 방법을 이어서 학습합니다.
