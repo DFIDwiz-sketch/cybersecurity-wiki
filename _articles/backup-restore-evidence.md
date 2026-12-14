@@ -97,3 +97,5 @@ Reviewed 20 November 2026. NIST provides recovery planning and metrics. CISA cov
 [Check S3 Object Lock event holds for a protected backup version]({{ '/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
 
 [Trace Windows VSS evidence]({{ '/wiki/windows-vss-evidence/' | relative_url }}) to connect snapshot sets and writer results to separately retained recovery points.
+
+Continue with [SQLite WAL evidence]({{ '/wiki/sqlite-wal-acquisition-evidence/' | relative_url }}) to compare the evidence supplied by the main file hash and by a view of committed data.

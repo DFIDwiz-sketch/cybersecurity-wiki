@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">커밋된 SQLite 변경의 저장 위치</title>
+  <desc id="desc">변경은 먼저 WAL에 기록되고 체크포인트에서 본체에 반영됩니다.</desc>
+  <rect width="600" height="380" rx="18" fill="#0f172a"/>
+  <path d="M47 67v243" stroke="#94a3b8" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="77" y="26" width="501" height="90" rx="12" fill="#263650" stroke="#93c5fd"/>
+    <circle cx="47" cy="70" r="9" fill="#93c5fd"/>
+    <text x="98" y="61" fill="#f8fafc" font-size="24" font-weight="700">1. WAL에 커밋</text>
+    <text x="98" y="91" fill="#e2e8f0" font-size="18">새 읽기 연결에서 커밋된 페이지를 봅니다.</text>
+    <rect x="77" y="141" width="501" height="90" rx="12" fill="#153b3f" stroke="#5eead4"/>
+    <circle cx="47" cy="185" r="9" fill="#5eead4"/>
+    <text x="98" y="176" fill="#f8fafc" font-size="24" font-weight="700">2. 체크포인트로 본체에 반영</text>
+    <text x="98" y="206" fill="#e2e8f0" font-size="18">반영할 수 있는 페이지를 본체로 옮깁니다.</text>
+    <rect x="77" y="256" width="501" height="90" rx="12" fill="#362844" stroke="#f0abfc"/>
+    <circle cx="47" cy="300" r="9" fill="#f0abfc"/>
+    <text x="98" y="291" fill="#f8fafc" font-size="24" font-weight="700">3. 조사 목적에 맞춰 수집</text>
+    <text x="98" y="321" fill="#e2e8f0" font-size="18">같은 시점의 파일 세트나 일관된 백업을 확보합니다.</text>
+  </g>
+</svg>

@@ -107,3 +107,5 @@ Reviewed November 20, 2026. The workflow is based on the online manuals availabl
 ## Connect Linux Sockets to Processes
 
 [Investigate a Linux socket holder]({{ '/wiki/linux-socket-scope-evidence/' | relative_url }}) · Compare namespace visibility with the process's file descriptors.
+
+Continue with [SQLite WAL evidence]({{ '/wiki/sqlite-wal-acquisition-evidence/' | relative_url }}) to compare the evidence supplied by the main file hash and by a view of committed data.

@@ -122,3 +122,5 @@ Reviewed 20 November 2026. The 2006 NIST guide provides acquisition foundations.
 ## Investigate the NTFS USN Journal
 
 [Investigate the NTFS USN Journal]({{ '/wiki/ntfs-usn-evidence/' | relative_url }}). Follow file renames and distinguish journal gaps from missing changes.
+
+Continue with [SQLite WAL evidence]({{ '/wiki/sqlite-wal-acquisition-evidence/' | relative_url }}) to compare the evidence supplied by the main file hash and by a view of committed data.

@@ -107,3 +107,5 @@ C02·C05·C08을 구분하고 각 결론을 뒷받침한 출처를 설명하세�
 ## Linux 소켓과 프로세스 연결해서 보기
 
 [Linux 소켓 보유 프로세스 조사하기]({{ '/ko/wiki/linux-socket-scope-evidence/' | relative_url }}) · 네임스페이스에서 보이는 목록과 프로세스별 디스크립터를 대조합니다.
+
+[SQLite WAL 증거 보존]({{ '/ko/wiki/sqlite-wal-acquisition-evidence/' | relative_url }})에서 본체 파일의 해시와 커밋된 데이터 뷰가 어떤 근거를 제공하는지 비교합니다.
