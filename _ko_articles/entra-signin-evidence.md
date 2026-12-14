@@ -143,3 +143,5 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 ## 조건부 액세스 보고 전용 결과로 배포 영향 검토하기
 
 [정책 평가와 로그인 결과 대조하기]({{ '/ko/wiki/entra-conditional-access-report-only-evidence/' | relative_url }})에서 충족되지 않은 제어, 수집 공백, 실제 접근 결정을 구분하세요.
+
+[Entra 서비스 주체 자격 증명 교체]({{ '/ko/wiki/entra-service-principal-credential-evidence/' | relative_url }})에서 앱 고유 자격 증명의 등록, 로그인에서 관측한 사용, 리소스 작업의 결과를 연결하는 방법을 학습합니다.

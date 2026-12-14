@@ -128,3 +128,5 @@ If the caller is a managed identity, trace its workload assignments and match th
 ## Check Key Vault recovery and application access
 
 [Azure Key Vault recovery evidence]({{ '/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
+
+Continue with [Entra service principal credential rotation]({{ '/wiki/entra-service-principal-credential-evidence/' | relative_url }}) to connect app credential registration, observed sign-in use and the resource operation.

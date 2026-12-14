@@ -128,3 +128,5 @@ python3 azure-key-vault-read-evidence.py
 ## Key Vault 복구와 서비스 접근 확인하기
 
 [Azure Key Vault 복구 조사]({{ '/ko/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
+
+[Entra 서비스 주체 자격 증명 교체]({{ '/ko/wiki/entra-service-principal-credential-evidence/' | relative_url }})에서 앱 고유 자격 증명의 등록, 로그인에서 관측한 사용, 리소스 작업의 결과를 연결하는 방법을 학습합니다.

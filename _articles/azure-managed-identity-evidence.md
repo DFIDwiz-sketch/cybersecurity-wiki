@@ -122,3 +122,5 @@ Reviewed **2026-11-27**. Product behavior and CLI syntax follow the Microsoft Le
 ## Check Key Vault recovery and application access
 
 [Azure Key Vault recovery evidence]({{ '/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
+
+Continue with [Entra service principal credential rotation]({{ '/wiki/entra-service-principal-credential-evidence/' | relative_url }}) to connect app credential registration, observed sign-in use and the resource operation.
