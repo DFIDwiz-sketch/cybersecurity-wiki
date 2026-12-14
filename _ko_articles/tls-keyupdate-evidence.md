@@ -96,3 +96,5 @@ tls.handshake.key_update.request_update == 1
 - IETF, 2021년 5월. [RFC 9001 §6 QUIC 키 갱신](https://www.rfc-editor.org/rfc/rfc9001.html#section-6)
 - OpenSSL 3.5 문서. [SSL_key_update](https://docs.openssl.org/3.5/man3/SSL_key_update/) · [메모리 BIO 쌍](https://docs.openssl.org/3.5/man3/BIO_s_bio/) · [메시지 콜백](https://docs.openssl.org/3.5/man3/SSL_CTX_set_msg_callback/)
 - Wireshark, 검토일 기준 문서. [TLS 표시 필터](https://www.wireshark.org/docs/dfref/t/tls.html) · [TLS 복호화](https://wiki.wireshark.org/TLS)
+
+[TLS 1.3 종료와 HTTP 응답 완료]({{ '/ko/wiki/tls-close-notify-evidence/' | relative_url }})에서 TCP FIN, TLS 종료 알림, HTTP 본문 경계를 각각 확인하는 방법을 이어서 학습합니다.

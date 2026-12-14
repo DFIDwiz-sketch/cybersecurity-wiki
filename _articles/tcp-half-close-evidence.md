@@ -84,3 +84,5 @@ Reviewed 2026-12-03. The IETF references describe TCP and TLS. Linux and Wiresha
 
 Previous · [TCP connections and packet evidence]({{ '/wiki/tcp-evidence/' | relative_url }})  
 Next · [Read Zeek connection summaries]({{ '/wiki/zeek-conn-evidence/' | relative_url }})
+
+Continue with [TLS 1.3 closure and HTTP message completion]({{ '/wiki/tls-close-notify-evidence/' | relative_url }}) to distinguish TCP FIN, the TLS shutdown alert and the HTTP body boundary.

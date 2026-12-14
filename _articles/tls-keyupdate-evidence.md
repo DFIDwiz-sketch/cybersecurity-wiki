@@ -96,3 +96,5 @@ Reviewed **2026-12-08**. RFC 9846 (July 2026) supersedes the original TLS 1.3 sp
 - IETF, May 2021. [RFC 9001 §6 QUIC key updates](https://www.rfc-editor.org/rfc/rfc9001.html#section-6)
 - OpenSSL 3.5 documentation. [SSL_key_update](https://docs.openssl.org/3.5/man3/SSL_key_update/) · [Memory BIO pair](https://docs.openssl.org/3.5/man3/BIO_s_bio/) · [Message callback](https://docs.openssl.org/3.5/man3/SSL_CTX_set_msg_callback/)
 - Wireshark documentation as reviewed. [TLS display filter reference](https://www.wireshark.org/docs/dfref/t/tls.html) · [TLS decryption](https://wiki.wireshark.org/TLS)
+
+Continue with [TLS 1.3 closure and HTTP message completion]({{ '/wiki/tls-close-notify-evidence/' | relative_url }}) to distinguish TCP FIN, the TLS shutdown alert and the HTTP body boundary.

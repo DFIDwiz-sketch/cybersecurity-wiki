@@ -109,3 +109,5 @@ Reviewed November 23, 2026. The IETF standards below were published in June 2022
 ## Verify the byte scope of a range digest
 
 Use [HTTP digest evidence]({{ '/wiki/http-digest-evidence/' | relative_url }}) to compare the received range with the complete selected representation, including the content coding.
+
+Continue with [TLS 1.3 closure and HTTP message completion]({{ '/wiki/tls-close-notify-evidence/' | relative_url }}) to distinguish TCP FIN, the TLS shutdown alert and the HTTP body boundary.

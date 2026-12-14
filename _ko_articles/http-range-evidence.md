@@ -109,3 +109,5 @@ python3 http-range-evidence.py http-range-evidence.json
 ## 범위 응답의 다이제스트가 가리키는 바이트 확인하기
 
 [HTTP 다이제스트 조사]({{ '/ko/wiki/http-digest-evidence/' | relative_url }})에서 받은 범위와 선택된 전체 표현을 구분하고 콘텐츠 인코딩까지 확인합니다.
+
+[TLS 1.3 종료와 HTTP 응답 완료]({{ '/ko/wiki/tls-close-notify-evidence/' | relative_url }})에서 TCP FIN, TLS 종료 알림, HTTP 본문 경계를 각각 확인하는 방법을 이어서 학습합니다.

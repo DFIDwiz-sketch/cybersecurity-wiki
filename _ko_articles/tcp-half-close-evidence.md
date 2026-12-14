@@ -84,3 +84,5 @@ python3 tcp_half_close_lab.py
 
 이전 학습 · [TCP 연결과 패킷 증거 입문]({{ '/ko/wiki/tcp-evidence/' | relative_url }})  
 다음 학습 · [Zeek 연결 요약 읽기]({{ '/ko/wiki/zeek-conn-evidence/' | relative_url }})
+
+[TLS 1.3 종료와 HTTP 응답 완료]({{ '/ko/wiki/tls-close-notify-evidence/' | relative_url }})에서 TCP FIN, TLS 종료 알림, HTTP 본문 경계를 각각 확인하는 방법을 이어서 학습합니다.
