@@ -99,3 +99,7 @@ A02·A07·A08·A09에 대해 출처, 확인된 사실, 추가로 필요한 증�
 ## 비밀번호 검증값 저장과 비교하기
 
 [비밀번호 저장과 검증 조사]({{ '/ko/wiki/password-storage-evidence/' | relative_url }})에서 저장된 비밀번호 검증값과 공개키 자격 증명의 차이를 확인합니다.
+
+## 등록할 때 인증기 출처 확인하기
+
+[WebAuthn 어테스테이션 조사]({{ '/ko/wiki/webauthn-attestation-evidence/' | relative_url }})에서 로그인에 앞서 등록 증명문과 신뢰 경로, 정책, 저장된 자격 증명 연결을 확인합니다.

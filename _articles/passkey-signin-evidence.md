@@ -99,3 +99,7 @@ Reviewed November 20, 2026. Verify deployed browser, authenticator and provider 
 ## Compare password verifier storage
 
 Read [Password Storage Evidence]({{ '/wiki/password-storage-evidence/' | relative_url }}) to distinguish stored password verifiers from public-key credentials.
+
+## Verify authenticator provenance at enrollment
+
+[WebAuthn attestation evidence]({{ '/wiki/webauthn-attestation-evidence/' | relative_url }}) follows the registration statement, attestation trust, policy and stored credential binding before a passkey is ever used to sign in.

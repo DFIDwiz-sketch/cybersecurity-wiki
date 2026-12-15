@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="356" viewBox="0 0 380 356" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">WebAuthn 등록 증거</title>
+  <desc id="desc">계정 등록 승인 후 등록 절차를 검증합니다. 증명과 정책을 평가한 뒤 자격 증명을 저장합니다.</desc>
+  <rect width="380" height="356" rx="12" fill="#fafbff"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#172344">
+  <rect x="22" y="12" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="39" font-size="21" font-weight="700">등록 승인</text>
+  <text x="190" y="63" font-size="17">계정 · 챌린지 · 정책</text>
+  <path d="M190 79v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="100" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="127" font-size="21" font-weight="700">등록 절차 검증</text>
+  <text x="190" y="151" font-size="17">오리진 · RP ID · 응답</text>
+  <path d="M190 167v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="188" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="215" font-size="21" font-weight="700">출처 평가</text>
+  <text x="190" y="239" font-size="17">증명문 · 신뢰 경로 · 상태</text>
+  <path d="M190 255v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="276" width="336" height="66" rx="9" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+  <text x="190" y="303" font-size="21" font-weight="700">계정 연결 확인</text>
+  <text x="190" y="327" font-size="17">자격 증명 저장 완료</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="356" viewBox="0 0 380 356" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">WebAuthn registration evidence</title>
+  <desc id="desc">Account authorization comes before ceremony verification. Attestation and policy evaluation come before the binding write.</desc>
+  <rect width="380" height="356" rx="12" fill="#fafbff"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#172344">
+  <rect x="22" y="12" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="39" font-size="21" font-weight="700">Authorize enrollment</text>
+  <text x="190" y="63" font-size="17">Account, challenge, policy</text>
+  <path d="M190 79v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="100" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="127" font-size="21" font-weight="700">Verify registration</text>
+  <text x="190" y="151" font-size="17">Origin, RP ID and response</text>
+  <path d="M190 167v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="188" width="336" height="66" rx="9" fill="#eef2ff" stroke="#4f46a5" stroke-width="2"/>
+  <text x="190" y="215" font-size="21" font-weight="700">Evaluate provenance</text>
+  <text x="190" y="239" font-size="17">Statement, trusted path, status</text>
+  <path d="M190 255v16m-5-5 5 5 5-5" fill="none" stroke="#344466" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="276" width="336" height="66" rx="9" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+  <text x="190" y="303" font-size="21" font-weight="700">Confirm binding</text>
+  <text x="190" y="327" font-size="17">Credential stored for the account</text>
+  </g>
+</svg>
