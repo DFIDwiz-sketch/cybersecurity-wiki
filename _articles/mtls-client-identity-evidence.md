@@ -119,3 +119,5 @@ Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evid
 ## Continue learning
 
 [Wired 802.1X Admission Evidence]({{ '/wiki/dot1x-radius-admission-evidence/' | relative_url }}) explains how to compare the RADIUS policy result, VLAN actually applied by the switch and observed forwarding.
+
+[Verify client identity when TLS defers the certificate request]({{ '/wiki/tls-post-handshake-auth-evidence/' | relative_url }})

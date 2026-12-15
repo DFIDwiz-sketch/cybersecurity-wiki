@@ -157,3 +157,5 @@ TLS 버전별 암호 스위트와 최신 TLS 1.3 명세는 [TLS 암호 스위트
 ## 공유 TLS 종단 조사하기
 
 [TLS 가상 호스트 조사]({{ '/ko/wiki/tls-virtual-host-evidence/' | relative_url }})에서 SNI에 따른 인증서 선택, SAN 유형별 이름 대조와 HTTP 라우팅을 일곱 가지 실습으로 비교합니다.
+
+[TLS 1.3 핸드셰이크 후 클라이언트 인증 조사]({{ '/ko/wiki/tls-post-handshake-auth-evidence/' | relative_url }})

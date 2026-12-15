@@ -119,3 +119,5 @@ python3 mtls-client-identity-lab.py
 ## 이어서 읽기
 
 [유선 802.1X 조사]({{ '/ko/wiki/dot1x-radius-admission-evidence/' | relative_url }})에서 RADIUS 정책 결정, 스위치에 적용된 VLAN, 실제 트래픽 전달 기록을 대조하는 방법을 살펴보세요.
+
+[클라이언트 인증서를 뒤늦게 요청하는 TLS 연결 조사]({{ '/ko/wiki/tls-post-handshake-auth-evidence/' | relative_url }})

@@ -157,3 +157,5 @@ Compare the compression offer, the actual certificate message and the verificati
 ## Trace a shared TLS endpoint
 
 [TLS virtual host evidence]({{ '/wiki/tls-virtual-host-evidence/' | relative_url }}) compares SNI selection, typed SAN matching and HTTP routing through seven executed controls.
+
+[Follow TLS 1.3 post-handshake client authentication]({{ '/wiki/tls-post-handshake-auth-evidence/' | relative_url }})
