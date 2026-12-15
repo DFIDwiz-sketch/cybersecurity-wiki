@@ -104,3 +104,5 @@ python3 windows-privileged-logon-evidence.py windows-privileged-logon-evidence.j
 [관련 글 · 4688과 4689로 프로세스 생성 조사]({{ '/ko/wiki/windows-process-creation-evidence/' | relative_url }})
 
 [Windows 4703 토큰 특권 조정]({{ '/ko/wiki/windows-token-adjustment-evidence/' | relative_url }})에서 특권 상태 변경과 해당 프로세스의 실행 구간을 대조해 보세요.
+
+[Windows 4627 그룹 SID 증거와 대조하기]({{ '/ko/wiki/windows-4627-group-evidence/' | relative_url }})

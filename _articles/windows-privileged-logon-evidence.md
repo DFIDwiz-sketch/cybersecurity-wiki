@@ -104,3 +104,5 @@ Reviewed November 23, 2026. Microsoft's event schemas below are Windows 10-era r
 [Related · Investigate process creation with 4688 and 4689]({{ '/wiki/windows-process-creation-evidence/' | relative_url }})
 
 [Investigate Windows 4703 token adjustment]({{ '/wiki/windows-token-adjustment-evidence/' | relative_url }}) to compare privilege state changes with the process lifetime.
+
+[Compare group SID evidence in Windows event 4627]({{ '/wiki/windows-4627-group-evidence/' | relative_url }})

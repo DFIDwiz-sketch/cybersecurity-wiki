@@ -106,3 +106,5 @@ python3 ad-membership-review.py
 ## 명시적 링크와 함께 기본 그룹 확인하기
 
 [Active Directory 기본 그룹]({{ '/ko/wiki/ad-primary-group-evidence/' | relative_url }})
+
+[자원 호스트에서 4627 조각을 모아 로그온 그룹 확인하기]({{ '/ko/wiki/windows-4627-group-evidence/' | relative_url }})

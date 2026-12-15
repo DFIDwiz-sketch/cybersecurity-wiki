@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="357" viewBox="0 0 550 357" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">4627 group evidence</title><desc id="desc">Check source session identity and sequence completeness before interpreting a group SID.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#40596c"/></marker></defs>
+  <rect width="550" height="357" rx="15" fill="#edf4f7"/>
+  <g fill="none" stroke="#40596c" stroke-width="2">
+    <path d="M275 70v16" marker-end="url(#arrow)"/>
+    <path d="M275 143v19H146v17" marker-end="url(#arrow)"/>
+    <path d="M275 162h129v17" marker-end="url(#arrow)"/>
+    <path d="M146 243v25h258v-25"/>
+    <path d="M275 268v18" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#486779" stroke-width="1.5">
+    <rect x="102" y="14" width="346" height="56" rx="8" fill="#fff"/>
+    <rect x="102" y="87" width="346" height="56" rx="8" fill="#fff"/>
+    <rect x="26" y="180" width="240" height="63" rx="8" fill="#e0f5eb"/>
+    <rect x="284" y="180" width="240" height="63" rx="8" fill="#ffedd8"/>
+    <rect x="76" y="287" width="398" height="57" rx="8" fill="#e3edf8"/>
+  </g>
+  <g text-anchor="middle" fill="#172f41" font-family="system-ui,sans-serif">
+    <g font-size="19" font-weight="700">
+      <text x="275" y="38">4624 on resource host</text><text x="275" y="111">Gather matching 4627 records</text>
+      <text x="146" y="207">Every index present</text><text x="404" y="207">Index missing</text>
+      <text x="275" y="312">Check the full group SID</text>
+    </g>
+    <g font-size="16">
+      <text x="275" y="58">Host · boot · target SID and Logon ID</text><text x="275" y="131">Check sequence indexes and declared total</text>
+      <text x="146" y="229">Complete reported list</text><text x="404" y="229">Partial reported list</text>
+      <text x="275" y="333">Verify access using separate resource evidence</text>
+    </g>
+  </g>
+</svg>

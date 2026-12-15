@@ -106,3 +106,5 @@ For a parallel investigation that separates an account change from a working mac
 ## Check the primary group alongside explicit links
 
 [Active Directory primary groups]({{ '/wiki/ad-primary-group-evidence/' | relative_url }})
+
+[Reassemble 4627 fragments on the resource host]({{ '/wiki/windows-4627-group-evidence/' | relative_url }})
