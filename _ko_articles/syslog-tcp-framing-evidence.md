@@ -92,3 +92,5 @@ python3 review-syslog-frames.py
 ## 이어서 읽기
 
 [Syslog 구조화 데이터 조사]({{ '/ko/wiki/syslog-structured-data-evidence/' | relative_url }})에서 수신 원본의 요소와 SIEM 색인 필드를 대조하는 방법을 살펴보세요.
+
+[프레이밍 점검 이후 rsyslog 큐와 전달 확인하기]({{ '/ko/wiki/rsyslog-queue-delivery-evidence/' | relative_url }})

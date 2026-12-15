@@ -92,3 +92,5 @@ python3 review-syslog-structured-data.py
 - [RFC 5612 · 예시용으로 예약된 기업 번호](https://www.rfc-editor.org/rfc/rfc5612.html)
 - [rsyslog · rawmsg 속성](https://docs.rsyslog.com/doc/reference/properties/message-rawmsg.html)
 - [rsyslog · structured-data 속성](https://docs.rsyslog.com/doc/reference/properties/message-structured-data.html)
+
+[전달 큐에서 누락 로그의 수신 여부 확인하기]({{ '/ko/wiki/rsyslog-queue-delivery-evidence/' | relative_url }})

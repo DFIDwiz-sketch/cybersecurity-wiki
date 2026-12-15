@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="359" viewBox="0 0 560 359" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">전달 로그의 단계별 증거</title><desc id="desc">큐 폐기 수는 여러 트래픽의 집계입니다. 개별 ID를 수신기와 인덱스에서 확인합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#3f5769"/></marker></defs>
+  <rect width="560" height="359" rx="14" fill="#edf4f7"/>
+  <g fill="none" stroke="#3f5769" stroke-width="2">
+    <path d="M280 72v31" marker-end="url(#arrow)"/>
+    <path d="M280 175v18H149v18" marker-end="url(#arrow)"/>
+    <path d="M241 242h77" marker-end="url(#arrow)"/>
+    <path d="M149 273v11h262v-11" stroke-dasharray="5 4"/>
+    <path d="M280 284v13" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#476779" stroke-width="1.5">
+    <rect x="107" y="13" width="346" height="59" rx="9" fill="#fff"/>
+    <rect x="107" y="104" width="346" height="71" rx="9" fill="#ffedd8"/>
+    <rect x="57" y="212" width="184" height="61" rx="9" fill="#e0f5eb"/>
+    <rect x="319" y="212" width="184" height="61" rx="9" fill="#e0f5eb"/>
+    <rect x="44" y="298" width="472" height="51" rx="9" fill="#e4edf7"/>
+  </g>
+  <g text-anchor="middle" fill="#172e3e" font-family="system-ui,sans-serif">
+    <text x="280" y="38" font-size="19" font-weight="700">송신기 시험 로그</text><text x="280" y="58" font-size="16" font-weight="400">a01 · a02 · a03</text><text x="280" y="126" font-size="19" font-weight="700">릴레이 출력 큐</text><text x="280" y="146" font-size="16" font-weight="400">깊이 2 → 0</text><text x="280" y="166" font-size="16" font-weight="400">추가 폐기 1건, ID 미확인</text><text x="149" y="235" font-size="19" font-weight="700">수신기</text><text x="149" y="255" font-size="16" font-weight="400">a01 · a02</text><text x="411" y="235" font-size="19" font-weight="700">SIEM 인덱스</text><text x="411" y="255" font-size="16" font-weight="400">a01 · a02</text><text x="280" y="320" font-size="19" font-weight="700">a03은 전체 경로에서 추가 확인</text><text x="280" y="340" font-size="16" font-weight="400">큐 통계로 폐기 지점을 좁히고, 개별 ID로 추적합니다.</text>
+  </g>
+</svg>

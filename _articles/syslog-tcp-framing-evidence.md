@@ -92,3 +92,5 @@ After confirming message boundaries, use [Syslog timestamp evidence]({{ '/wiki/s
 ## Continue learning
 
 [Syslog Structured Data Evidence]({{ '/wiki/syslog-structured-data-evidence/' | relative_url }}) explains how to trace a structured parameter from the received frame to the SIEM index.
+
+[Trace rsyslog queue pressure and delivery after framing]({{ '/wiki/rsyslog-queue-delivery-evidence/' | relative_url }})

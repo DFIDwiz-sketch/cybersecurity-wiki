@@ -92,3 +92,5 @@ Reviewed 2026-12-12. RFC 5424 and RFC 5425 are from March 2009. RFC 5612 is from
 - [RFC 5612 · Enterprise number reserved for examples](https://www.rfc-editor.org/rfc/rfc5612.html)
 - [rsyslog · rawmsg](https://docs.rsyslog.com/doc/reference/properties/message-rawmsg.html)
 - [rsyslog · structured-data](https://docs.rsyslog.com/doc/reference/properties/message-structured-data.html)
+
+[Check whether the forwarding queue delivered the missing record]({{ '/wiki/rsyslog-queue-delivery-evidence/' | relative_url }})
