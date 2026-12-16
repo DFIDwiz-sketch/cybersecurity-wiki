@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">제공자 통지와 앱의 로그아웃 증거</title>
+  <desc id="description">제공자의 전달, 앱 검증, 저장소 반영, 보호된 리소스의 접근 판정을 각각 추적합니다.</desc>
+  <rect width="360" height="330" rx="11" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="36" font-size="17" font-weight="700">OP가 통지를 보냄</text>
+    <text x="26" y="58" font-size="14">등록된 RP에 서명된 Logout Token 전달</text>
+    <path d="M180 75v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="92" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="116" font-size="17" font-weight="700">RP가 요청을 검증</text>
+    <text x="26" y="138" font-size="14">서명 · 발급자 · 대상 · 클레임</text>
+    <path d="M180 155v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="172" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="196" font-size="17" font-weight="700">일치하는 세션 종료</text>
+    <text x="26" y="218" font-size="14">발급자와 앱, sid 또는 sub로 확인</text>
+    <path d="M180 235v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#166534"/>
+    <text x="26" y="276" font-size="17" font-weight="700">보호된 요청으로 확인</text>
+    <text x="26" y="298" font-size="14">앱이나 API의 실제 접근 결과 관측</text>
+  </g>
+</svg>

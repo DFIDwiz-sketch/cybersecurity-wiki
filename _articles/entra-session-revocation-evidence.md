@@ -10,6 +10,8 @@ translation_url: /ko/wiki/entra-session-revocation-evidence/
 
 An administrator revokes a user's sign-in sessions after a lost device. The change appears in the directory audit log. The incident responder still needs to know what the existing client can do. Answer that question by following the affected session to the token service and to each resource that may still accept it.
 
+To trace a provider logout notice through to an individual application's session state, see [OpenID Connect Back-Channel Logout evidence]({{ '/wiki/oidc-backchannel-logout-evidence/' | relative_url }}).
+
 ## 1. Identify the credential and the decision point
 
 An **access token** is presented to a resource API. A **refresh token** is used with the issuer to request new tokens. An **Entra sign-in cookie** lets the browser continue an identity-provider session. After sign-in, a service can issue its own **application session cookie**. That session has a separate lifetime and may have to be ended by the application. OAuth app-only access belongs to a service principal or managed identity. User-session revocation addresses a different principal.

@@ -10,6 +10,8 @@ translation_url: /ko/wiki/oauth-oidc-evidence/
 
 **Learning goal.** Explain why a signed-in user can still get an API denial, identify the check involved, and find the evidence for what the application did.
 
+To trace a provider logout notice through to an individual application's session state, see [OpenID Connect Back-Channel Logout evidence]({{ '/wiki/oidc-backchannel-logout-evidence/' | relative_url }}).
+
 ## 1. Four roles, two different questions
 
 Imagine opening a Reports Portal and reading one report. The **user** signs in. The **client** (Reports Portal) sends requests on the user's behalf. The **authorization server** authenticates the user as needed, evaluates the grant, and issues credentials. The **resource server** (Reports API) decides whether to accept an API call. In OpenID Connect (OIDC), the authorization server also acts as the **OpenID Provider** and the client is the **relying party**.

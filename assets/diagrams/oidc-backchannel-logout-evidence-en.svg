@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Provider notice and application logout evidence</title>
+  <desc id="description">Follow provider delivery, app validation, storage effects, and the protected resource decision separately.</desc>
+  <rect width="360" height="330" rx="11" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="36" font-size="17" font-weight="700">OP sends the notice</text>
+    <text x="26" y="58" font-size="14">Signed Logout Token to registered RP</text>
+    <path d="M180 75v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="92" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="116" font-size="17" font-weight="700">RP validates the request</text>
+    <text x="26" y="138" font-size="14">Signature, issuer, audience and claims</text>
+    <path d="M180 155v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="172" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="196" font-size="17" font-weight="700">RP ends matching sessions</text>
+    <text x="26" y="218" font-size="14">Check issuer, app and sid or sub</text>
+    <path d="M180 235v15m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#166534"/>
+    <text x="26" y="276" font-size="17" font-weight="700">Verify a protected request</text>
+    <text x="26" y="298" font-size="14">Observe the app or API decision</text>
+  </g>
+</svg>
