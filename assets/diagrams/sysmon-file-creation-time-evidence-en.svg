@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="heading detail" xml:lang="en">
+  <title id="heading">Investigate a file creation-time change</title><desc id="detail">Use the observed event time and interpret the old/new metadata separately. Compare process identity and the file's separate history.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="248" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="55" y="12" width="250" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="33" font-weight="700">Sysmon Event 2</text>
+    <text x="180" y="51" font-size="11">Observed change time</text>
+    <rect x="13" y="93" width="158" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="92" y="114" font-weight="700">Read both values</text>
+    <text x="92" y="132" font-size="11">Before and after metadata</text>
+    <rect x="189" y="93" width="158" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="268" y="114" font-weight="700">Find the writer</text>
+    <text x="268" y="132" font-size="11">Source host and ProcessGuid</text>
+    <rect x="75" y="182" width="210" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="203" font-weight="700">Corroborate file history</text>
+    <text x="180" y="221" font-size="11">Event 11, USN and file identity</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 65v12H92v14"/><path d="M180 65v12h88v14"/>
+    <path d="M92 146v18h49v16"/><path d="M268 146v18h-49v16"/>
+  </g>
+</svg>

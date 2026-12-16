@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="heading detail" xml:lang="ko">
+  <title id="heading">파일 생성 시각 변경 조사</title><desc id="detail">변경을 관측한 시각과 속성의 전후 값을 구분하고 프로세스 식별과 파일 이력을 대조합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="248" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="55" y="12" width="250" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="33" font-weight="700">Sysmon 이벤트 2</text>
+    <text x="180" y="51" font-size="11">변경을 관측한 시각</text>
+    <rect x="13" y="93" width="158" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="92" y="114" font-weight="700">속성값 두 개 확인</text>
+    <text x="92" y="132" font-size="11">변경 전과 변경 후</text>
+    <rect x="189" y="93" width="158" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="268" y="114" font-weight="700">변경 프로세스 연결</text>
+    <text x="268" y="132" font-size="11">원본 호스트와 ProcessGuid</text>
+    <rect x="75" y="182" width="210" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="203" font-weight="700">파일 이력 대조</text>
+    <text x="180" y="221" font-size="11">이벤트 11, USN, 파일 식별값</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 65v12H92v14"/><path d="M180 65v12h88v14"/>
+    <path d="M92 146v18h49v16"/><path d="M268 146v18h-49v16"/>
+  </g>
+</svg>

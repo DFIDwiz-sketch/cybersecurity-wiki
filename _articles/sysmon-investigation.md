@@ -340,3 +340,7 @@ If your estate is adopting the Windows optional feature, [built-in Sysmon migrat
 Use [Sysmon file deletion evidence]({{ '/wiki/sysmon-file-delete-evidence/' | relative_url }}) to distinguish events 23 and 26 and verify a recovered sample.
 
 Use [Windows kernel driver evidence]({{ '/wiki/windows-driver-load-evidence/' | relative_url }}) to connect Event 6 load observations to policy decisions and current state.
+
+## Investigate recorded file creation-time changes
+
+[Sysmon Event 2 file creation-time evidence]({{ '/wiki/sysmon-file-creation-time-evidence/' | relative_url }})

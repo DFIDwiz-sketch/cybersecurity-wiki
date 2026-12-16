@@ -340,3 +340,7 @@ Windows 선택적 기능을 도입한다면 [내장형 Sysmon 전환]({{ '/ko/wi
 삭제 이벤트와 보관본을 대조하려면 [Sysmon 파일 삭제 조사]({{ '/ko/wiki/sysmon-file-delete-evidence/' | relative_url }})에서 이벤트 23·26을 이어서 살펴보세요.
 
 [Windows 커널 드라이버 증거]({{ '/ko/wiki/windows-driver-load-evidence/' | relative_url }})에서 이벤트 6의 로드 관측을 정책 판정과 현재 상태에 대조해 보세요.
+
+## 파일 생성 시각 변경 조사로 이어가기
+
+[Sysmon 이벤트 2로 파일 생성 시각 변경 조사하기]({{ '/ko/wiki/sysmon-file-creation-time-evidence/' | relative_url }})
