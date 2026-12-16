@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">파일 본문과 확장 속성 보존</title>
+  <desc id="description">하드 링크나 같은 파일시스템 안의 이름 변경에서는 객체가 유지됩니다. 새 객체를 만들면 메타데이터 보존을 확인합니다.</desc>
+  <rect width="360" height="330" rx="12" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="36" font-size="17" font-weight="700">원본 파일 객체</text>
+    <text x="26" y="58" font-size="13">파일 본문과 user.wiki_review</text>
+    <rect x="28" y="92" width="304" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="39" y="116" font-size="17" font-weight="700">같은 객체</text>
+    <text x="39" y="138" font-size="13">하드 링크 또는 같은 파일시스템 내 이름 변경</text>
+    <rect x="28" y="172" width="304" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="39" y="196" font-size="17" font-weight="700">새 객체</text>
+    <text x="39" y="218" font-size="13">복사나 복원 중 확장 속성이 빠질 수 있음</text>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#166534"/>
+    <text x="26" y="276" font-size="17" font-weight="700">두 증거 비교</text>
+    <text x="26" y="298" font-size="13">본문 SHA-256과 확장 속성 목록</text>
+    <path d="M145 74v9h-25v8m-4-4 4 4 4-4 M215 74v9h126v80h-32v8m-4-4 4 4 4-4 M85 154v8H19v81h101v8m-4-4 4 4 4-4 M180 234v17m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+  </g>
+</svg>

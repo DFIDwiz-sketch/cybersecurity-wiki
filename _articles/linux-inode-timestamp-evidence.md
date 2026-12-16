@@ -10,6 +10,8 @@ translation_url: /ko/wiki/linux-inode-timestamp-evidence/
 
 **Learning path** · [Linux Audit file evidence]({{ '/wiki/linux-audit-file-evidence/' | relative_url }}) → File timestamps → [Incident timelines]({{ '/wiki/incident-timeline-evidence/' | relative_url }}).
 
+For a Linux copy or restore that also needs to preserve file metadata, see [Linux extended attribute preservation]({{ '/wiki/linux-xattr-copy-evidence/' | relative_url }}).
+
 ## 1. Start with the object behind the path
 
 A deployment report says that `report.txt` changed at 14:03, but a hash collected later matches the approved version. Which record answers what? The hash compares bytes. The file's timestamps describe the latest recorded states of a filesystem object. A pathname is resolved to an object, and the object has metadata stored in an **inode**. A file replaced at the same name gets the timestamps of the object now at that path.

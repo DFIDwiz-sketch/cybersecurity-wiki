@@ -10,6 +10,8 @@ translation_url: /ko/wiki/backup-restore-evidence/
 
 **Learning goal.** Given a backup record and a restore result, explain which checks support recovery and which checks still need evidence. Calculate the potential data-loss window and write a go or hold decision tied to a recovery objective.
 
+For a Linux copy or restore that also needs to preserve file metadata, see [Linux extended attribute preservation]({{ '/wiki/linux-xattr-copy-evidence/' | relative_url }}).
+
 ## 1. What are we trying to recover?
 
 A **backup** is a retained copy used to recover data or system state. A **snapshot** describes state at a point in time. Whether a snapshot survives the loss of the original account, storage infrastructure or key depends on where it lives and who can change or delete it. **Restore** means bringing the data or state back into a usable environment. **Service recovery** also includes access, dependencies, security checks and business operation.

@@ -10,6 +10,8 @@ translation_url: /wiki/linux-inode-timestamp-evidence/
 
 **학습 순서** · [Linux Audit 파일 접근 증거]({{ '/ko/wiki/linux-audit-file-evidence/' | relative_url }}) → 파일 타임스탬프 → [사고 타임라인]({{ '/ko/wiki/incident-timeline-evidence/' | relative_url }}).
 
+파일 본문과 함께 복사·복원한 메타데이터를 확인하려면 [Linux 확장 속성 보존 실습]({{ '/ko/wiki/linux-xattr-copy-evidence/' | relative_url }})을 참고하세요.
+
 ## 1. 먼저 경로가 가리키는 파일을 확인하세요
 
 배포 기록에 14시 03분에 `report.txt`가 변경됐다고 나오는데, 나중에 수집한 해시는 승인된 버전과 같습니다. 두 기록은 무엇을 말해 줄까요? 해시는 바이트를 비교합니다. 타임스탬프는 파일시스템 개체의 가장 최근 상태를 보여줍니다. 파일 이름을 조회하면 특정 개체로 연결되며, 그 개체의 메타데이터를 관리하는 구조가 **아이노드(inode)**입니다. 같은 이름에 새 파일을 배치하면 그 경로에는 새로 연결된 개체의 시간이 표시됩니다.
