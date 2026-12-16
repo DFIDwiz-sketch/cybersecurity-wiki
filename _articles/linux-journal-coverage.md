@@ -120,3 +120,7 @@ For workload records measured in elapsed time, [compare Linux time namespaces]({
 ## Investigate a journal checkpoint after restart
 
 [Linux journal cursor checkpoints]({{ '/wiki/linux-journal-cursor-checkpoint-evidence/' | relative_url }})
+
+## Follow a termination to the surviving core dump evidence
+
+[Linux core dump evidence]({{ '/wiki/linux-coredump-retention-evidence/' | relative_url }}) traces process termination, handler metadata and the availability of the memory image.

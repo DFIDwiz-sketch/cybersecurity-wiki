@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="485" viewBox="0 0 360 485" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">From process exit to independent crash artifacts</title>
+  <desc id="desc">After a process termination, kernel checks and the collection route determine whether a handler can run. Journal metadata and a memory image have separate retention and access conditions.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#40566e"/>
+    </marker>
+  </defs>
+  <rect x="7" y="5" width="346" height="470" rx="15" fill="#edf5fe"/>
+  <path d="M180 195 V229" fill="none" stroke="#40566e" stroke-width="2"/>
+  <g fill="none" stroke="#40566e" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 95 V122"/>
+    <path d="M180 229 H93 V267"/>
+    <path d="M180 229 H267 V267"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#122840">
+    <rect x="42" y="25" width="276" height="70" rx="9" fill="#fff" stroke="#7690ad"/>
+    <text x="180" y="53" font-size="16" font-weight="700">Process termination</text>
+    <text x="180" y="74" font-size="12">Wait status and signal</text>
+    <rect x="42" y="125" width="276" height="70" rx="9" fill="#fff" stroke="#7690ad"/>
+    <text x="180" y="153" font-size="16" font-weight="700">Kernel and handler</text>
+    <text x="180" y="174" font-size="12">Dump eligibility and collection route</text>
+    <rect x="15" y="270" width="156" height="70" rx="9" fill="#e3f6ec" stroke="#7690ad"/>
+    <text x="93" y="298" font-size="14" font-weight="700">Journal metadata</text>
+    <text x="93" y="319" font-size="12">Crash context</text>
+    <rect x="189" y="270" width="156" height="70" rx="9" fill="#e3f6ec" stroke="#7690ad"/>
+    <text x="267" y="298" font-size="14" font-weight="700">Memory image</text>
+    <text x="267" y="319" font-size="12">Payload and access</text>
+    <rect x="37" y="379" width="286" height="66" rx="8" fill="#fff5e5" stroke="#9b7c56"/>
+    <text x="180" y="406" font-size="14" font-weight="700">Verify host, boot and time</text>
+    <text x="180" y="427" font-size="12">Retention can differ across both outputs</text>
+  </g>
+</svg>

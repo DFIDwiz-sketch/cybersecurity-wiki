@@ -85,3 +85,7 @@ Reviewed on 2026-12-08. The lab uses Bash 5.2 and Python 3.12. The Linux man-pag
 - [systemd 262 · Service settings and exit classification](https://www.freedesktop.org/software/systemd/man/262/systemd.service.html#SuccessExitStatus=)
 - [systemd 262 · Process exit and service result fields](https://www.freedesktop.org/software/systemd/man/262/systemd.exec.html)
 - [Linux kernel · cgroup v2 memory events](https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html#memory-interface-files)
+
+## Follow a termination to the surviving core dump evidence
+
+[Linux core dump evidence]({{ '/wiki/linux-coredump-retention-evidence/' | relative_url }}) traces process termination, handler metadata and the availability of the memory image.

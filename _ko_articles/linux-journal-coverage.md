@@ -120,3 +120,7 @@ systemd 257에서 `Storage=volatile`은 `/run/log/journal`에 저장합니다. �
 ## 저널 수집기 재시작 뒤 체크포인트 조사
 
 [Linux 저널 커서와 체크포인트]({{ '/ko/wiki/linux-journal-cursor-checkpoint-evidence/' | relative_url }})
+
+## 종료 뒤 코어 덤프 자료 확인하기
+
+[Linux 코어 덤프 조사]({{ '/ko/wiki/linux-coredump-retention-evidence/' | relative_url }})에서 종료 상태, 처리기 메타데이터와 메모리 이미지의 접근 가능 여부를 구분합니다.

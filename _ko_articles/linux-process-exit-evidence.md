@@ -85,3 +85,7 @@ python3 linux-process-exit-lab.py
 - [systemd 262 · 서비스 설정과 종료 분류](https://www.freedesktop.org/software/systemd/man/262/systemd.service.html#SuccessExitStatus=)
 - [systemd 262 · 프로세스 종료와 서비스 결과 필드](https://www.freedesktop.org/software/systemd/man/262/systemd.exec.html)
 - [Linux 커널 · cgroup v2 메모리 이벤트](https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html#memory-interface-files)
+
+## 종료 뒤 코어 덤프 자료 확인하기
+
+[Linux 코어 덤프 조사]({{ '/ko/wiki/linux-coredump-retention-evidence/' | relative_url }})에서 종료 상태, 처리기 메타데이터와 메모리 이미지의 접근 가능 여부를 구분합니다.
