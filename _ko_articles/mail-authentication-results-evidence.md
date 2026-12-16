@@ -10,6 +10,8 @@ translation_url: /wiki/mail-authentication-results-evidence/
 
 **학습 목표.** 메일 원본과 수신 기록을 읽고 어느 서버가 어떤 신원을 검사했는지, 확보한 증거로 어디까지 말할 수 있는지 설명합니다. SPF·DKIM·DMARC의 기본 원리는 [이메일 발신자 인증]({{ '/ko/wiki/mail-auth-evidence/' | relative_url }})에서 먼저 살펴보세요. 앞서 메일을 처리한 서버의 판단이 중요하다면 [ARC와 전달 메일]({{ '/ko/wiki/arc-forwarding-evidence/' | relative_url }})로 이어집니다.
 
+어느 릴레이까지 독립 증거로 경로를 확인할 수 있는지는 [SMTP Received 헤더와 수신 로그 대조]({{ '/ko/wiki/smtp-received-trace-evidence/' | relative_url }})에서 이어서 살펴보세요.
+
 ## 1. 인증 결과는 무엇을 알려 주나요?
 
 `Authentication-Results`는 수신 측의 인증 검사 결과를 메시지 헤더에 담은 기록입니다. 맨 앞의 **인증 서비스 식별자**(`authserv-id`)는 이 결과를 작성했다고 주장하는 서비스의 이름입니다. 호스트 이름이나 도메인처럼 보이는 경우가 많습니다. 조직에서 승인한 식별자 목록과 메일이 실제로 들어온 경로를 함께 확인하세요.

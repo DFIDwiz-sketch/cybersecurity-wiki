@@ -10,6 +10,8 @@ translation_url: /ko/wiki/smtp-delivery-evidence/
 
 **Learning goal.** A sender says a message was sent and the recipient says it never arrived. Reconstruct the last verified step for that recipient. Identify which server has the next piece of evidence and what the existing records establish.
 
+To determine which relays you can verify independently, follow [SMTP Received headers and corroborated mail hops]({{ '/wiki/smtp-received-trace-evidence/' | relative_url }}).
+
 ## 1. What happens on one SMTP hop?
 
 A **mail transfer agent** (MTA) sends or receives messages using the Simple Mail Transfer Protocol (SMTP). A **hop** is one transfer between two systems. An outgoing relay, an inbound security gateway and a mailbox transport can each keep their own records. A **queue** holds messages that a system has stored for its next action. A **queue ID** identifies an entry within a particular queueing system. The **envelope** contains the return address and recipients used for transfer. These values can differ from the visible From and To fields in the message.

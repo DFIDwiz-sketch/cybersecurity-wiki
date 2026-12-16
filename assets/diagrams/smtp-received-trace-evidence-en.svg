@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Received fields and the receiver trust boundary</title>
+  <desc id="description">Corroborate the mailbox and gateway with independent receive records. Treat earlier claims as unverified until there is separate evidence.</desc>
+  <rect width="360" height="330" rx="11" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="15" y="20" width="330" height="68" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="29" y="47" font-size="17" font-weight="700">Mailbox transport</text>
+    <text x="29" y="71" font-size="14">MB02 · 09:00:09Z · corroborated</text>
+    <rect x="15" y="111" width="330" height="68" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="29" y="138" font-size="17" font-weight="700">Receiving gateway</text>
+    <text x="29" y="162" font-size="14">ED01 · 09:00:04Z · corroborated</text>
+    <rect x="15" y="242" width="330" height="68" rx="10" fill="#fef3c7" stroke="#92400e"/>
+    <text x="29" y="269" font-size="17" font-weight="700">Earlier trace text</text>
+    <text x="29" y="293" font-size="14">Upstream origin remains unverified</text>
+    <path d="M180 90v17m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <path d="M15 203h330" fill="none" stroke="#92400e" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="180" y="224" text-anchor="middle" font-size="13">Last independently confirmed receiver</text>
+  </g>
+</svg>

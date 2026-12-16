@@ -1,0 +1,99 @@
+---
+title: "SMTP Received Headers · Find the First Corroborated Mail Hop"
+description: "Read a mail trace without trusting a hostname or the oldest header, then compare eleven offline header and log observations."
+category: network
+tags: [SMTP, Email Security, Mail Headers, Exchange Online, Blue Team, DFIR]
+level: Beginner
+updated: "2026-12-17"
+translation_url: /ko/wiki/smtp-received-trace-evidence/
+---
+
+A suspicious email contains a chain of `Received` headers. An older line names your organisation's relay. The receiver's logs may instead show that the message arrived from an external gateway. Start with the original message, corroborate a hop on infrastructure whose logs you control or trust, and mark the point where independent evidence stops.
+
+## 1. Read what each field can tell you
+
+An SMTP **hop** is one handoff from a sending system to a receiving system. A receiving **mail transfer agent** (MTA) handling a message for delivery or further processing adds a trace field at the top. In a normally preserved chain, the newest added `Received` field is at the top and older fields are below it. Field values describe observations from each hop. They can also carry assertions already present when a receiver took delivery.
+
+| Field or clause | What to look for | Interpretation limit |
+| --- | --- | --- |
+| `from` | Name offered by the SMTP client and, when the receiver includes it, the address seen on the connection. | EHLO is a client claim. A logged peer can be a forwarder or proxy rather than the sender's device. Details in parentheses vary by implementation. |
+| `by` | Receiver named by the trace field. | Text alone does not authenticate who inserted the line. Verify it against the ingress and log source. |
+| `with` | Transport classification such as `ESMTP` or `ESMTPS`. | A corroborated `ESMTPS` field describes TLS on that hop. It does not establish end-to-end encryption or the human identity of the sender. |
+| `id` and optional `for` | Receiver-local identifier and, when present, the recorded recipient. | A queue ID must be scoped to the node and time. An optional `for` clause can be absent and is not an inventory of every envelope recipient. |
+| Timestamp after the trace separator | Receiver clock and timezone offset as recorded in the field. | Preserve the original text, normalize known offsets to UTC and investigate skew or malformed dates. Keep the original header order. |
+| `Date`, `Message-ID`, and `Return-Path` | Origination timestamp, message identifier and reverse-path evidence at final delivery respectively. | None alone identifies the actual SMTP peer or proves that someone read the message. A shared identifier needs other fields for correlation. |
+
+Read trace fields alongside [SMTP delivery evidence]({{ '/wiki/smtp-delivery-evidence/' | relative_url }}) for per-recipient outcomes, and [Authentication-Results]({{ '/wiki/mail-authentication-results-evidence/' | relative_url }}) for the separate question of which system recorded SPF, DKIM or DMARC.
+
+## 2. Walk a normal handoff and locate the boundary
+
+In this fictional example, a partner relay hands one message to the receiver's gateway, which then passes it to an internal mailbox transport. The text is shown in the order found in the message.
+
+~~~text
+Received: from edge.receiver.test (edge.receiver.test [192.0.2.20])
+ by mailbox.receiver.test with ESMTP id MB02; Thu, 17 Dec 2026 18:00:09 +0900
+Received: from relay.partner.test (relay.partner.test [198.51.100.40])
+ by edge.receiver.test with ESMTP id ED01; Thu, 17 Dec 2026 09:00:04 +0000
+~~~
+
+1. At the later hop, the mailbox transport receives from the gateway and records `MB02`. The displayed offset converts to `09:00:09Z`. Compare the receiver, queue or trace identifier, peer and approved envelope-recipient evidence with its logs.
+2. At the earlier hop, the trusted gateway's receive event corroborates `ED01` and the peer `198.51.100.40`. This peer represents the adjacent SMTP connection observed by that gateway in the example.
+3. The receiver does not independently observe the partner's earlier path. A line below `ED01` that names a familiar internal host remains an unverified claim until independently corroborated. For an authorised partner investigation, ask for the partner's receive or delivery record and a bounded time window.
+
+<figure>
+  <img src="{{ '/assets/diagrams/smtp-received-trace-evidence-en.svg' | relative_url }}" alt="The newest mailbox Received line and the older gateway line each align with their own logs. Below the gateway boundary an older upstream claim remains unverified." width="360" height="330">
+  <figcaption>Start at the receiver you can corroborate, then work backward while independent evidence is available.</figcaption>
+</figure>
+
+## 3. Distinguish an unverified path from a delivery failure
+
+A message can carry earlier trace text supplied upstream. A familiar hostname, plausible local queue ID or old timestamp does not make it a record generated by your gateway. Conversely, an unverified hop can arise from an ordinary cloud filtering service or forwarding boundary where you have no logs. A proxy may expose either its own address or information about the original connection, depending on the design and trusted connector configuration.
+
+A negative elapsed time between apparently adjacent hops can reflect clock skew, offset handling, malformed text or mismatched messages. Preserve the signed offset, compare each hop with its own log and validate clock health before interpreting delay. A fixed time window used in a lab is not a production rule. A trace without a local receive record does not by itself establish a broken connector, a delivery failure or intrusion. Review retention, routing and acquisition coverage first.
+
+## 4. Collect, correlate and respond
+
+| Evidence source | Minimum useful fields | What to verify |
+| --- | --- | --- |
+| Original message or faithful server export | Raw header order, export location and time, total byte size and SHA-256 of the acquired file when appropriate. | A screenshot or a forwarded copy can alter the visible trace. Keep the original restricted and work from a copy. |
+| Receiving gateway or relay log | UTC event time, receiving node and tenant, peer address and any proxy context, SMTP event or outcome, queue/trace ID and approved envelope recipient. | Confirm which node wrote the log. Search a bounded interval and check whether IDs are reused or have changed across hops. |
+| Mail service trace | Tenant, time window, message and service identifiers, recipient, available event and delivery status. | Verify field definitions and report type. An accepted transport event differs from delivery and user interaction. |
+
+For Exchange Online, use an authorised **Exchange admin center message trace** and the appropriate Summary or detailed report. Search by recipient and a bounded period. Export report-specific identifiers such as the Internet message ID or Network Message ID when available and record the report context. Microsoft documents different fields and granularity per report, so verify the result you actually obtained. The service trace is not a packet capture and some routes or gateway details require separate records.
+
+For monitoring, compare external peers at an approved receive connector against the expected relay inventory. Preserve UTC time, service or queue ID, disposition and the relevant change record. Consider new providers, failover, forwarding and normal relay rotation before escalation. If a suspicious message has independent corroborating evidence, use approved message quarantine and scope the affected recipients, then correlate with safe analysis of links or [attachment metadata and hashes]({{ '/wiki/email-mime-attachment-evidence/' | relative_url }}). Avoid public attribution from a trace field or a single IP address.
+
+## 5. Run the offline header and log drill
+
+[Download the Python exercise]({{ '/assets/labs/smtp-received-trace-evidence.py' | relative_url }}). Python 3.8+ is sufficient. The standard-library parser reads built-in fictional data. It sends no mail, performs no DNS or network requests and opens no attachment. The simplified clause parser accepts only the example's IPv4 layout.
+
+~~~sh
+python3 smtp-received-trace-evidence.py
+~~~
+
+| Checks | Expected observations |
+| --- | --- |
+| 1–3 | Preserve the folded header order and convert `+0900` to UTC. |
+| 4–6 | Corroborate mailbox and gateway independently. Leave the older, familiar-name claim unverified. |
+| 7–11 | Missing logs, a wrong peer, a wrong envelope recipient and a time outside the fixture window remain unverified. Multiple candidates remain ambiguous. |
+
+In case 9, the envelope recipient comes from the acquisition context, not the visible `To` field. When a result differs, inspect the original field order, timezone and log joins. The two-second tolerance is used only to keep the synthetic exercise deterministic. The eleven checks ran under Python 3.12.16. Exchange Online, vendor-specific header formats, proxies and live SMTP forwarding were reviewed or discussed as context and were outside execution verification.
+
+## 6. Check your understanding
+
+1. **Which side of the trace is newest?** A normal SMTP receiver prepends its field. Preserve this order even if clock readings appear out of sequence.
+2. **Does a familiar `by` name prove your gateway saw the message?** No. Match the field to independent gateway evidence, including the receiver, scoped identifier, peer, time and relevant recipient.
+3. **Is the corroborated ingress IP the sender's device?** It establishes the observed adjacent peer under the documented connector model. An intermediate relay can terminate that connection.
+4. **Two candidate log rows match. What do you report?** Keep the match ambiguous, collect disambiguating per-recipient or service identifiers, and state any coverage gap.
+
+Completion means recording all eleven outcomes and drawing a boundary between the independently confirmed path and unsupported earlier claims in an incident note.
+
+## Official references
+
+Reviewed 2026-12-17.
+
+- [RFC 5321 §4.4](https://www.rfc-editor.org/rfc/rfc5321.html#section-4.4) and [RFC 5322 §3.6.7](https://www.rfc-editor.org/rfc/rfc5322.html#section-3.6.7) · October 2008 SMTP trace and message-format baselines.
+- [IETF SMTP revision draft 45](https://datatracker.ietf.org/doc/draft-ietf-emailcore-rfc5321bis/45/) · December 2026 revision. Datatracker listed the work as an active Internet-Draft at review.
+- [RFC 3848](https://www.rfc-editor.org/rfc/rfc3848.html) · July 2004 registration of `with` transport types.
+- [Microsoft Learn Exchange Online message trace](https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac) · Current report types and identifiers.
+- [Python 3.12 email parser](https://docs.python.org/3.12/library/email.parser.html) and [email utilities](https://docs.python.org/3.12/library/email.utils.html) · Header parsing and date handling for the executed version series.

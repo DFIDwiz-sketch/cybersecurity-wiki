@@ -10,6 +10,8 @@ translation_url: /ko/wiki/mail-authentication-results-evidence/
 
 **Learning goal.** Given an original mail export and a receipt record, identify which receiver evaluated the message, which identity it evaluated, and what the evidence supports. Start with [email sender authentication]({{ '/wiki/mail-auth-evidence/' | relative_url }}) for SPF, DKIM and DMARC. Continue with [ARC and forwarding]({{ '/wiki/arc-forwarding-evidence/' | relative_url }}) when an earlier handler's assessment matters.
 
+To determine which relays you can verify independently, follow [SMTP Received headers and corroborated mail hops]({{ '/wiki/smtp-received-trace-evidence/' | relative_url }}).
+
 ## 1. What an authentication result tells you
 
 `Authentication-Results` is a receiver-side report carried in the message headers. The first value, the **authentication service identifier** (`authserv-id`), names the service claiming to have written it. It often resembles a host or domain name. Check your organization's approved service identifiers and mail routes to interpret it.
