@@ -201,3 +201,7 @@ Read [Password Storage Evidence]({{ '/wiki/password-storage-evidence/' | relativ
 ## Follow signed route-origin authorizations
 
 [BGP route origin validation and RPKI evidence]({{ '/wiki/bgp-rpki-origin-evidence/' | relative_url }})
+
+## Continue with authenticated symmetric encryption
+
+[Verify AES-GCM nonces, AAD and authentication tags]({{ '/wiki/aes-gcm-aad-evidence/' | relative_url }})

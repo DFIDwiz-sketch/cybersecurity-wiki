@@ -201,3 +201,7 @@ OpenSSL이 없으면 정상적인 시스템 설치 절차로 지원 버전을 �
 ## 서명된 경로 출발지 권한 따라가기
 
 [BGP 경로 출발지 검증과 RPKI 증거]({{ '/ko/wiki/bgp-rpki-origin-evidence/' | relative_url }})
+
+## 인증된 대칭 암호화로 이어가기
+
+[AES-GCM 논스·AAD·인증 태그 검증]({{ '/ko/wiki/aes-gcm-aad-evidence/' | relative_url }})

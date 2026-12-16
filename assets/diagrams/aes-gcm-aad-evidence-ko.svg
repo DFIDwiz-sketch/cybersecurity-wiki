@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="289" viewBox="0 0 360 289" role="img" aria-labelledby="heading detail" xml:lang="ko">
+  <title id="heading">AES-GCM 입력과 인증 판단</title>
+  <desc id="detail">송신자가 암호문과 태그를 만들면 수신자는 동일한 입력으로 검증하고 성공한 경우에만 평문을 사용합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="287" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="45" y="12" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="32" font-weight="700">송신자가 암호화하고 인증</text>
+    <text x="180" y="49" font-size="11">비밀키, 고유 논스, AAD, 평문</text>
+    <rect x="45" y="82" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="102" font-weight="700">전달된 레코드와 문맥</text>
+    <text x="180" y="119" font-size="11">논스, 암호문, 태그와 별도로 참조할 AAD</text>
+    <rect x="45" y="152" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="172" font-weight="700">수신자가 태그 검증</text>
+    <text x="180" y="189" font-size="11">일치하는 키와 정확한 AAD 사용</text>
+    <rect x="12" y="224" width="161" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="92.5" y="244" font-weight="700">검증 성공</text>
+    <text x="92.5" y="261" font-size="11">평문 사용</text>
+    <rect x="187" y="224" width="161" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="267.5" y="244" font-weight="700">검증 실패</text>
+    <text x="267.5" y="261" font-size="11">평문을 내보내지 않음</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 62v18"/><path d="M180 132v18"/>
+    <path d="M180 202v10H93v10"/><path d="M180 202v10h87v10"/>
+  </g>
+</svg>

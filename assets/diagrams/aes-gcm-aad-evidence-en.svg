@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="289" viewBox="0 0 360 289" role="img" aria-labelledby="heading detail" xml:lang="en">
+  <title id="heading">AES-GCM inputs and authentication decision</title>
+  <desc id="detail">Sender encrypts and tags. Receiver verifies the matching context and accepts or rejects.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="287" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="45" y="12" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="32" font-weight="700">Sender encrypts and authenticates</text>
+    <text x="180" y="49" font-size="11">Secret key, unique nonce, AAD and plaintext</text>
+    <rect x="45" y="82" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="102" font-weight="700">Record plus context</text>
+    <text x="180" y="119" font-size="11">Nonce, ciphertext, tag and separately available AAD</text>
+    <rect x="45" y="152" width="270" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="172" font-weight="700">Receiver checks authentication</text>
+    <text x="180" y="189" font-size="11">Use the matching key and exact AAD</text>
+    <rect x="12" y="224" width="161" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="92.5" y="244" font-weight="700">Verification passes</text>
+    <text x="92.5" y="261" font-size="11">Release plaintext</text>
+    <rect x="187" y="224" width="161" height="49" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="267.5" y="244" font-weight="700">Verification fails</text>
+    <text x="267.5" y="261" font-size="11">Withhold plaintext</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 62v18"/><path d="M180 132v18"/>
+    <path d="M180 202v10H93v10"/><path d="M180 202v10h87v10"/>
+  </g>
+</svg>
