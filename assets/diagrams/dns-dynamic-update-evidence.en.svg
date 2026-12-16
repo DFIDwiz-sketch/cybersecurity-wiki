@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Follow DNS UPDATE from request to observed data</title>
+  <desc id="desc">Request. One zone, prerequisites and changes. Authority. Authenticate sender, apply policy, check conditions. Primary answer. Record outcome, then check the served RRset. Other vantage points. Compare secondary, then recursive resolver</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v26m-6-7 6 7 6-7M180 195v26m-6-7 6 7 6-7M180 295v26m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">Request</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">One zone, prerequisites and changes</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">Authority</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">Authenticate sender, apply policy, check conditions</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">Primary answer</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">Record outcome, then check the served RRset</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">Other vantage points</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">Compare secondary, then recursive resolver</text>
+  </g>
+</svg>

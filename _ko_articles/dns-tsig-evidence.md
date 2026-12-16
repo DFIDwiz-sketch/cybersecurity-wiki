@@ -10,6 +10,8 @@ translation_url: /wiki/dns-tsig-evidence/
 
 **학습 경로** · [SOA 일련번호와 존 반영 추적]({{ '/ko/wiki/dns-soa-serial-evidence/' | relative_url }}) → TSIG 트랜잭션 인증 · [DNSSEC 응답 검증]({{ '/ko/wiki/dnssec-validation-evidence/' | relative_url }}).
 
+레코드를 쓰는 경우는 [DNS 동적 업데이트와 실제 제공 레코드]({{ '/ko/wiki/dns-dynamic-update-evidence/' | relative_url }})에서 이어서 확인합니다.
+
 키를 교체한 뒤 승인된 보조 서버의 존이 갱신되지 않습니다. 주 서버에는 `NOTAUTH`가 남았고 패킷에도 TSIG 레코드가 있습니다. 이전 키 이름으로 요청했거나, 메시지 검증이 실패했거나, 허용 시간 범위를 벗어났을 수 있습니다. 먼저 인증 결과를 좁히고, 그다음 전송 권한, 전송 완료와 보조 서버가 실제로 제공하는 리비전을 확인하세요.
 
 <figure style="margin-inline: 0">

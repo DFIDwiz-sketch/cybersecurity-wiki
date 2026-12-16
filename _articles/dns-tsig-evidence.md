@@ -10,6 +10,8 @@ translation_url: /ko/wiki/dns-tsig-evidence/
 
 **Learning path** · [SOA serials and zone convergence]({{ '/wiki/dns-soa-serial-evidence/' | relative_url }}) → TSIG transaction authentication · [DNSSEC answer validation]({{ '/wiki/dnssec-validation-evidence/' | relative_url }}).
 
+For write operations, continue with [DNS Dynamic Update and published records]({{ '/wiki/dns-dynamic-update-evidence/' | relative_url }}).
+
 An authorized secondary stopped updating after a key rotation. The primary recorded `NOTAUTH`, and a capture shows a TSIG resource record. The request might have named a retired key, failed integrity checks or fallen outside the permitted time window. Start with the specific authentication result, then verify authorization, transfer completion and the revision served by the secondary.
 
 <figure style="margin-inline: 0">

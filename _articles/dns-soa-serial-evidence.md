@@ -10,6 +10,8 @@ translation_url: /ko/wiki/dns-soa-serial-evidence/
 
 An approved DNS change moves an application to a new address. Some clients still see the old address. Start by asking whether the authoritative servers publish the same zone revision and record. Then examine what a recursive resolver retained. These are different clocks and different evidence sources.
 
+Review [DNS Dynamic Update]({{ '/wiki/dns-dynamic-update-evidence/' | relative_url }}) for evidence that a write was accepted before tracking how the revision became visible.
+
 ## 1. What an SOA serial represents
 
 A **zone** is a portion of DNS under one administrative authority. An **authoritative server** answers from that zone's data. A **primary** obtains the zone through its source of changes, such as a managed configuration or updates. A **secondary** obtains its copy by zone transfer. A hidden primary may be visible only to infrastructure that needs it. The topology in your inventory and transfer configuration is the best evidence of where a secondary actually obtains data.
