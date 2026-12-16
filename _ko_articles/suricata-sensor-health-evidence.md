@@ -93,3 +93,7 @@ python3 suricata-sensor-health-evidence.py
 - [Suricata 다운로드와 릴리스 날짜](https://suricata.io/download/)
 - [Suricata 8.0.8 통계와 캡처 방식](https://docs.suricata.io/en/suricata-8.0.8/performance/statistics.html), [8.0.8 YAML 설정과 경보 큐](https://docs.suricata.io/en/suricata-8.0.8/configuration/suricata-yaml.html)
 - [Suricata 8.0.5 EVE 출력 설정](https://docs.suricata.io/en/suricata-8.0.5/output/eve/eve-json-output.html), [8.0.8 명령줄 옵션](https://docs.suricata.io/en/suricata-8.0.8/command-line-options.html)
+
+## 튜닝 후 경보 출력 확인하기
+
+[Suricata 경보 제한과 억제 조사]({{ '/ko/wiki/suricata-alert-threshold-evidence/' | relative_url }})

@@ -93,3 +93,7 @@ Reviewed 2026-11-26. Statistics and configuration use the Suricata 8.0.8 stable 
 - [Suricata downloads and release dates](https://suricata.io/download/)
 - [Suricata 8.0.8 statistics and capture modes](https://docs.suricata.io/en/suricata-8.0.8/performance/statistics.html) and [8.0.8 YAML configuration and alert queue](https://docs.suricata.io/en/suricata-8.0.8/configuration/suricata-yaml.html)
 - [Suricata 8.0.5 EVE output configuration](https://docs.suricata.io/en/suricata-8.0.5/output/eve/eve-json-output.html) and [8.0.8 command-line options](https://docs.suricata.io/en/suricata-8.0.8/command-line-options.html)
+
+## Check alert output after tuning
+
+[Suricata alert thresholding and suppression]({{ '/wiki/suricata-alert-threshold-evidence/' | relative_url }})
