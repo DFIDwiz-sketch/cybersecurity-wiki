@@ -119,3 +119,7 @@ Compare cumulative ACK progress with selective blocks in [TCP ACK and SACK evide
 [TCP keepalive evidence]({{ '/wiki/tcp-keepalive-evidence/' | relative_url }}) explains how to attribute a timeout to the socket, the application or an intermediary.
 
 [TCP timestamp option evidence]({{ '/wiki/tcp-timestamp-option-evidence/' | relative_url }}) explains how to separate endpoint ticks from capture time and interpret a delayed ACK.
+
+## Read explicit congestion signals
+
+[TCP ECN congestion marks and feedback]({{ '/wiki/tcp-ecn-evidence/' | relative_url }})

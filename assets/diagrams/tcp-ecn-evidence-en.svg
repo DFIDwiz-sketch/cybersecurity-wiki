@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="heading detail" xml:lang="en">
+  <title id="heading">Classic TCP ECN stages</title><desc id="detail">An ECT packet is seen at A. A queue can mark CE before B. The receiver echoes congestion, and the sender signals its response.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="358" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="35" y="12" width="290" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="33" font-weight="700">Sender emits ECT data</text>
+    <text x="180" y="51" font-size="11">Capture A sees ECT(0)</text>
+    <rect x="35" y="83" width="290" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="104" font-weight="700">Queue can mark congestion</text>
+    <text x="180" y="122" font-size="11">IP ECN changes to CE</text>
+    <rect x="35" y="154" width="290" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="175" font-weight="700">Receiver sees marked data</text>
+    <text x="180" y="193" font-size="11">Capture B sees CE</text>
+    <rect x="35" y="225" width="290" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="246" font-weight="700">Receiver sends ACK with ECE</text>
+    <text x="180" y="264" font-size="11">Feedback travels to the sender</text>
+    <rect x="35" y="296" width="290" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="317" font-weight="700">Sender may signal CWR</text>
+    <text x="180" y="335" font-size="11">Check actual response at the endpoint</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 65v16"/>
+    <path d="M180 136v16"/>
+    <path d="M180 207v16"/>
+    <path d="M180 278v16"/>
+  </g>
+</svg>
