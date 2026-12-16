@@ -200,3 +200,7 @@ Follow the DNS Tree Walk to find an applicable policy and see why its domain can
 ## Follow a DKIM key rollover
 
 [DKIM selector rotation]({{ '/wiki/dkim-selector-rotation-evidence/' | relative_url }})
+
+## Continue with the attachment bytes
+
+[Investigate email MIME attachments and compare decoded hashes]({{ '/wiki/email-mime-attachment-evidence/' | relative_url }})

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-labelledby="heading detail" xml:lang="ko">
+  <title id="heading">메일에서 계산하는 두 가지 해시</title>
+  <desc id="detail">메일 전체 파일을 해시하고, 별도로 선택한 MIME 파트의 전송 인코딩을 해제한 바이트를 해시합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="298" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">
+    <rect x="60" y="12" width="240" height="50" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="32" font-weight="700">수집한 .eml 파일</text>
+    <text x="180" y="49" font-size="11">내보낸 바이트 보존</text>
+    <rect x="13" y="93" width="158" height="50" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="92" y="113" font-weight="700">전체 파일 해시</text>
+    <text x="92" y="130" font-size="11">메시지 SHA-256</text>
+    <rect x="189" y="93" width="158" height="50" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="268" y="113" font-weight="700">MIME 구조 파싱</text>
+    <text x="268" y="130" font-size="11">선택한 파트 위치 기록</text>
+    <rect x="189" y="163" width="158" height="50" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="268" y="183" font-weight="700">전송 인코딩 해제</text>
+    <text x="268" y="200" font-size="11">디코딩한 바이트 유지</text>
+    <rect x="189" y="233" width="158" height="50" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="268" y="253" font-weight="700">디코딩 결과 해시</text>
+    <text x="268" y="270" font-size="11">첨부파일 SHA-256</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 63v12H92v16"/>
+    <path d="M180 63v12h88v16"/>
+    <path d="M268 144v17"/>
+    <path d="M268 214v17"/>
+  </g>
+</svg>

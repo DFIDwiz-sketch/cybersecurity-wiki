@@ -200,3 +200,7 @@ DNS 트리 워크를 따라 적용할 정책을 찾고, 정책의 도메인과 �
 ## DKIM 키 교체 이어서 조사하기
 
 [DKIM 선택자 교체]({{ '/ko/wiki/dkim-selector-rotation-evidence/' | relative_url }})
+
+## 첨부파일 바이트 조사로 이어가기
+
+[이메일 MIME 첨부파일과 디코딩한 해시 조사]({{ '/ko/wiki/email-mime-attachment-evidence/' | relative_url }})
