@@ -85,3 +85,7 @@ python3 kubernetes-hpa-scale-evidence.py
 - 상태 조건의 의미. [HPA 실습 문서](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale-walkthrough/)
 - Deployment와 준비 상태. [Kubernetes Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 - 감사 단계와 수준. [Kubernetes API 감사](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
+
+## 복제본 수에서 새 버전 배포 조사로 이어가기
+
+[Deployment 롤아웃 리비전과 요청을 처리한 Pod 확인하기]({{ '/ko/wiki/kubernetes-deployment-rollout-evidence/' | relative_url }}).

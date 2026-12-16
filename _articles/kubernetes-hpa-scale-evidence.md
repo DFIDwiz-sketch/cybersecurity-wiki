@@ -85,3 +85,7 @@ Reviewed 2026-12-14. Scope covers `autoscaling/v2` and the current Kubernetes up
 - Status conditions and their interpretation. [HPA walkthrough](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale-walkthrough/)
 - Deployment and readiness lifecycle. [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 - Audit stages and levels. [Kubernetes Auditing](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/)
+
+## Continue from capacity to a release
+
+[Verify the Deployment rollout revision and serving Pods]({{ '/wiki/kubernetes-deployment-rollout-evidence/' | relative_url }}).

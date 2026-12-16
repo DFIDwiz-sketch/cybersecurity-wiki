@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="353" viewBox="0 0 360 353" role="img" aria-labelledby="heading detail" xml:lang="ko">
+  <title id="heading">Deployment 롤아웃 확인 지점</title>
+  <desc id="detail">API가 수락한 템플릿을 컨트롤러가 관측합니다. ReplicaSet과 Pod가 바뀐 뒤 가용성과 요청 결과를 확인합니다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="351" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#0f172a">
+    <rect x="24" y="13" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="33" font-weight="700">API가 템플릿 변경 수락</text>
+    <text x="180" y="51" font-size="12">UID, 세대와 승인된 템플릿 확인</text>
+    <rect x="24" y="82" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="102" font-weight="700">컨트롤러가 목표 상태 관측</text>
+    <text x="180" y="120" font-size="12">세대와 대상 리비전 비교</text>
+    <rect x="24" y="151" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="171" font-weight="700">ReplicaSet이 Pod 교체</text>
+    <text x="180" y="189" font-size="12">컨트롤러 소유자 UID로 연결</text>
+    <rect x="24" y="220" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="240" font-weight="700">새 Pod의 가용성 확인</text>
+    <text x="180" y="258" font-size="12">활성·업데이트·가용 복제본 수 비교</text>
+    <rect x="24" y="289" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="309" font-weight="700">관측한 요청 확인</text>
+    <text x="180" y="327" font-size="12">응답한 Pod를 목표 리비전과 연결</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 66v14"/>
+    <path d="M180 135v14"/>
+    <path d="M180 204v14"/>
+    <path d="M180 273v14"/>
+  </g>
+</svg>

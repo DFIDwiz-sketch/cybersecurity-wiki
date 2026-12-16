@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="353" viewBox="0 0 360 353" role="img" aria-labelledby="heading detail" xml:lang="en">
+  <title id="heading">Deployment rollout checkpoints</title>
+  <desc id="detail">An accepted template change is observed by the controller. ReplicaSets and Pods change before readiness and request results can be checked.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="358" height="351" rx="12" fill="#ebf5f2" stroke="#64748b"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#0f172a">
+    <rect x="24" y="13" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="33" font-weight="700">API accepts template change</text>
+    <text x="180" y="51" font-size="12">Check UID, generation and approved template</text>
+    <rect x="24" y="82" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="102" font-weight="700">Controller observes desired state</text>
+    <text x="180" y="120" font-size="12">Match generation and intended revision</text>
+    <rect x="24" y="151" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="171" font-weight="700">ReplicaSets replace Pods</text>
+    <text x="180" y="189" font-size="12">Join controller owner UIDs</text>
+    <rect x="24" y="220" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="240" font-weight="700">Check new Pod availability</text>
+    <text x="180" y="258" font-size="12">Compare active, updated and available counts</text>
+    <rect x="24" y="289" width="312" height="51" rx="8" fill="#f8fafc" stroke="#64748b"/>
+    <text x="180" y="309" font-weight="700">Confirm an observed request</text>
+    <text x="180" y="327" font-size="12">Match the serving Pod to the target revision</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M180 66v14"/>
+    <path d="M180 135v14"/>
+    <path d="M180 204v14"/>
+    <path d="M180 273v14"/>
+  </g>
+</svg>
