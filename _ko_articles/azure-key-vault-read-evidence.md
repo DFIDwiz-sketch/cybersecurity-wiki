@@ -130,3 +130,7 @@ python3 azure-key-vault-read-evidence.py
 [Azure Key Vault 복구 조사]({{ '/ko/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
 
 [Entra 서비스 주체 자격 증명 교체]({{ '/ko/wiki/entra-service-principal-credential-evidence/' | relative_url }})에서 앱 고유 자격 증명의 등록, 로그인에서 관측한 사용, 리소스 작업의 결과를 연결하는 방법을 학습합니다.
+
+## Azure 리소스 역할의 임시 활성화 추적하기
+
+[Azure PIM 리소스 역할 조사]({{ '/ko/wiki/azure-pim-resource-role-evidence/' | relative_url }})에서 활성화 요청, 기간이 정해진 할당, 별도의 리소스 작업 결과를 대조합니다.

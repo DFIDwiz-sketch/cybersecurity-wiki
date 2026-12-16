@@ -149,3 +149,7 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 ## 디바이스 코드 로그인 조사하기
 
 [OAuth 디바이스 코드 조사]({{ '/ko/wiki/oauth-device-code-evidence/' | relative_url }})에서 현재 로그인 방식, 세션이 시작된 방식, 리소스 감사 결과를 구분합니다.
+
+## Azure 리소스 역할의 임시 활성화 추적하기
+
+[Azure PIM 리소스 역할 조사]({{ '/ko/wiki/azure-pim-resource-role-evidence/' | relative_url }})에서 활성화 요청, 기간이 정해진 할당, 별도의 리소스 작업 결과를 대조합니다.

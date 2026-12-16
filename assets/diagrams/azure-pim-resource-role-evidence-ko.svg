@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="490" viewBox="0 0 360 490" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">Azure PIM 활성화와 리소스 증거</title>
+  <desc id="desc">역할 활성화 자격으로 요청을 제출합니다. 정책에 따라 기간이 정해진 할당이 생길 수 있습니다. 리소스는 작업 결과를 별도로 기록합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#40576f"/>
+    </marker>
+  </defs>
+  <rect x="9" y="8" width="342" height="474" rx="14" fill="#eff5fc"/>
+  <g stroke="#40576f" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 85 V134"/>
+    <path d="M180 201 V250"/>
+    <path d="M180 317 V366"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#152b43">
+    <rect x="41" y="21" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="48" font-size="16" font-weight="700" text-anchor="middle">활성화 자격</text>
+    <text x="180" y="68" font-size="13" text-anchor="middle">주체·역할·범위</text>
+    <rect x="41" y="137" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="164" font-size="16" font-weight="700" text-anchor="middle">활성화 요청</text>
+    <text x="180" y="184" font-size="13" text-anchor="middle">정책·승인·요청 상태</text>
+    <rect x="41" y="253" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="280" font-size="16" font-weight="700" text-anchor="middle">활성 할당</text>
+    <text x="180" y="300" font-size="13" text-anchor="middle">연결된 인스턴스와 UTC 기간</text>
+    <rect x="41" y="369" width="278" height="64" rx="8" fill="#e1f7ea" stroke="#748ba3"/>
+    <text x="180" y="396" font-size="16" font-weight="700" text-anchor="middle">리소스 작업</text>
+    <text x="180" y="416" font-size="13" text-anchor="middle">호출자·리소스·결과</text>
+    <text x="193" y="114" font-size="13">요청</text>
+    <text x="193" y="230" font-size="13">부여</text>
+    <text x="193" y="346" font-size="13">판정</text>
+  </g>
+</svg>

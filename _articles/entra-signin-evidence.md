@@ -149,3 +149,7 @@ Continue with [Entra service principal credential rotation]({{ '/wiki/entra-serv
 ## Investigate a device-code sign-in
 
 [OAuth device code evidence]({{ '/wiki/oauth-device-code-evidence/' | relative_url }}) separates the current sign-in, the original session flow and the resource audit outcome.
+
+## Trace a temporary Azure resource-role activation
+
+[Azure PIM resource-role evidence]({{ '/wiki/azure-pim-resource-role-evidence/' | relative_url }}) follows an activation request to its timed assignment and the separate resource outcome.

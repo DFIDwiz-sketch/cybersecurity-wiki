@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="490" viewBox="0 0 360 490" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Azure PIM activation and resource evidence</title>
+  <desc id="desc">Eligibility allows an activation request. Policy can lead to a time-limited assignment. The resource separately audits the outcome of a request.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#40576f"/>
+    </marker>
+  </defs>
+  <rect x="9" y="8" width="342" height="474" rx="14" fill="#eff5fc"/>
+  <g stroke="#40576f" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 85 V134"/>
+    <path d="M180 201 V250"/>
+    <path d="M180 317 V366"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#152b43">
+    <rect x="41" y="21" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="48" font-size="16" font-weight="700" text-anchor="middle">Eligible role</text>
+    <text x="180" y="68" font-size="13" text-anchor="middle">Principal, role, and scope</text>
+    <rect x="41" y="137" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="164" font-size="16" font-weight="700" text-anchor="middle">Activation request</text>
+    <text x="180" y="184" font-size="13" text-anchor="middle">Policy, approval and request status</text>
+    <rect x="41" y="253" width="278" height="64" rx="8" fill="#fff" stroke="#748ba3"/>
+    <text x="180" y="280" font-size="16" font-weight="700" text-anchor="middle">Active assignment</text>
+    <text x="180" y="300" font-size="13" text-anchor="middle">Linked instance and UTC interval</text>
+    <rect x="41" y="369" width="278" height="64" rx="8" fill="#e1f7ea" stroke="#748ba3"/>
+    <text x="180" y="396" font-size="16" font-weight="700" text-anchor="middle">Resource operation</text>
+    <text x="180" y="416" font-size="13" text-anchor="middle">Caller, resource and result</text>
+    <text x="193" y="114" font-size="13">Request</text>
+    <text x="193" y="230" font-size="13">Grant</text>
+    <text x="193" y="346" font-size="13">Evaluate</text>
+  </g>
+</svg>

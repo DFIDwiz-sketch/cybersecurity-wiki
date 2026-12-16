@@ -130,3 +130,7 @@ If the caller is a managed identity, trace its workload assignments and match th
 [Azure Key Vault recovery evidence]({{ '/wiki/azure-key-vault-recovery-evidence/' | relative_url }})
 
 Continue with [Entra service principal credential rotation]({{ '/wiki/entra-service-principal-credential-evidence/' | relative_url }}) to connect app credential registration, observed sign-in use and the resource operation.
+
+## Trace a temporary Azure resource-role activation
+
+[Azure PIM resource-role evidence]({{ '/wiki/azure-pim-resource-role-evidence/' | relative_url }}) follows an activation request to its timed assignment and the separate resource outcome.
