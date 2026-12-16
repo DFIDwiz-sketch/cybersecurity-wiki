@@ -94,3 +94,7 @@ python3 compare-dacl.py training-4670.json
 - 이벤트 스키마와 감사 설정. [4670](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4670) · [4663](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4663) · [4907](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4907) · [Audit File System](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-file-system)
 - 설명자와 ACE 구조, 순서와 실제 접근 검사. [SDDL](https://learn.microsoft.com/en-us/windows/win32/secauthz/security-descriptor-string-format) · [ACE 형식](https://learn.microsoft.com/en-us/windows/win32/secauthz/ace-strings) · [AccessCheck](https://learn.microsoft.com/en-us/windows/win32/secauthz/how-dacls-control-access-to-an-object) · [null DACL과 빈 DACL](https://learn.microsoft.com/en-us/windows/win32/secauthz/null-dacls-and-empty-dacls)
 - 읽기 전용 PowerShell 명령. [Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.5) · [Get-Acl](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-acl?view=powershell-7.5)
+
+## 변경 뒤 파일 감사 범위 확인하기
+
+[Windows 이벤트 4907 조사]({{ '/ko/wiki/windows-4907-sacl-evidence/' | relative_url }})에서 객체 SACL 변경을 쓰기 시험 및 수집기 전달과 대조합니다.

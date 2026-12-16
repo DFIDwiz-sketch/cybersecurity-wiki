@@ -97,3 +97,7 @@ python3 windows_audit_4719_lab.py
 - [Microsoft Learn · 고급 감사 정책 구성](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration), [레거시 범주에 대한 우선순위 설정](https://learn.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/audit-force-audit-policy-subcategory-settings-to-override).
 - [Microsoft Learn · auditpol get](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-get), [auditpol list](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-list).
 - [Microsoft Learn · Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent).
+
+## 시스템 정책과 객체의 SACL 비교하기
+
+[Windows 이벤트 4907 조사]({{ '/ko/wiki/windows-4907-sacl-evidence/' | relative_url }})에서 객체 감사 설정과 원본·수집기 사이의 관측 범위를 확인합니다.

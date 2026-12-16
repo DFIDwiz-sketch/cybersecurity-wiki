@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" xml:lang="ko" role="img" aria-labelledby="title desc">
+  <title id="title">Windows 파일 감사 증거</title><desc id="desc">객체의 감사 설정 변경을 읽고, 실제 감사 정책과 원본 로그, 수집기 도착 여부를 확인합니다.</desc>
+  <rect width="380" height="366" rx="12" fill="#f7faff"/>
+  <g font-family="system-ui, sans-serif" fill="#142547">
+    <rect x="13" y="12" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="42" font-size="20" font-weight="700">이벤트 4907 읽기</text>
+    <text x="31" y="67" font-size="16">OldSd와 NewSd 대조</text>
+    <path d="M190 85v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="101" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="131" font-size="20" font-weight="700">실제로 적용된 감사 범위 확인</text>
+    <text x="31" y="156" font-size="16">호스트 정책과 해당 ACE</text>
+    <path d="M190 174v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="190" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="220" font-size="20" font-weight="700">확인된 쓰기 시험 한 건</text>
+    <text x="31" y="245" font-size="16">원본에서 4663 찾기</text>
+    <path d="M190 263v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="279" width="354" height="72" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+    <text x="31" y="309" font-size="20" font-weight="700">전달 기록 대조</text>
+    <text x="31" y="334" font-size="16">수집기와 원본 비교</text>
+  </g>
+</svg>

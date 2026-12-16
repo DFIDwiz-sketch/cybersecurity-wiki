@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" xml:lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Windows file audit evidence</title><desc id="desc">Read the object audit change, verify effective policy, check the source and match delivery.</desc>
+  <rect width="380" height="366" rx="12" fill="#f7faff"/>
+  <g font-family="system-ui, sans-serif" fill="#142547">
+    <rect x="13" y="12" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="42" font-size="20" font-weight="700">Read event 4907</text>
+    <text x="31" y="67" font-size="16">Compare OldSd and NewSd</text>
+    <path d="M190 85v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="101" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="131" font-size="20" font-weight="700">Verify effective audit coverage</text>
+    <text x="31" y="156" font-size="16">Host policy and applicable ACEs</text>
+    <path d="M190 174v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="190" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="220" font-size="20" font-weight="700">Run one known test write</text>
+    <text x="31" y="245" font-size="16">Look for 4663 at the source</text>
+    <path d="M190 263v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="279" width="354" height="72" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+    <text x="31" y="309" font-size="20" font-weight="700">Check the matching delivery</text>
+    <text x="31" y="334" font-size="16">Compare the collector with the source</text>
+  </g>
+</svg>

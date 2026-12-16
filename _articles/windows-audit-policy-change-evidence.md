@@ -97,3 +97,7 @@ Reviewed 2026-12-03. The 2021-era event references describe schemas and collecti
 - [Microsoft Learn · Advanced Audit Policy Configuration](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration) and [legacy category precedence setting](https://learn.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/audit-force-audit-policy-subcategory-settings-to-override).
 - [Microsoft Learn · auditpol get](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-get) and [auditpol list](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-list).
 - [Microsoft Learn · Get-WinEvent](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent).
+
+## Compare system audit policy with an object's SACL
+
+[Windows Event 4907 evidence]({{ '/wiki/windows-4907-sacl-evidence/' | relative_url }}) shows how an object audit change can affect visibility and how to test the source and collector.
