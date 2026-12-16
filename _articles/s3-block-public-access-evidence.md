@@ -10,6 +10,8 @@ translation_url: /ko/wiki/s3-block-public-access-evidence/
 
 A scanner flags a bucket policy as public. The bucket owner says the account blocks public access. An S3 access log shows a successful request that used a query-string signature. All three observations can be true. This chapter follows a general purpose bucket and separates what was configured, what S3 would restrict, and what was actually returned.
 
+When investigating ownership or ACL dependencies after a cross-account upload, see [S3 Object Ownership and ACL errors]({{ '/wiki/s3-object-ownership-evidence/' | relative_url }}).
+
 ## 1. Learn the settings and their scope
 
 An **ACL** is a grant attached to a bucket or object. A **bucket policy** is a resource-based policy attached to the bucket. A policy on an **access point** can control requests made through that access point. **Block Public Access** (BPA) adds restrictions to those authorization paths. It grants no permissions. A setting that does not block a request leaves other checks in place, including identity and resource policies where applicable.

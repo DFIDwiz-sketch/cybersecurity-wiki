@@ -10,6 +10,8 @@ translation_url: /ko/wiki/s3-object-read-evidence/
 
 **Learning goal.** Given an S3 read alert, identify the request, its apparent caller, what S3 reported sending, and which questions still need evidence from outside S3. This chapter uses general purpose buckets and direct object requests.
 
+When investigating ownership or ACL dependencies after a cross-account upload, see [S3 Object Ownership and ACL errors]({{ '/wiki/s3-object-ownership-evidence/' | relative_url }}).
+
 ## 1. A bucket is a container, a key is an object name
 
 A **bucket** contains objects. An **object key** names an object in that bucket. In `reports/daily.csv`, the slash is part of the key. Analysts often group keys by **prefix**, such as `reports/`. For versioned buckets, the **version ID** distinguishes stored versions of a key when it can be established from the request and other evidence.

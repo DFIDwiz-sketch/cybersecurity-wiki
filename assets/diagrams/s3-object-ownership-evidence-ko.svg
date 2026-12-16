@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">Bucket owner enforced에서 교차 계정 쓰기</title>
+  <desc id="description">ACL 형식과 인가 판단은 별도입니다. 쓰기가 성공하면 버킷 계정이 객체를 소유합니다.</desc>
+  <rect width="360" height="330" rx="12" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="36" font-size="17" font-weight="700">교차 계정 업로드</text>
+    <text x="26" y="58" font-size="14">범용 버킷 · enforced 모드</text>
+    <path d="M180 76v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="92" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="116" font-size="17" font-weight="700">ACL 형식 확인</text>
+    <text x="26" y="138" font-size="14">생략 또는 bucket-owner-full-control</text>
+    <path d="M180 156v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="172" width="336" height="62" rx="10" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="196" font-size="17" font-weight="700">요청 인가 판단</text>
+    <text x="26" y="218" font-size="14">정책과 적용되는 다른 통제 확인</text>
+    <path d="M180 236v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#166534"/>
+    <text x="26" y="276" font-size="17" font-weight="700">쓰기 성공 후</text>
+    <text x="26" y="298" font-size="14">버킷 계정이 객체를 소유</text>
+  </g>
+</svg>
