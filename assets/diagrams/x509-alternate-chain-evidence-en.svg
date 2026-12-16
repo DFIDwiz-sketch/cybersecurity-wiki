@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="442" viewBox="0 0 360 442" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Two issuer paths for the same service certificate</title>
+  <desc id="desc">One service certificate was signed using the issuing CA key. Two certificates for that issuing CA key lead to different local trust anchors.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#405771"/>
+    </marker>
+  </defs>
+  <rect x="8" y="7" width="344" height="428" rx="14" fill="#edf4fc"/>
+  <path d="M180 92 V124" fill="none" stroke="#405771" stroke-width="2"/>
+  <g fill="none" stroke="#405771" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 124 H92 V152"/>
+    <path d="M180 124 H268 V152"/>
+    <path d="M92 225 V278"/>
+    <path d="M268 225 V278"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" fill="#152b43">
+    <rect x="48" y="22" width="264" height="70" rx="9" fill="#fff" stroke="#778da6"/>
+    <text x="180" y="51" font-size="16" font-weight="700">One service leaf</text>
+    <text x="180" y="73" font-size="13">One intermediate signing key</text>
+    <rect x="16" y="155" width="152" height="70" rx="9" fill="#fff" stroke="#778da6"/>
+    <text x="92" y="184" font-size="15" font-weight="700">Candidate A</text>
+    <text x="92" y="206" font-size="13">Issued by Alpha</text>
+    <rect x="192" y="155" width="152" height="70" rx="9" fill="#fff" stroke="#778da6"/>
+    <text x="268" y="184" font-size="15" font-weight="700">Candidate B</text>
+    <text x="268" y="206" font-size="13">Issued by Beta</text>
+    <rect x="16" y="281" width="152" height="70" rx="9" fill="#e5f6ed" stroke="#778da6"/>
+    <text x="92" y="310" font-size="15" font-weight="700">Root Alpha</text>
+    <text x="92" y="332" font-size="13">Client trust A</text>
+    <rect x="192" y="281" width="152" height="70" rx="9" fill="#e5f6ed" stroke="#778da6"/>
+    <text x="268" y="310" font-size="15" font-weight="700">Root Beta</text>
+    <text x="268" y="332" font-size="13">Client trust B</text>
+    <text x="180" y="400" font-size="13">Each client builds and validates its own path.</text>
+  </g>
+</svg>

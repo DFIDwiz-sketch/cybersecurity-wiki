@@ -112,3 +112,7 @@ Reviewed 2026-11-22. The RFC dates identify the specification versions. The Open
 [Verify the certificate and edge signing key in TLS delegated credentials]({{ '/wiki/tls-delegated-credential-evidence/' | relative_url }})
 
 [Follow ACME order evidence]({{ '/wiki/acme-order-validation-evidence/' | relative_url }}) to connect domain validation, issuance and listener observations.
+
+## Compare alternate paths for the same leaf
+
+[X.509 alternate chain evidence]({{ '/wiki/x509-alternate-chain-evidence/' | relative_url }}) follows two cross-signed issuer candidates to different trusted roots and compares client results.

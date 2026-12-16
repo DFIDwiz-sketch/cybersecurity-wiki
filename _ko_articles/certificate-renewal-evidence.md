@@ -112,3 +112,7 @@ python3 certificate-renewal-lab.py
 [TLS 위임 자격 증명에서 인증서와 엣지 서명 키 검증하기]({{ '/ko/wiki/tls-delegated-credential-evidence/' | relative_url }})
 
 [ACME 주문 증거]({{ '/ko/wiki/acme-order-validation-evidence/' | relative_url }})에서 도메인 검증·발급·리스너 관측을 연결하는 방법을 살펴보세요.
+
+## 같은 최종 인증서의 대체 경로 비교하기
+
+[X.509 대체 인증 경로 조사]({{ '/ko/wiki/x509-alternate-chain-evidence/' | relative_url }})에서 교차 서명된 두 발급자 후보가 서로 다른 루트로 이어질 때를 비교합니다.

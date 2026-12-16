@@ -207,3 +207,7 @@ Compare the compression offer, the actual certificate message and the verificati
 [TLS virtual host evidence]({{ '/wiki/tls-virtual-host-evidence/' | relative_url }}) compares SNI selection, typed SAN matching and HTTP routing through seven executed controls.
 
 [X.509 path length and CA rollover]({{ '/wiki/x509-path-length-evidence/' | relative_url }}) compares direct issuance, subordinate CA delegation, and same-name key rollover.
+
+## Compare alternate paths for the same leaf
+
+[X.509 alternate chain evidence]({{ '/wiki/x509-alternate-chain-evidence/' | relative_url }}) follows two cross-signed issuer candidates to different trusted roots and compares client results.

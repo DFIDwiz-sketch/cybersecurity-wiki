@@ -207,3 +207,7 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 [TLS 가상 호스트 조사]({{ '/ko/wiki/tls-virtual-host-evidence/' | relative_url }})에서 SNI에 따른 인증서 선택, SAN 유형별 이름 대조와 HTTP 라우팅을 일곱 가지 실습으로 비교합니다.
 
 [X.509 경로 길이와 CA 키 교체]({{ '/ko/wiki/x509-path-length-evidence/' | relative_url }})에서 직접 발급, 하위 CA 위임, 같은 이름의 키 교체 경로를 비교합니다.
+
+## 같은 최종 인증서의 대체 경로 비교하기
+
+[X.509 대체 인증 경로 조사]({{ '/ko/wiki/x509-alternate-chain-evidence/' | relative_url }})에서 교차 서명된 두 발급자 후보가 서로 다른 루트로 이어질 때를 비교합니다.
