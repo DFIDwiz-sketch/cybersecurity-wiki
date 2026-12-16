@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" xml:lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">DNSSEC KSK rollover evidence</title><desc id="desc">Publish both child keys, wait out old-only DNSKEY, change parent DS and keep both child keys until the old DS can expire.</desc>
+  <rect width="380" height="366" rx="12" fill="#f7faff"/>
+  <g font-family="system-ui, sans-serif" fill="#142547">
+    <rect x="13" y="12" width="354" height="73" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="42" font-size="20" font-weight="700">Publish both child keys</text>
+    <text x="31" y="67" font-size="16">Parent still serves DS A</text>
+    <path d="M190 86v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="101" width="354" height="73" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="31" y="131" font-size="20" font-weight="700">Let old-only DNSKEY age out</text>
+    <text x="31" y="156" font-size="16">Verify all child authorities</text>
+    <path d="M190 175v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="190" width="354" height="73" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="220" font-size="20" font-weight="700">Observe DS B at the parent</text>
+    <text x="31" y="245" font-size="16">Keep both child keys and signatures</text>
+    <path d="M190 264v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="279" width="354" height="73" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="31" y="309" font-size="20" font-weight="700">Let old DS caches age out</text>
+    <text x="31" y="334" font-size="16">Check validators before retiring A</text>
+  </g>
+</svg>

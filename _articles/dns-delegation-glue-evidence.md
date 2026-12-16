@@ -85,3 +85,7 @@ Reviewed on 2026-12-08. RFC 1034 established the DNS model in 1987, RFC 9471 cla
 - [RFC 1034 · DNS concepts and facilities](https://www.rfc-editor.org/rfc/rfc1034.html)
 - [IANA · Authoritative name server technical requirements](https://www.iana.org/help/nameserver-requirements)
 - [ISC BIND 9.20 · dig options](https://bind9.readthedocs.io/en/v9.20.31/manpages.html#dig-dns-lookup-utility)
+
+## Check the signed link to the child
+
+[DNSSEC key rollover evidence]({{ '/wiki/dnssec-ds-rollover-evidence/' | relative_url }}) follows the signed DS from the parent and compares it with the child’s DNSKEY and signatures during a change.

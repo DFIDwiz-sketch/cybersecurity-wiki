@@ -111,3 +111,7 @@ python3 dnssec-delegation-lab.py
 [DNSSEC 부재 증명과 캐시 합성]({{ '/ko/wiki/dnssec-nsec-synthesis-evidence/' | relative_url }})에서 질의 이름과 와일드카드의 부재, 유형 비트맵, 증명이 만료되는 시점을 따로 확인합니다.
 
 [DNS TSIG와 존 전송 조사]({{ '/ko/wiki/dns-tsig-evidence/' | relative_url }})에서 트랜잭션 인증과 전송 권한을 구분하고, 키·MAC·시간 오류를 확인하는 방법을 이어서 학습합니다.
+
+## 계획된 키 교체 따라가기
+
+[DNSSEC 키 교체 조사]({{ '/ko/wiki/dnssec-ds-rollover-evidence/' | relative_url }})에서 부모 DS와 자식 DNSKEY의 변경 시점을 대조하고 캐시에 남은 값이 언제 검증에 영향을 주는지 확인합니다.

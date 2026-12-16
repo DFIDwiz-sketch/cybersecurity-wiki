@@ -85,3 +85,7 @@ python3 dns-delegation-glue-lab.py
 - [RFC 1034 · DNS 개념과 구조](https://www.rfc-editor.org/rfc/rfc1034.html)
 - [IANA · 권한 네임서버 기술 요건](https://www.iana.org/help/nameserver-requirements)
 - [ISC BIND 9.20 · dig 옵션](https://bind9.readthedocs.io/en/v9.20.31/manpages.html#dig-dns-lookup-utility)
+
+## 자식 존으로 이어지는 서명 경로 확인하기
+
+[DNSSEC 키 교체 조사]({{ '/ko/wiki/dnssec-ds-rollover-evidence/' | relative_url }})에서 부모가 서명한 DS를 따라가고 교체 중 자식 DNSKEY와 서명을 대조합니다.

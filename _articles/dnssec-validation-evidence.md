@@ -111,3 +111,7 @@ Continue with [DNS wildcard evidence]({{ '/wiki/dns-wildcard-evidence/' | relati
 [DNSSEC denial of existence and cache synthesis]({{ '/wiki/dnssec-nsec-synthesis-evidence/' | relative_url }}) shows how to check name and wildcard denials, type bitmaps and proof lifetimes.
 
 Continue with [DNS TSIG and zone transfer evidence]({{ '/wiki/dns-tsig-evidence/' | relative_url }}) to separate transaction authentication from transfer authorization and interpret key, MAC and time failures.
+
+## Follow a planned key rollover
+
+[DNSSEC key rollover evidence]({{ '/wiki/dnssec-ds-rollover-evidence/' | relative_url }}) compares the parent DS and child DNSKEY histories, including when cached inputs can still fail.

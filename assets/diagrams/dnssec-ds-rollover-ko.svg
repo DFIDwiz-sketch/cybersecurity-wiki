@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" xml:lang="ko" role="img" aria-labelledby="title desc">
+  <title id="title">DNSSEC KSK 교체 단계</title><desc id="desc">자식의 두 키를 게시하고 이전 DNSKEY가 만료될 때까지 기다립니다. 부모 DS를 바꾼 뒤에도 이전 DS가 캐시에서 만료될 때까지 두 키를 유지합니다.</desc>
+  <rect width="380" height="366" rx="12" fill="#f7faff"/>
+  <g font-family="system-ui, sans-serif" fill="#142547">
+    <rect x="13" y="12" width="354" height="73" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="42" font-size="20" font-weight="700">자식에 두 키 게시</text>
+    <text x="31" y="67" font-size="16">부모는 아직 DS A 제공</text>
+    <path d="M190 86v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="101" width="354" height="73" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="31" y="131" font-size="20" font-weight="700">이전 DNSKEY 캐시 만료 대기</text>
+    <text x="31" y="156" font-size="16">모든 자식 권한 서버 확인</text>
+    <path d="M190 175v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="190" width="354" height="73" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="220" font-size="20" font-weight="700">부모에서 DS B 게시 확인</text>
+    <text x="31" y="245" font-size="16">자식의 두 키와 서명 유지</text>
+    <path d="M190 264v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="279" width="354" height="73" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="31" y="309" font-size="20" font-weight="700">이전 DS 캐시 만료 대기</text>
+    <text x="31" y="334" font-size="16">A 제거 전 검증 결과 확인</text>
+  </g>
+</svg>
