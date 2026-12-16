@@ -124,3 +124,7 @@ python3 evidence-hash-lab.py
 [NTFS USN 변경 저널 조사]({{ '/ko/wiki/ntfs-usn-evidence/' | relative_url }}). 파일 이름 변경을 추적하고 저널 공백과 미관측을 구분합니다.
 
 [SQLite WAL 증거 보존]({{ '/ko/wiki/sqlite-wal-acquisition-evidence/' | relative_url }})에서 본체 파일의 해시와 커밋된 데이터 뷰가 어떤 근거를 제공하는지 비교합니다.
+
+## SQLite 롤백 저널은 열기 전에 보존합니다
+
+[SQLite 롤백 저널 조사]({{ '/ko/wiki/sqlite-rollback-journal-evidence/' | relative_url }})에서 원시 파일 쌍을 확보하고 별도 사본에서만 복구하는 방법을 확인하세요.

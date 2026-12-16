@@ -71,3 +71,7 @@ SQLite 3.53.1에서 검사 8건이 모두 통과했습니다. `main-only`, `pair
 - SQLite, [Write-Ahead Logging](https://sqlite.org/wal.html) 및 [임시 파일](https://www.sqlite.org/tempfiles.html).
 - SQLite, [온라인 백업 API](https://www.sqlite.org/backup.html) 및 [무결성 검사](https://www.sqlite.org/pragma.html#pragma_integrity_check).
 - Python, [Connection.backup](https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.backup).
+
+## SQLite 롤백 저널은 열기 전에 보존합니다
+
+[SQLite 롤백 저널 조사]({{ '/ko/wiki/sqlite-rollback-journal-evidence/' | relative_url }})에서 원시 파일 쌍을 확보하고 별도 사본에서만 복구하는 방법을 확인하세요.

@@ -71,3 +71,7 @@ Reviewed 2026-12-14. WAL entered SQLite in 3.7.0 (2010), and the documented read
 - SQLite, [Write-Ahead Logging](https://sqlite.org/wal.html) and [temporary files](https://www.sqlite.org/tempfiles.html).
 - SQLite, [Online Backup API](https://www.sqlite.org/backup.html) and [integrity check](https://www.sqlite.org/pragma.html#pragma_integrity_check).
 - Python, [Connection.backup](https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.backup).
+
+## Preserve a SQLite rollback journal before opening it
+
+[SQLite rollback-journal acquisition]({{ '/wiki/sqlite-rollback-journal-evidence/' | relative_url }}) explains how to retain the raw file pair and record recovery on a separate copy.

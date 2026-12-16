@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="498" viewBox="0 0 360 498" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">롤백 저널 수집과 복구</title>
+  <desc id="desc">SQLite는 본체를 덮어쓰기 전에 이전 페이지를 저널에 저장합니다. 정상 커밋은 저널을 무효화합니다. 중단 시 두 파일을 보존하고 작업 파일 쌍에서만 복구합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#475b70"/>
+    </marker>
+  </defs>
+  <rect width="360" height="498" rx="16" fill="#f4f8fc"/>
+  <path d="M180 177 V198" fill="none" stroke="#475b70" stroke-width="2"/>
+  <g fill="none" stroke="#475b70" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 86 V112"/>
+    <path d="M180 198 H89 V223"/>
+    <path d="M180 198 H271 V223"/>
+    <path d="M271 293 V322"/>
+    <path d="M271 387 V416"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" fill="#142640">
+    <rect x="53" y="24" width="254" height="62" rx="9" fill="#fff" stroke="#71849a"/>
+    <text x="180" y="50" font-size="16" font-weight="700">변경 전 페이지 저장</text>
+    <text x="180" y="70" font-size="13">롤백 저널</text>
+    <rect x="53" y="115" width="254" height="62" rx="9" fill="#e6f3ff" stroke="#71849a"/>
+    <text x="180" y="141" font-size="16" font-weight="700">트랜잭션 페이지 기록</text>
+    <text x="180" y="161" font-size="13">본체가 바뀔 수 있음</text>
+    <rect x="12" y="226" width="154" height="67" rx="9" fill="#fff" stroke="#71849a"/>
+    <text x="89" y="252" font-size="13" font-weight="700">정상 커밋</text>
+    <text x="89" y="272" font-size="11.5">저널 무효화</text>
+    <rect x="194" y="226" width="154" height="67" rx="9" fill="#fff0df" stroke="#71849a"/>
+    <text x="271" y="252" font-size="13" font-weight="700">쓰기 중단</text>
+    <text x="271" y="272" font-size="11.5">복구에 저널 필요 가능</text>
+    <rect x="194" y="325" width="154" height="62" rx="9" fill="#e5f7ed" stroke="#71849a"/>
+    <text x="271" y="351" font-size="13" font-weight="700">원본 파일 세트 보존</text>
+    <text x="271" y="371" font-size="11.5">경로·해시·시각 기록</text>
+    <rect x="194" y="419" width="154" height="62" rx="9" fill="#e5f7ed" stroke="#71849a"/>
+    <text x="271" y="445" font-size="13" font-weight="700">작업 파일 쌍 복구</text>
+    <text x="271" y="465" font-size="11.5">파생된 행과 변경 기록</text>
+  </g>
+</svg>
