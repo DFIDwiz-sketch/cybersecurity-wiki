@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="536" viewBox="0 0 360 536" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">OAuth device authorization and resource use</title>
+  <desc id="desc">The requesting client creates a pending request. A user checks it on a separate browser. Approval can lead to token issuance to the original client. The resource makes a separate decision.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#40536c"/>
+    </marker>
+  </defs>
+  <rect width="360" height="536" rx="16" fill="#f3f7fc"/>
+  <g fill="none" stroke="#40536c" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M128 74 V103"/>
+    <path d="M128 164 V193"/>
+    <path d="M128 254 V328"/>
+    <path d="M128 389 V418"/>
+    <path d="M192 254 V277 H233"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#10213a">
+    <rect x="24" y="16" width="208" height="58" rx="9" fill="#fff" stroke="#71849e"/>
+    <text x="128" y="40" font-size="16" font-weight="700">Requesting client</text>
+    <text x="128" y="60" font-size="13">Starts authorization</text>
+    <rect x="24" y="106" width="208" height="58" rx="9" fill="#fff" stroke="#71849e"/>
+    <text x="128" y="130" font-size="16" font-weight="700">Authorization server</text>
+    <text x="128" y="150" font-size="13">Creates pending request</text>
+    <rect x="24" y="196" width="208" height="58" rx="9" fill="#e2f6ed" stroke="#71849e"/>
+    <text x="128" y="220" font-size="16" font-weight="700">User’s browser</text>
+    <text x="128" y="240" font-size="13">Reviews app and request</text>
+    <rect x="24" y="331" width="208" height="58" rx="9" fill="#fff" stroke="#71849e"/>
+    <text x="128" y="355" font-size="16" font-weight="700">Requesting client</text>
+    <text x="128" y="375" font-size="13">Receives issued tokens</text>
+    <rect x="24" y="421" width="208" height="58" rx="9" fill="#fff" stroke="#71849e"/>
+    <text x="128" y="445" font-size="16" font-weight="700">Resource API</text>
+    <text x="128" y="465" font-size="13">Evaluates access token</text>
+    <text x="76" y="298" font-size="13" font-weight="700">If approved</text>
+    <rect x="236" y="258" width="109" height="38" rx="7" fill="#fff0dd" stroke="#80623e"/>
+    <text x="290" y="282" font-size="13">Denied / expired</text>
+    <text x="128" y="502" font-size="13">Resource audit records the operation</text>
+    <text x="128" y="519" font-size="13">when that audit source is enabled.</text>
+  </g>
+</svg>

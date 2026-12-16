@@ -141,3 +141,7 @@ Continue with [OAuth mTLS token binding]({{ '/wiki/oauth-mtls-token-binding-evid
 [OIDC discovery and issuer binding]({{ '/wiki/oidc-issuer-binding-evidence/' | relative_url }}) follows the trusted issuer through metadata retrieval, the callback and ID token validation.
 
 [OAuth token exchange and current actor]({{ '/wiki/oauth-token-exchange-actor-evidence/' | relative_url }}) distinguishes the issued credential's subject, the delegation history, and the API's decision.
+
+## Investigate a device-code sign-in
+
+[OAuth device code evidence]({{ '/wiki/oauth-device-code-evidence/' | relative_url }}) separates the current sign-in, the original session flow and the resource audit outcome.

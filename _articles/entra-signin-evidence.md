@@ -145,3 +145,7 @@ For machine identities, continue with [Azure managed identity evidence]({{ '/wik
 [Compare policy outcomes and sign-in evidence]({{ '/wiki/entra-conditional-access-report-only-evidence/' | relative_url }}) to distinguish an unmet control, missing policy telemetry and the actual access decision.
 
 Continue with [Entra service principal credential rotation]({{ '/wiki/entra-service-principal-credential-evidence/' | relative_url }}) to connect app credential registration, observed sign-in use and the resource operation.
+
+## Investigate a device-code sign-in
+
+[OAuth device code evidence]({{ '/wiki/oauth-device-code-evidence/' | relative_url }}) separates the current sign-in, the original session flow and the resource audit outcome.

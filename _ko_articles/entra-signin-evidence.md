@@ -145,3 +145,7 @@ SAML 어설션을 사용하는 브라우저 로그인은 [SAML SSO 조사]({{ '/
 [정책 평가와 로그인 결과 대조하기]({{ '/ko/wiki/entra-conditional-access-report-only-evidence/' | relative_url }})에서 충족되지 않은 제어, 수집 공백, 실제 접근 결정을 구분하세요.
 
 [Entra 서비스 주체 자격 증명 교체]({{ '/ko/wiki/entra-service-principal-credential-evidence/' | relative_url }})에서 앱 고유 자격 증명의 등록, 로그인에서 관측한 사용, 리소스 작업의 결과를 연결하는 방법을 학습합니다.
+
+## 디바이스 코드 로그인 조사하기
+
+[OAuth 디바이스 코드 조사]({{ '/ko/wiki/oauth-device-code-evidence/' | relative_url }})에서 현재 로그인 방식, 세션이 시작된 방식, 리소스 감사 결과를 구분합니다.
