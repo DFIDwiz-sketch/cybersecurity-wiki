@@ -10,6 +10,8 @@ translation_url: /ko/wiki/firewall-nat-evidence/
 
 **Learning goal.** Separate a firewall’s decision from the packets a sensor saw. Use both records to trace the same traffic across address and port translation. Start with sections 1–3, then work through the fictional records in section 6.
 
+When the path to the same destination differs by source or process namespace, compare the lookup inputs in [Linux policy routing and next-hop evidence]({{ '/wiki/linux-policy-routing-evidence/' | relative_url }}).
+
 ## 1. What do a firewall and NAT do?
 
 A firewall enforces policy about traffic crossing a boundary. A **stateful firewall** can track existing flows and decide whether return packets belong to them. Network Address Translation, or **NAT**, changes packet addresses. Translation that also maps transport-layer ports is commonly called NAPT or PAT. A single device can perform both functions.

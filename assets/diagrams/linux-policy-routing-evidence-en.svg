@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Policy rules choose tables before prefix selection</title>
+  <desc id="description">Check the inputs, evaluate a rule, and search its table. Continue after a miss or throw. Stop after selecting a path or discard.</desc>
+  <rect width="360" height="330" rx="11" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="55" rx="9" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="34" font-size="17" font-weight="700">Lookup inputs</text>
+    <text x="26" y="55" font-size="14">Namespace, source, destination, mark</text>
+    <path d="M180 69v14m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="85" width="336" height="55" rx="9" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="107" font-size="17" font-weight="700">Ordered policy rule</text>
+    <text x="26" y="128" font-size="14">First matching rule tries its table</text>
+    <path d="M180 142v14m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="158" width="336" height="55" rx="9" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="26" y="180" font-size="17" font-weight="700">Table lookup</text>
+    <text x="26" y="201" font-size="14">Longest eligible prefix, then compare equals</text>
+    <path d="M180 213v20H91v18m-4-4 4 4 4-4 M180 233h89v18m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="158" height="64" rx="9" fill="#fef3c7" stroke="#92400e"/>
+    <text x="91" y="277" text-anchor="middle" font-size="14" font-weight="700">Miss or throw</text>
+    <text x="91" y="299" text-anchor="middle" font-size="13">Try the next rule</text>
+    <rect x="190" y="252" width="158" height="64" rx="9" fill="#dcfce7" stroke="#166534"/>
+    <text x="269" y="277" text-anchor="middle" font-size="14" font-weight="700">Route or discard</text>
+    <text x="269" y="299" text-anchor="middle" font-size="13">Finish the lookup</text>
+  </g>
+</svg>

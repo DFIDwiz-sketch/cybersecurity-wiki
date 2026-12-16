@@ -10,6 +10,8 @@ translation_url: /ko/wiki/icmp-hop-evidence/
 
 **Learning goal.** A traceroute shows a silent hop, and a packet capture contains an ICMP error from a router. Learn to identify which probe the error describes and how much of the path that single observation can establish.
 
+When the path to the same destination differs by source or process namespace, compare the lookup inputs in [Linux policy routing and next-hop evidence]({{ '/wiki/linux-policy-routing-evidence/' | relative_url }}).
+
 ## 1. Why a hop sends an error
 
 The IPv4 **Time to Live (TTL)** and IPv6 **Hop Limit** fields place a bound on forwarding. IPv4 routers decrement TTL by at least one when forwarding. IPv6 forwarding nodes decrement Hop Limit by one. A node that discards a packet because the limit expires normally reports an **ICMP Time Exceeded** error, subject to ICMP generation rules, policy and rate limits. Traceroute sends separate **probes** with increasing starting limits so different forwarding nodes can expose themselves by reporting expiry.
