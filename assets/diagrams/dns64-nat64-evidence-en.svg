@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="530" viewBox="0 0 360 530" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">DNS64 resolution and NAT64 translation</title>
+  <desc id="desc">First the resolver can synthesize an AAAA using an A record and Pref64. Later the client sends IPv6 traffic. An observed NAT64 mapping can link it to the outgoing IPv4 flow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#425872"/>
+    </marker>
+  </defs>
+  <rect x="12" y="8" width="336" height="190" rx="12" fill="#eaf3ff"/>
+  <rect x="12" y="219" width="336" height="293" rx="12" fill="#e5f6ef"/>
+  <g fill="none" stroke="#425872" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 101 V123"/>
+    <path d="M180 314 V339"/>
+    <path d="M180 394 V419"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#14283e">
+    <text x="180" y="34" font-size="16" font-weight="700">Name resolution</text>
+    <text x="180" y="246" font-size="16" font-weight="700">Packet translation</text>
+    <rect x="45" y="49" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="71" font-size="16" font-weight="700">DNS64 resolver</text>
+    <text x="180" y="89" font-size="13">Checks usable AAAA and source A</text>
+    <rect x="45" y="126" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="148" font-size="16" font-weight="700">Synthesized AAAA</text>
+    <text x="180" y="166" font-size="13">DNS response to client</text>
+    <rect x="45" y="262" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="284" font-size="16" font-weight="700">IPv6 ingress</text>
+    <text x="180" y="302" font-size="13">Client tuple before translation</text>
+    <rect x="45" y="342" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="364" font-size="16" font-weight="700">NAT64 mapping</text>
+    <text x="180" y="382" font-size="13">Correlate instance, ports and time</text>
+    <rect x="45" y="422" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="444" font-size="16" font-weight="700">IPv4 egress</text>
+    <text x="180" y="462" font-size="13">Translated tuple toward service</text>
+  </g>
+</svg>

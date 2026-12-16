@@ -115,3 +115,7 @@ python3 dnssec-delegation-lab.py
 ## 계획된 키 교체 따라가기
 
 [DNSSEC 키 교체 조사]({{ '/ko/wiki/dnssec-ds-rollover-evidence/' | relative_url }})에서 부모 DS와 자식 DNSKEY의 변경 시점을 대조하고 캐시에 남은 값이 언제 검증에 영향을 주는지 확인합니다.
+
+## DNS64 합성 이후의 NAT64 트래픽 확인하기
+
+[DNS64와 NAT64 조사]({{ '/ko/wiki/dns64-nat64-evidence/' | relative_url }})에서 합성된 응답을 확인한 뒤 실제 IPv6·IPv4 흐름을 별도로 대조합니다.

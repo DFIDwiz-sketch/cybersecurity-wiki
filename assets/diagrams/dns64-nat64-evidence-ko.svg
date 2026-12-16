@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="530" viewBox="0 0 360 530" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">DNS64 이름 해석과 NAT64 패킷 변환</title>
+  <desc id="desc">리졸버가 A와 Pref64로 AAAA를 합성할 수 있습니다. 그 뒤 클라이언트가 IPv6 트래픽을 보내면 NAT64 매핑으로 IPv4 유출을 연결할 수 있습니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#425872"/>
+    </marker>
+  </defs>
+  <rect x="12" y="8" width="336" height="190" rx="12" fill="#eaf3ff"/>
+  <rect x="12" y="219" width="336" height="293" rx="12" fill="#e5f6ef"/>
+  <g fill="none" stroke="#425872" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M180 101 V123"/>
+    <path d="M180 314 V339"/>
+    <path d="M180 394 V419"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#14283e">
+    <text x="180" y="34" font-size="16" font-weight="700">이름 해석</text>
+    <text x="180" y="246" font-size="16" font-weight="700">패킷 변환</text>
+    <rect x="45" y="49" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="71" font-size="16" font-weight="700">DNS64 리졸버</text>
+    <text x="180" y="89" font-size="13">사용 가능한 AAAA와 원래 A 확인</text>
+    <rect x="45" y="126" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="148" font-size="16" font-weight="700">합성 AAAA</text>
+    <text x="180" y="166" font-size="13">클라이언트에게 DNS 응답 반환</text>
+    <rect x="45" y="262" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="284" font-size="16" font-weight="700">IPv6 유입</text>
+    <text x="180" y="302" font-size="13">변환 전 클라이언트 연결</text>
+    <rect x="45" y="342" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="364" font-size="16" font-weight="700">NAT64 매핑</text>
+    <text x="180" y="382" font-size="13">인스턴스·포트·시각 대조</text>
+    <rect x="45" y="422" width="270" height="52" rx="9" fill="#fff" stroke="#7387a1"/>
+    <text x="180" y="444" font-size="16" font-weight="700">IPv4 유출</text>
+    <text x="180" y="462" font-size="13">변환된 서비스 방향 연결</text>
+  </g>
+</svg>

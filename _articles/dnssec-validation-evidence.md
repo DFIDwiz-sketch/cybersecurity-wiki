@@ -115,3 +115,7 @@ Continue with [DNS TSIG and zone transfer evidence]({{ '/wiki/dns-tsig-evidence/
 ## Follow a planned key rollover
 
 [DNSSEC key rollover evidence]({{ '/wiki/dnssec-ds-rollover-evidence/' | relative_url }}) compares the parent DS and child DNSKEY histories, including when cached inputs can still fail.
+
+## Follow DNS64 synthesis into NAT64 traffic
+
+[DNS64 and NAT64 evidence]({{ '/wiki/dns64-nat64-evidence/' | relative_url }}) connects a resolver's synthesized address with a separately verified IPv6-to-IPv4 flow.

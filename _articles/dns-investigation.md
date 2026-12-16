@@ -264,3 +264,7 @@ Continue with [DNS delegation and glue evidence]({{ '/wiki/dns-delegation-glue-e
 [Investigate EDNS Client Subnet]({{ '/wiki/dns-ecs-scope-evidence/' | relative_url }}) to compare the source prefix sent upstream with the response's cache scope.
 
 [Trace DNS Cookie and BADCOOKIE recovery]({{ '/wiki/dns-cookie-evidence/' | relative_url }}) to distinguish an ordinary cookie refresh from a rejected retry.
+
+## Follow DNS64 synthesis into NAT64 traffic
+
+[DNS64 and NAT64 evidence]({{ '/wiki/dns64-nat64-evidence/' | relative_url }}) connects a resolver's synthesized address with a separately verified IPv6-to-IPv4 flow.
