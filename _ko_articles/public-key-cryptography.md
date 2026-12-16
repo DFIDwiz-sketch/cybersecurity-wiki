@@ -197,3 +197,7 @@ OpenSSL이 없으면 정상적인 시스템 설치 절차로 지원 버전을 �
 [Authenticode 서명, 전체 파일 해시, App Control 증거 대조하기]({{ '/ko/wiki/windows-authenticode-evidence/' | relative_url }})
 
 [TLS 1.3에서 실제로 선택된 하이브리드 그룹 확인하기]({{ '/ko/wiki/tls-hybrid-key-agreement-evidence/' | relative_url }})
+
+## 서명된 경로 출발지 권한 따라가기
+
+[BGP 경로 출발지 검증과 RPKI 증거]({{ '/ko/wiki/bgp-rpki-origin-evidence/' | relative_url }})

@@ -197,3 +197,7 @@ Read [Password Storage Evidence]({{ '/wiki/password-storage-evidence/' | relativ
 [Investigate Authenticode signature, exact file hash, and App Control evidence]({{ '/wiki/windows-authenticode-evidence/' | relative_url }})
 
 [Verify which TLS 1.3 hybrid group was actually selected]({{ '/wiki/tls-hybrid-key-agreement-evidence/' | relative_url }})
+
+## Follow signed route-origin authorizations
+
+[BGP route origin validation and RPKI evidence]({{ '/wiki/bgp-rpki-origin-evidence/' | relative_url }})
