@@ -90,3 +90,7 @@ python3 linux-cgroup-pids-evidence.py
 - Linux 6.19 업스트림 태스크 한도 검사 및 로컬·계층 카운터 구현. [kernel/cgroup/pids.c](https://github.com/torvalds/linux/blob/v6.19/kernel/cgroup/pids.c)
 - 검토 당시 systemd 262로 표시된 리소스 제어 매뉴얼. [TasksAccounting과 TasksMax](https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html)
 - Linux man-pages 6.20, `fork(2)` 오류 조건과 호출자 범위. [Errors](https://www.man7.org/linux/man-pages/man2/fork.2.html#ERRORS)
+
+## 파일 디스크립터 한도와 비교하기
+
+[Linux 파일 디스크립터 한도]({{ '/ko/wiki/linux-file-descriptor-limit-evidence/' | relative_url }})에서 파일 열기와 FD 할당 실패를 살펴보고, 새 태스크 생성 실패와 비교합니다.

@@ -90,3 +90,7 @@ Reviewed 2026-12-14. The pinned Linux version is the reference for counter behav
 - Upstream Linux 6.19 implementation of charge failure and the local and hierarchical counters. [kernel/cgroup/pids.c](https://github.com/torvalds/linux/blob/v6.19/kernel/cgroup/pids.c)
 - systemd resource control, online manual displaying systemd 262 at review. [TasksAccounting and TasksMax](https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html)
 - Linux man-pages 6.20, `fork(2)` errors and caller context. [Errors](https://www.man7.org/linux/man-pages/man2/fork.2.html#ERRORS)
+
+## Compare file descriptor limits
+
+[Linux file descriptor limits]({{ '/wiki/linux-file-descriptor-limit-evidence/' | relative_url }}) follows failures opening files and allocating file descriptors. Compare those symptoms with failed task creation.

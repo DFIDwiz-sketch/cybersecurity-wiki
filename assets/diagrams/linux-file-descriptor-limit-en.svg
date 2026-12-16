@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="360" viewBox="0 0 380 360" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Scope a file descriptor allocation failure</title>
+  <desc id="desc">Use the failing call and error to choose process, kernel or per-user evidence.</desc>
+  <rect width="380" height="360" rx="12" fill="#f8fafc"/>
+  <path d="M20 70v242m0-180h25m-25 90h25m-25 90h25" fill="none" stroke="#455877" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#182644">
+    <rect x="10" y="12" width="360" height="63" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="30" y="38" font-size="19" font-weight="700">Failed call and errno</text>
+    <text x="30" y="60" font-size="16">Identify the process and time</text>
+    <rect x="45" y="99" width="325" height="66" rx="8" fill="#fff" stroke="#64748b"/>
+    <text x="65" y="125" font-size="18" font-weight="700">openat → EMFILE</text>
+    <text x="65" y="149" font-size="16">Caller’s soft limit and FD slots</text>
+    <rect x="45" y="189" width="325" height="66" rx="8" fill="#fff" stroke="#64748b"/>
+    <text x="65" y="215" font-size="18" font-weight="700">openat → ENFILE</text>
+    <text x="65" y="239" font-size="16">System-wide file handles</text>
+    <rect x="45" y="279" width="325" height="66" rx="8" fill="#fff" stroke="#64748b"/>
+    <text x="65" y="305" font-size="18" font-weight="700">inotify_init1 → EMFILE</text>
+    <text x="65" y="329" font-size="16">Caller FD slots or user instances</text>
+  </g>
+</svg>
