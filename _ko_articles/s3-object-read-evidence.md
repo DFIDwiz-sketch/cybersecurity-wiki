@@ -122,3 +122,7 @@ python3 s3-read-review.py
 ## 특정 객체 버전의 바이트 검증하기
 
 [Amazon S3 객체 체크섬 조사]({{ '/ko/wiki/s3-object-checksum-evidence/' | relative_url }})에서 ETag와 전체·복합 체크섬을 구분하고 다운로드 바이트를 확인하는 방법을 다룹니다.
+
+## 원본과 복제본 대조하기
+
+[S3 복제 증거]({{ '/ko/wiki/s3-replication-evidence/' | relative_url }})에서 버전을 지정한 HEAD 결과와 복제 상태로 확인할 수 있는 범위를 살펴봅니다.

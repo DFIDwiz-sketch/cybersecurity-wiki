@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" xml:lang="ko" role="img" aria-labelledby="title desc">
+  <title id="title">S3 복제와 복구 증거</title><desc id="desc">원본 객체 버전을 식별하고 복제 상태와 대상 메타데이터를 확인한 뒤 복구를 검증합니다.</desc>
+  <rect width="380" height="366" rx="12" fill="#f7faff"/>
+  <g font-family="system-ui, sans-serif" fill="#142547">
+    <rect x="13" y="12" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="42" font-size="20" font-weight="700">원본 버전 식별</text>
+    <text x="31" y="67" font-size="16">소유자 · 버킷 · 키 · 버전 ID</text>
+    <path d="M190 85v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="101" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="131" font-size="20" font-weight="700">규칙과 상태 확인</text>
+    <text x="31" y="156" font-size="16">적용 범위 · 상태 · 실패 기록</text>
+    <path d="M190 174v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="190" width="354" height="72" rx="8" fill="#e0efff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="31" y="220" font-size="20" font-weight="700">각 대상에서 조회</text>
+    <text x="31" y="245" font-size="16">같은 버전과 예상 소유자</text>
+    <path d="M190 263v12m-5-5 5 5 5-5" stroke="#334c70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="279" width="354" height="72" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+    <text x="31" y="309" font-size="20" font-weight="700">복구 검증</text>
+    <text x="31" y="334" font-size="16">승인된 접근 · 바이트 · 무결성</text>
+  </g>
+</svg>

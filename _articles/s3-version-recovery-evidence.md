@@ -99,3 +99,7 @@ Reviewed 2026-11-22. The S3 documentation covers general purpose bucket behavior
 [Follow event-hold release and the retain-until date for an S3 version]({{ '/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
 
 [Trace which writer committed an S3 conditional update]({{ '/wiki/s3-conditional-write-evidence/' | relative_url }})
+
+## Verify a recovery version in another bucket
+
+[S3 replication evidence]({{ '/wiki/s3-replication-evidence/' | relative_url }}) explains how to confirm an exact version at each replication destination before testing recovery.

@@ -99,3 +99,7 @@ python3 s3-version-recovery.py
 [S3 버전의 이벤트 홀드 해제와 보존 종료 시각 확인하기]({{ '/ko/wiki/s3-object-lock-event-hold-evidence/' | relative_url }})
 
 [S3 조건부 쓰기에서 어느 갱신이 반영됐는지 확인하기]({{ '/ko/wiki/s3-conditional-write-evidence/' | relative_url }})
+
+## 대상 버킷에서 복구할 버전 확인하기
+
+[S3 복제 증거]({{ '/ko/wiki/s3-replication-evidence/' | relative_url }})에서 복구를 시험하기 전에 각 대상 버킷에서 정확한 버전을 확인하는 방법을 살펴봅니다.

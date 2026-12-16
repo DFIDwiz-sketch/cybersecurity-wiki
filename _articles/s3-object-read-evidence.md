@@ -122,3 +122,7 @@ AWS general purpose S3 and CloudTrail documentation reviewed on 20 November 2026
 ## Verify the exact object version
 
 [Amazon S3 object checksum evidence]({{ '/wiki/s3-object-checksum-evidence/' | relative_url }}) distinguishes ETags from full-object and composite checksums and explains how to verify downloaded bytes.
+
+## Compare the source and its replica
+
+[S3 replication evidence]({{ '/wiki/s3-replication-evidence/' | relative_url }}) follows version-specific HEAD requests and the limits of replication status.
