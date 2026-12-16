@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Four cookie observation points</title>
+  <desc id="description">Issuance, browser storage, request delivery, and application decision are distinct evidence points.</desc>
+  <rect width="360" height="330" rx="12" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="36" font-size="17" font-weight="700">1. Response issues a cookie</text>
+    <text x="27" y="58" font-size="14">Set-Cookie and its attributes</text>
+    <path d="M180 76v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="92" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="116" font-size="17" font-weight="700">2. Client evaluates storage</text>
+    <text x="27" y="138" font-size="14">Host, attributes and profile policy</text>
+    <path d="M180 156v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="172" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="196" font-size="17" font-weight="700">3. Matching request sends it</text>
+    <text x="27" y="218" font-size="14">Cookie contains names and values</text>
+    <path d="M180 236v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#15803d"/>
+    <text x="27" y="276" font-size="17" font-weight="700">4. App decides the session</text>
+    <text x="27" y="298" font-size="14">Expiry, revocation and authorisation</text>
+  </g>
+</svg>

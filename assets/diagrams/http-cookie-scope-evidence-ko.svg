@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" role="img" aria-labelledby="title description" xml:lang="ko">
+  <title id="title">쿠키의 네 가지 관측 지점</title>
+  <desc id="description">발급, 브라우저 저장, 요청 전송과 앱의 판정에는 각각 다른 증거가 남습니다.</desc>
+  <rect width="360" height="330" rx="12" fill="#ffffff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif">
+    <rect x="12" y="12" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="36" font-size="17" font-weight="700">1. 응답에서 쿠키 발급</text>
+    <text x="27" y="58" font-size="14">Set-Cookie와 발급 속성</text>
+    <path d="M180 76v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="92" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="116" font-size="17" font-weight="700">2. 클라이언트가 저장 판단</text>
+    <text x="27" y="138" font-size="14">호스트, 속성, 프로필 정책</text>
+    <path d="M180 156v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="172" width="336" height="62" rx="10" fill="#f0f7ff" stroke="#2563eb"/>
+    <text x="27" y="196" font-size="17" font-weight="700">3. 조건에 맞는 요청에서 전송</text>
+    <text x="27" y="218" font-size="14">Cookie에는 이름과 값만 포함</text>
+    <path d="M180 236v13m-4-4 4 4 4-4" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="252" width="336" height="62" rx="10" fill="#dcfce7" stroke="#15803d"/>
+    <text x="27" y="276" font-size="17" font-weight="700">4. 앱이 세션을 판정</text>
+    <text x="27" y="298" font-size="14">만료, 폐지와 권한 확인</text>
+  </g>
+</svg>

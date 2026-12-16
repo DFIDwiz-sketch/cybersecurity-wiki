@@ -8,6 +8,8 @@ updated: "2026-11-18"
 translation_url: /ko/wiki/http-evidence/
 ---
 
+When investigating a login state, follow [HTTP cookie scope and session evidence]({{ '/wiki/http-cookie-scope-evidence/' | relative_url }}) to separate issuance, delivery and the application decision.
+
 ## 1. Follow one browser request
 
 Opening https://shop.example.test/catalog?lang=en produces a GET request with path /catalog and query lang=en. HTTP/1.1 conveys the target host in Host. HTTP/2 and HTTP/3 normally use :authority. TLS SNI helps select the server name for a connection. Look for SNI and HTTP authority at their respective layers.

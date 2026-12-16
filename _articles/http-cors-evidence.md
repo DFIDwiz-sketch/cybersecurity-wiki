@@ -12,6 +12,8 @@ translation_url: /ko/wiki/http-cors-evidence/
 
 A portal says a request failed with a CORS error, but an API log shows HTTP 200. Both records can describe the same incident. The browser controls what scripts can read. The server separately decides what requests to accept and what actions to perform.
 
+For sign-in across origins, use [HTTP cookie scope and session evidence]({{ '/wiki/http-cookie-scope-evidence/' | relative_url }}) to verify when the client includes a cookie.
+
 ## 1. Start with the two origins
 
 An **origin** is the scheme, host and port of a URL. `https://portal.example` and `https://api.example` are different origins, as are two different ports on the same host. URL paths do not change the origin. The browser's **same-origin policy** restricts a script's access to data from a different origin. **Cross-Origin Resource Sharing (CORS)** lets a destination tell participating browsers which cross-origin responses they may expose to a script.

@@ -8,6 +8,8 @@ updated: "2026-11-18"
 translation_url: /wiki/http-evidence/
 ---
 
+로그인 상태를 조사할 때는 [HTTP 쿠키 범위와 세션 증거]({{ '/ko/wiki/http-cookie-scope-evidence/' | relative_url }})에서 발급, 전송과 앱 판정을 각각 확인하세요.
+
 ## 1. 브라우저 요청 한 건 따라가기
 
 브라우저에서 https://shop.example.test/catalog?lang=ko를 열면 HTTP 요청에는 메서드 GET, 대상 경로 /catalog, 쿼리 lang=ko가 들어갑니다. HTTP/1.1에서는 Host가 대상 호스트를 전달하고 HTTP/2·3에서는 보통 :authority가 그 역할을 합니다. TLS의 SNI는 연결에서 선택할 서버 이름을 알려 줍니다. SNI와 HTTP의 대상 정보는 서로 다른 위치에서 관측합니다.
