@@ -165,3 +165,7 @@ lab-04와 lab-06의 발급 주체를 각각 찾고, lab-07을 왜 연결하지 �
 역할의 권한 상한을 조사할 때는 [요청 당시 권한 경계 정책 버전]({{ '/ko/wiki/aws-iam-boundary-evidence/' | relative_url }})을 확인한 뒤 서비스 결과와 대조하세요.
 
 [AWS IAM Identity Center 로그인과 포털 조사]({{ '/ko/wiki/aws-identity-center-session-evidence/' | relative_url }})에서 대상 계정의 역할 세션에 앞서 남는 인증·포털 기록을 확인하세요.
+
+## 장기 서명 키의 실제 사용 추적하기
+
+[액세스 키의 마지막 사용 증거]({{ '/ko/wiki/aws-iam-access-key-last-used-evidence/' | relative_url }})에서 장기 키 인벤토리, 직접 API 호출과 발급된 임시 세션을 구분하는 방법을 확인합니다.

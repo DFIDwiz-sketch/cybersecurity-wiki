@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">장기 액세스 키에서 STS 세션 사용까지</title>
+  <desc id="desc">인벤토리와 요약. 계정, 키 ID, 보고서 생성 시각. 직접 호출. CloudTrail의 요청 키 ID와 처리 결과. STS 발급. 요청에 서명한 키와 발급된 키 연결. 세션에서 호출. 발급된 키, 시각, 로그 범위 확인</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">인벤토리와 요약</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">계정, 키 ID, 보고서 생성 시각</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">직접 호출</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">CloudTrail의 요청 키 ID와 처리 결과</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">STS 발급</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">요청에 서명한 키와 발급된 키 연결</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">세션에서 호출</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">발급된 키, 시각, 로그 범위 확인</text>
+  </g>
+</svg>

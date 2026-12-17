@@ -133,3 +133,7 @@ assert len(cases) == 8
 [AWS STS 세션 태그와 속성 기반 접근 제어]({{ '/ko/wiki/aws-sts-session-tags-evidence/' | relative_url }})에서 속성의 출처, 태그가 포함된 세션 발급, 리소스 접근을 추적합니다.
 
 [IAM Identity Center CloudTrail 조사]({{ '/ko/wiki/aws-identity-center-session-evidence/' | relative_url }})에서 디렉터리 사용자와 포털·역할 세션의 식별 범위를 구분해 보세요.
+
+## 호출자 키와 발급된 임시 키 연결하기
+
+[액세스 키의 마지막 사용 증거]({{ '/ko/wiki/aws-iam-access-key-last-used-evidence/' | relative_url }})에서 원래 서명에 사용한 키를 발급 기록과 대조하고 세션의 후속 요청을 찾습니다.

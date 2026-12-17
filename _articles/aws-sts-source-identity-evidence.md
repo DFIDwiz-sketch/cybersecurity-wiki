@@ -133,3 +133,7 @@ Reviewed **2026-11-27**. Scope includes current AWS IAM, STS and CloudTrail docu
 [AWS STS session tags and ABAC evidence]({{ '/wiki/aws-sts-session-tags-evidence/' | relative_url }}) explains how to trace the attribute source, tagged issuance and resource access.
 
 [Investigate IAM Identity Center CloudTrail evidence]({{ '/wiki/aws-identity-center-session-evidence/' | relative_url }}) to distinguish a directory user from a portal or role session.
+
+## Connect the caller key to the issued key
+
+Use [access key last-use evidence]({{ '/wiki/aws-iam-access-key-last-used-evidence/' | relative_url }}) to check the original signing ID against the issuance event and find calls made by the resulting session.

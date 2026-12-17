@@ -165,3 +165,7 @@ Follow the credential chain and assess the label in [AWS STS SourceIdentity evid
 To reconstruct a role’s permissions ceiling, [trace the boundary policy version in force]({{ '/wiki/aws-iam-boundary-evidence/' | relative_url }}) before attributing a service result.
 
 [Follow IAM Identity Center sign-in and portal evidence]({{ '/wiki/aws-identity-center-session-evidence/' | relative_url }}) before correlating target-account actions by role session.
+
+## Trace use of the long-term signing key
+
+Use [access key last-use evidence]({{ '/wiki/aws-iam-access-key-last-used-evidence/' | relative_url }}) to distinguish a long-term credential inventory, direct API calls and the later temporary session.
