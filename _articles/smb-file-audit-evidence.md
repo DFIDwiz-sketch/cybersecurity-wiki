@@ -96,3 +96,5 @@ Reviewed 21 November 2026. Microsoft's individual event schemas are Windows 10-e
 Compare what the capture can show with what you need from endpoint records in [SMB 3 encryption evidence]({{ '/wiki/smb3-encryption-evidence/' | relative_url }}).
 
 [Investigate NTFS file permission changes with Security event 4670]({{ '/wiki/windows-file-permission-change-evidence/' | relative_url }})
+
+[Windows DFS Referrals · Find the File Server That Handled the Request]({{ '/wiki/windows-dfs-referral-evidence/' | relative_url }}) shows how to trace a logical share path to the SMB target and file-server audit records.

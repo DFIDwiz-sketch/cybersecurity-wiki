@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382" role="img" aria-labelledby="title desc">
+  <title id="title">DFS 경로에서 파일 서버 증거까지</title>
+  <desc id="desc">논리적 DFS 경로. 클라이언트가 네임스페이스 폴더를 엽니다. 리퍼럴 또는 캐시 조회. 순서가 있는 후보 목록을 확인합니다. SMB 연결. 연결 가능한 대상 공유를 사용합니다. 파일 서버 감사. 대상 서버·계정·파일 경로를 대조합니다</desc>
+  <rect width="360" height="382" rx="18" fill="#142236"/>
+  <path d="M180 78v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8" fill="none" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="15" y="14" width="330" height="64" rx="9" fill="#25435a" stroke="#698ba8"/>
+  <text x="180" y="40" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">논리적 DFS 경로</text>
+  <text x="180" y="61" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">클라이언트가 네임스페이스 폴더를 엽니다</text>
+  <rect x="15" y="105" width="330" height="64" rx="9" fill="#25435a" stroke="#698ba8"/>
+  <text x="180" y="131" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">리퍼럴 또는 캐시 조회</text>
+  <text x="180" y="152" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">순서가 있는 후보 목록을 확인합니다</text>
+  <rect x="15" y="196" width="330" height="64" rx="9" fill="#25435a" stroke="#698ba8"/>
+  <text x="180" y="222" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">SMB 연결</text>
+  <text x="180" y="243" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">연결 가능한 대상 공유를 사용합니다</text>
+  <rect x="15" y="287" width="330" height="64" rx="9" fill="#25435a" stroke="#698ba8"/>
+  <text x="180" y="313" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">파일 서버 감사</text>
+  <text x="180" y="334" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">대상 서버·계정·파일 경로를 대조합니다</text>
+</svg>

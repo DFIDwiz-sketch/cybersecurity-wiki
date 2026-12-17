@@ -272,3 +272,5 @@ Microsoft's Windows 11 24H2 and Windows Server 2025 have improved SMB signing de
 Compare what the capture can show with what you need from endpoint records in [SMB 3 encryption evidence]({{ '/wiki/smb3-encryption-evidence/' | relative_url }}).
 
 [Compare Windows SMB signing policy with active connection evidence]({{ '/wiki/windows-smb-signing-evidence/' | relative_url }}).
+
+[Windows DFS Referrals · Find the File Server That Handled the Request]({{ '/wiki/windows-dfs-referral-evidence/' | relative_url }}) shows how to trace a logical share path to the SMB target and file-server audit records.

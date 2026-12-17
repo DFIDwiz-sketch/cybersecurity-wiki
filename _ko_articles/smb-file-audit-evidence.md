@@ -96,3 +96,5 @@ SMB는 이름이 붙은 **공유**를 네트워크에 제공합니다. 클라이
 [SMB 3 암호화 증거]({{ '/ko/wiki/smb3-encryption-evidence/' | relative_url }})에서 네트워크 캡처에 보이는 정보와 호스트에서 더 확인할 정보를 비교하세요.
 
 [보안 이벤트 4670으로 NTFS 파일 권한 변경 조사하기]({{ '/ko/wiki/windows-file-permission-change-evidence/' | relative_url }})
+
+[Windows DFS 리퍼럴 · 실제 파일 서버 찾기]({{ '/ko/wiki/windows-dfs-referral-evidence/' | relative_url }})에서 논리적 공유 경로를 실제 SMB 대상과 파일 서버 감사 기록에 연결하는 방법을 살펴보세요.

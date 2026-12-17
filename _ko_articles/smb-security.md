@@ -290,3 +290,5 @@ Windows 11 24H2 및 Windows Server 2025에는 Signing 관련 기본 보안 강�
 [SMB 3 암호화 증거]({{ '/ko/wiki/smb3-encryption-evidence/' | relative_url }})에서 네트워크 캡처에 보이는 정보와 호스트에서 더 확인할 정보를 비교하세요.
 
 [Windows SMB 서명 정책과 실제 연결 상태 대조하기]({{ '/ko/wiki/windows-smb-signing-evidence/' | relative_url }}).
+
+[Windows DFS 리퍼럴 · 실제 파일 서버 찾기]({{ '/ko/wiki/windows-dfs-referral-evidence/' | relative_url }})에서 논리적 공유 경로를 실제 SMB 대상과 파일 서버 감사 기록에 연결하는 방법을 살펴보세요.
