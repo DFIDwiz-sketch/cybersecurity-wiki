@@ -61,7 +61,7 @@ journalctl --namespace=+reports -b -u report-worker.service --no-pager
 
 ## 5. 오프라인 실습 · 가상 저널 사례 12건
 
-[Python 실습 파일 다운로드]({{ '/assets/labs/linux-journal-namespace-evidence.py' | relative_url }}). 선택 사항인 정적 검사에는 [유닛 예제 파일]({{ '/assets/labs/linux-journal-namespace-evidence.service.txt' | relative_url }})도 필요합니다. 승인된 장비에서 다운로드한 디렉터리로 이동해 실행하세요. Python 3.10 이상이 필요하고, 정적 검사는 호스트의 `systemd-analyze`와 `/usr/bin/true`를 사용합니다.
+[Python 실습 파일 다운로드]({{ '/assets/labs/linux-journal-namespace-evidence.py' | relative_url }}). 선택 사항인 정적 검사에는 <a href="{{ '/assets/labs/linux-journal-namespace-evidence.service.txt' | relative_url }}" download="linux-journal-namespace-evidence.service.txt">유닛 예제 파일</a>도 필요합니다. 승인된 장비에서 다운로드한 디렉터리로 이동해 실행하세요. Python 3.10 이상이 필요하고, 정적 검사는 호스트의 `systemd-analyze`와 `/usr/bin/true`를 사용합니다.
 
 ~~~bash
 python3 linux-journal-namespace-evidence.py

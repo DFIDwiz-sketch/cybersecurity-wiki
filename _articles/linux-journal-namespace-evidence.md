@@ -61,7 +61,7 @@ journalctl --namespace=+reports -b -u report-worker.service --no-pager
 
 ## 5. Offline exercise · 12 synthetic journal cases
 
-[Download the Python lab]({{ '/assets/labs/linux-journal-namespace-evidence.py' | relative_url }}). For the optional static validation, also [download the example unit]({{ '/assets/labs/linux-journal-namespace-evidence.service.txt' | relative_url }}). Run the commands from the download directory on a system you control. The exercise uses Python 3.10 or later. The static check needs `systemd-analyze` and `/usr/bin/true` on the host.
+[Download the Python lab]({{ '/assets/labs/linux-journal-namespace-evidence.py' | relative_url }}). For the optional static validation, also <a href="{{ '/assets/labs/linux-journal-namespace-evidence.service.txt' | relative_url }}" download="linux-journal-namespace-evidence.service.txt">download the example unit</a>. Run the commands from the download directory on a system you control. The exercise uses Python 3.10 or later. The static check needs `systemd-analyze` and `/usr/bin/true` on the host.
 
 ~~~bash
 python3 linux-journal-namespace-evidence.py
