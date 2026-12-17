@@ -107,3 +107,5 @@ tls_report: failures=3 detail_sum=4
 ## TLS-RPT 집계 보고서 여러 건 대조하기
 
 [SMTP TLS-RPT 집계 읽기]({{ '/ko/wiki/smtp-tlsrpt-aggregate-evidence/' | relative_url }})에서 중복을 확인하고 범위를 정해 실패율을 계산하며 세션 집계와 메시지 배달 결과를 구분하세요.
+
+[SMTP REQUIRETLS · 메일 릴레이마다 TLS 요구 확인하기]({{ '/ko/wiki/smtp-requiretls-evidence/' | relative_url }})에서 발신자가 요청한 TLS 요구가 릴레이마다 이어지는지 확인하는 방법을 살펴보세요.

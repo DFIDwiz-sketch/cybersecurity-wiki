@@ -114,3 +114,5 @@ translation_url: /wiki/smtp-delivery-evidence/
 [MX 조회와 Null MX로 SMTP 경로 조사하기]({{ '/ko/wiki/smtp-mx-routing-evidence/' | relative_url }}).
 
 [SMTP PIPELINING과 응답 순서]({{ '/ko/wiki/smtp-pipelining-reply-evidence/' | relative_url }})에서 한 번에 보낸 명령을 논리적 응답과 차례대로 맞추고 수신자 단계와 최종 수락을 대조합니다.
+
+[SMTP REQUIRETLS · 메일 릴레이마다 TLS 요구 확인하기]({{ '/ko/wiki/smtp-requiretls-evidence/' | relative_url }})에서 발신자가 요청한 TLS 요구가 릴레이마다 이어지는지 확인하는 방법을 살펴보세요.

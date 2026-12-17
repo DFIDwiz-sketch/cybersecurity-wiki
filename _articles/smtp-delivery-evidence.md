@@ -114,3 +114,5 @@ Use [MTA-STS and TLS-RPT evidence]({{ '/wiki/smtp-mta-sts-evidence/' | relative_
 [Investigate SMTP routing with MX and Null MX evidence]({{ '/wiki/smtp-mx-routing-evidence/' | relative_url }}).
 
 [SMTP PIPELINING and ordered replies]({{ '/wiki/smtp-pipelining-reply-evidence/' | relative_url }}) shows how to align grouped commands to logical replies and separate recipient decisions from final acceptance.
+
+[SMTP REQUIRETLS · Verify Protection Across Mail Relays]({{ '/wiki/smtp-requiretls-evidence/' | relative_url }}) explains how to verify a sender-requested TLS requirement at each mail handoff.

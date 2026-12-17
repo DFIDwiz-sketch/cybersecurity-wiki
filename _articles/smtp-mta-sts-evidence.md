@@ -107,3 +107,5 @@ Compare the sending resolver’s DNSSEC result with the MX certificate associati
 ## Read a stream of TLS-RPT aggregates
 
 [Investigate aggregate session evidence]({{ '/wiki/smtp-tlsrpt-aggregate-evidence/' | relative_url }}) to deduplicate reports, calculate a scoped failure share and distinguish session counts from message outcomes.
+
+[SMTP REQUIRETLS · Verify Protection Across Mail Relays]({{ '/wiki/smtp-requiretls-evidence/' | relative_url }}) explains how to verify a sender-requested TLS requirement at each mail handoff.
