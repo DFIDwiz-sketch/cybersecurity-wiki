@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Suricata 파일 관측과 추출본 확인</title>
+  <desc id="desc">트랜잭션 관측. 센서·실행 구간, 플로 ID, 트랜잭션 ID. fileinfo 읽기. 관측 크기, 상태, 누락과 저장 표시. 확보한 바이트 대조. 추출본을 확보하고 SHA-256 재계산. 단말·서버에서 결과 확인. 호스트나 앱에서 남긴 별도 증거 확인</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">트랜잭션 관측</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">센서·실행 구간, 플로 ID, 트랜잭션 ID</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">fileinfo 읽기</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">관측 크기, 상태, 누락과 저장 표시</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">확보한 바이트 대조</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">추출본을 확보하고 SHA-256 재계산</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">단말·서버에서 결과 확인</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">호스트나 앱에서 남긴 별도 증거 확인</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Follow Suricata file evidence across observation and storage</title>
+  <desc id="desc">Observe the transaction. Sensor and run, flow ID and transaction ID. Read fileinfo. Tracked size, state, gaps and storage flags. Check the retained bytes. Locate the extract and recompute SHA-256. Confirm endpoint activity. Server or host evidence establishes the outcome</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">Observe the transaction</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">Sensor and run, flow ID and transaction ID</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">Read fileinfo</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">Tracked size, state, gaps and storage flags</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">Check the retained bytes</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">Locate the extract and recompute SHA-256</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">Confirm endpoint activity</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">Server or host evidence establishes the outcome</text>
+  </g>
+</svg>

@@ -94,3 +94,5 @@ Reviewed 2026-11-22. The field examples and deployment behavior below refer to O
 ## Find missing evidence on a Suricata sensor
 
 [Suricata sensor health]({{ '/wiki/suricata-sensor-health-evidence/' | relative_url }}) traces capture drops, TCP reassembly gaps, and missing events between local EVE and the collector.
+
+[Suricata Fileinfo · From File Observation to Verified Bytes]({{ '/wiki/suricata-fileinfo-evidence/' | relative_url }}) covers how to distinguish EVE file observation, reported storage, and a verified copy.

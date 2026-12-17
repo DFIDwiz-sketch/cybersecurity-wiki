@@ -94,3 +94,5 @@ python3 suricata-eve-review.py
 ## Suricata 센서에서 빠진 증거 찾기
 
 [Suricata 센서 관측]({{ '/ko/wiki/suricata-sensor-health-evidence/' | relative_url }})에서는 캡처 드롭, TCP 재조립 공백, 로컬 EVE와 수집기 사이의 전달 장애를 구분합니다.
+
+[Suricata Fileinfo · 파일 관측부터 추출본 검증까지]({{ '/ko/wiki/suricata-fileinfo-evidence/' | relative_url }})에서 EVE 파일 관측, 저장 기록, 확보한 바이트의 해시 일치를 구분하는 방법을 살펴보세요.

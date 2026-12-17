@@ -75,3 +75,5 @@ Reviewed **2026-12-08**. The field references are for Zeek 8.2.1. The walkthroug
 - [Book of Zeek 8.2.1 · Files::Info](https://docs.zeek.org/en/v8.2.1/scripts/base/frameworks/files/main.zeek.html#type-Files::Info)
 - [Book of Zeek 8.0.5 · files.log walkthrough](https://docs.zeek.org/en/v8.0.5/logs/files.html)
 - [RFC 9110 · 206 Partial Content](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.7)
+
+[Suricata Fileinfo · From File Observation to Verified Bytes]({{ '/wiki/suricata-fileinfo-evidence/' | relative_url }}) covers how to distinguish EVE file observation, reported storage, and a verified copy.

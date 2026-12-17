@@ -75,3 +75,5 @@ python3 review-zeek-files.py fixture.json
 - [Book of Zeek 8.2.1 · Files::Info](https://docs.zeek.org/en/v8.2.1/scripts/base/frameworks/files/main.zeek.html#type-Files::Info)
 - [Book of Zeek 8.0.5 · files.log 예시](https://docs.zeek.org/en/v8.0.5/logs/files.html)
 - [RFC 9110 · 206 부분 응답](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.7)
+
+[Suricata Fileinfo · 파일 관측부터 추출본 검증까지]({{ '/ko/wiki/suricata-fileinfo-evidence/' | relative_url }})에서 EVE 파일 관측, 저장 기록, 확보한 바이트의 해시 일치를 구분하는 방법을 살펴보세요.
