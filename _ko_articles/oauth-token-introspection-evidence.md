@@ -97,3 +97,5 @@ python3 review-introspection.py introspection-cases.json
 - [RFC 9700, 4.10절](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10) · 2025년 1월, 대상 API 제한과 발신자 바인딩에 관한 OAuth 보안 모범 사례.
 
 [OAuth 토큰 교환과 현재 대리자]({{ '/ko/wiki/oauth-token-exchange-actor-evidence/' | relative_url }})에서 발급된 자격 증명의 주체, 위임 이력, API 인가 결정을 구분합니다.
+
+[OAuth DPoP 증거 · 키에 묶인 토큰부터 API 처리 결과까지]({{ '/ko/wiki/oauth-dpop-evidence/' | relative_url }})에서 API 요청의 증명 키, 토큰 해시와 앱의 실제 처리 결과를 어떻게 확인하는지 이어서 살펴볼 수 있습니다.

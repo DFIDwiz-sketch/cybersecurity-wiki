@@ -97,3 +97,5 @@ Reviewed 2026-12-04. Exact wire semantics come from the protocol specifications.
 - [RFC 9700, section 4.10](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10) · January 2025, current OAuth security BCP on audience restriction and sender constraint.
 
 [OAuth token exchange and current actor]({{ '/wiki/oauth-token-exchange-actor-evidence/' | relative_url }}) distinguishes the issued credential's subject, the delegation history, and the API's decision.
+
+[OAuth DPoP Evidence · From Bound Token to API Outcome]({{ '/wiki/oauth-dpop-evidence/' | relative_url }}) shows how to check the request proof key, token hash, and actual application outcome.

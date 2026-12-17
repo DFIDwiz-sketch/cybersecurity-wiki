@@ -80,3 +80,5 @@ Reviewed on 2026-12-08. The introspection and mTLS profiles were published in 20
 - [RFC 7662 · OAuth 2.0 Token Introspection](https://www.rfc-editor.org/rfc/rfc7662.html)
 - [RFC 9700 · Access token replay prevention](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10)
 - [OpenSSL 3.5 · x509 and DER output](https://docs.openssl.org/3.5/man1/openssl-x509/)
+
+[OAuth DPoP Evidence · From Bound Token to API Outcome]({{ '/wiki/oauth-dpop-evidence/' | relative_url }}) shows how to check the request proof key, token hash, and actual application outcome.

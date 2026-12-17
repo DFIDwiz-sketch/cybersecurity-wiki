@@ -80,3 +80,5 @@ python3 oauth-mtls-binding-lab.py
 - [RFC 7662 · OAuth 2.0 토큰 인트로스펙션](https://www.rfc-editor.org/rfc/rfc7662.html)
 - [RFC 9700 · 액세스 토큰 재사용 방지 권고](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.10)
 - [OpenSSL 3.5 · x509와 DER 출력](https://docs.openssl.org/3.5/man1/openssl-x509/)
+
+[OAuth DPoP 증거 · 키에 묶인 토큰부터 API 처리 결과까지]({{ '/ko/wiki/oauth-dpop-evidence/' | relative_url }})에서 API 요청의 증명 키, 토큰 해시와 앱의 실제 처리 결과를 어떻게 확인하는지 이어서 살펴볼 수 있습니다.
