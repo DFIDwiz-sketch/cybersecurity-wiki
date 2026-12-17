@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Linux IMA 측정에서 독립 검증까지</title>
+  <desc id="desc">커널 정책. 어떤 객체에 어떤 동작을 적용할지 결정. 측정 목록. 템플릿 데이터와 템플릿 다이제스트 기록. TPM과 Quote. 지정 PCR 갱신 및 증명 데이터에 서명. 독립 검증기. 최신성, 재계산 결과, 릴리스 기준 확인</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">커널 정책</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">어떤 객체에 어떤 동작을 적용할지 결정</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">측정 목록</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">템플릿 데이터와 템플릿 다이제스트 기록</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">TPM과 Quote</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">지정 PCR 갱신 및 증명 데이터에 서명</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">독립 검증기</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">최신성, 재계산 결과, 릴리스 기준 확인</text>
+  </g>
+</svg>

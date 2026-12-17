@@ -102,3 +102,7 @@ python3 check-verity-digest.py
 - Debian Bookworm 매뉴얼과 업스트림 fsverity-utils. 측정·계산 명령과 2021년 6월 개정으로 고정한 다이제스트 테스트 벡터. [fsverity(1)](https://manpages.debian.org/bookworm/fsverity/fsverity.1.en.html) · [업스트림 도구](https://github.com/ebiggers/fsverity-utils) · [libfsverity 테스트 벡터](https://github.com/ebiggers/fsverity-utils/blob/3b7ac7d54a75cc17a4272cf3b3346561f00af68d/programs/test_compute_digest.c)
 
 [Linux 파일 씰과 memfd]({{ '/ko/wiki/linux-file-seals-evidence/' | relative_url }})에서 열린 익명 객체의 내용과 크기가 언제부터 바뀌지 않는지 확인합니다.
+
+## 파일 읽기 무결성과 런타임 측정 비교하기
+
+[Linux IMA 측정 증거]({{ '/ko/wiki/linux-ima-measurement-evidence/' | relative_url }})에서 런타임 정책의 객체 측정과 검증기의 순서 확인을 살펴봅니다.

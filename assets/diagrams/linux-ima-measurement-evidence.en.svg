@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">From Linux IMA measurement to independent verification</title>
+  <desc id="desc">Kernel policy. Select hooks and actions for covered objects. Measurement list. Record template data and its digest. TPM and quote. Extend selected PCRs and sign attestation data. Independent verifier. Check freshness, replay and release policy</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">Kernel policy</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">Select hooks and actions for covered objects</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">Measurement list</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">Log template data and their template digest</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">TPM and quote</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">Extend selected PCRs and sign attestation data</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">Independent verifier</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">Check freshness, replay and release policy</text>
+  </g>
+</svg>

@@ -79,3 +79,7 @@ Reviewed November 23, 2026. The lab uses Linux procfs and GNU Binutils 2.44. Loa
 - Mapping, process image and inspection limits. [Linux man-pages proc_pid_maps](https://man7.org/linux/man-pages/man5/proc_pid_maps.5.html) · [proc_pid_exe](https://man7.org/linux/man-pages/man5/proc_pid_exe.5.html) · [ldd](https://man7.org/linux/man-pages/man1/ldd.1.html)
 
 [Previous · Linux process evidence]({{ '/wiki/linux-process-evidence/' | relative_url }}) · [Related · Linux socket scope]({{ '/wiki/linux-socket-scope-evidence/' | relative_url }})
+
+## Correlate runtime observations with kernel measurements
+
+Use [Linux IMA measurement evidence]({{ '/wiki/linux-ima-measurement-evidence/' | relative_url }}) to compare policy-selected object measurements with separate process execution evidence.

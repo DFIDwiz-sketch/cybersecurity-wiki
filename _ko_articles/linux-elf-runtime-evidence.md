@@ -79,3 +79,7 @@ PASS: plugin is mapped after the explicit runtime load
 - 매핑, 프로세스 이미지, 검사 제한. [Linux 매뉴얼 proc_pid_maps](https://man7.org/linux/man-pages/man5/proc_pid_maps.5.html) · [proc_pid_exe](https://man7.org/linux/man-pages/man5/proc_pid_exe.5.html) · [ldd](https://man7.org/linux/man-pages/man1/ldd.1.html)
 
 [이전 · Linux 프로세스 증거]({{ '/ko/wiki/linux-process-evidence/' | relative_url }}) · [관련 · Linux 소켓 관측 범위]({{ '/ko/wiki/linux-socket-scope-evidence/' | relative_url }})
+
+## 커널 측정과 프로세스 실행 증거 연결하기
+
+[Linux IMA 측정 증거]({{ '/ko/wiki/linux-ima-measurement-evidence/' | relative_url }})에서 정책에 따라 남은 파일 측정값과 별도의 프로세스 실행 증거를 대조합니다.
