@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382" role="img" aria-labelledby="title desc">
+  <title id="title">저널 네임스페이스에서 중앙 수집까지</title>
+  <desc id="desc">유닛 설정 확인. 해당 실행에 적용된 LogNamespace 확인. 해당 저널 인스턴스. 기본·이름 있는 스트림은 별도 저장. 로컬 저널 조회. 네임스페이스·부팅·유닛 범위 지정. 중앙 로그 대조. 출처 필드와 저널 커서를 확인</desc>
+  <rect width="360" height="382" rx="18" fill="#132238"/>
+  <path d="M180 78v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8" fill="none" stroke="#a5f3fc" stroke-width="2"/>
+  <rect x="15" y="14" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="40" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">유닛 설정 확인</text>
+  <text x="180" y="61" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">해당 실행에 적용된 LogNamespace 확인</text>
+  <rect x="15" y="105" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="131" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">해당 저널 인스턴스</text>
+  <text x="180" y="152" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">기본·이름 있는 스트림은 별도 저장</text>
+  <rect x="15" y="196" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="222" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">로컬 저널 조회</text>
+  <text x="180" y="243" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">네임스페이스·부팅·유닛 범위 지정</text>
+  <rect x="15" y="287" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="313" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">중앙 로그 대조</text>
+  <text x="180" y="334" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">출처 필드와 저널 커서를 확인</text>
+</svg>

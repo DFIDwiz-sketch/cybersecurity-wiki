@@ -1,0 +1,9 @@
+[Unit]
+Description=Offline parser check for journal namespace evidence
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/true
+StandardOutput=journal
+StandardError=journal
+LogNamespace=reports

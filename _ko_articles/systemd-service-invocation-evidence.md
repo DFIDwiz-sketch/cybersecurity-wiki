@@ -146,3 +146,5 @@ assert len(cases) == 9, f"Expected nine cases, got {len(cases)}"
 워치독 결과나 반복 재시작이 보이면 [systemd 서비스 워치독 조사]({{ '/ko/wiki/systemd-service-watchdog-evidence/' | relative_url }})에서 실패 결과, 새 실행, 실제 회복을 구분해 보세요.
 
 [Linux 프로세스 종료 증거]({{ '/ko/wiki/linux-process-exit-evidence/' | relative_url }})에서 종료 코드와 시그널을 구분하고, Bash 파이프라인과 systemd가 보고한 결과를 대조해 보세요.
+
+[Linux 저널 네임스페이스 · 서비스가 기록한 스트림 찾기]({{ '/ko/wiki/linux-journal-namespace-evidence/' | relative_url }})에서 서비스 로그가 기록된 네임스페이스와 중앙 수집 경로를 대조하는 방법을 살펴보세요.

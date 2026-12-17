@@ -146,3 +146,5 @@ Reviewed **2026-11-27** using the upstream systemd **261** documentation. The di
 If the journal records a watchdog action or recurring restarts, use the [systemd service watchdog investigation]({{ '/wiki/systemd-service-watchdog-evidence/' | relative_url }}) to trace the failed invocation, replacement and actual recovery.
 
 Use [Linux process exit evidence]({{ '/wiki/linux-process-exit-evidence/' | relative_url }}) to distinguish exit codes and signals and compare the outcomes reported by Bash and systemd.
+
+[Linux Journal Namespaces · Find the Stream a Service Wrote To]({{ '/wiki/linux-journal-namespace-evidence/' | relative_url }}) explains how to identify the service's journal namespace and verify coverage at the collector.

@@ -124,3 +124,5 @@ For workload records measured in elapsed time, [compare Linux time namespaces]({
 ## Follow a termination to the surviving core dump evidence
 
 [Linux core dump evidence]({{ '/wiki/linux-coredump-retention-evidence/' | relative_url }}) traces process termination, handler metadata and the availability of the memory image.
+
+[Linux Journal Namespaces · Find the Stream a Service Wrote To]({{ '/wiki/linux-journal-namespace-evidence/' | relative_url }}) explains how to identify the service's journal namespace and verify coverage at the collector.
