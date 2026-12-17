@@ -102,3 +102,7 @@ Reviewed 2026-11-21. Provider dates describe specific rollouts. Match product se
 - [RFC 9846 § 4.5.1.1](https://www.rfc-editor.org/info/rfc9846/), July 2026, TLS 1.3 status extensions. It supersedes RFC 8446.
 - [Let's Encrypt OCSP retirement](https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life.html), August 2025, and [Mozilla's Firefox 142 CRLite rollout](https://blog.mozilla.org/en/firefox/crlite/).
 - OpenSSL 3.5 [ca](https://docs.openssl.org/3.5/man1/openssl-ca/), [crl](https://docs.openssl.org/3.5/man1/openssl-crl/) and [verify](https://docs.openssl.org/3.5/man1/openssl-verify/).
+
+## Match a complete list with a delta
+
+Continue with [delta CRL pairing]({{ '/wiki/x509-delta-crl-evidence/' | relative_url }}) to compare list scope and numbering and verify which status the client applied.

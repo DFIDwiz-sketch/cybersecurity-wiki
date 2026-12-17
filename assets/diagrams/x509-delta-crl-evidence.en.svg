@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Check a complete CRL and a delta before combining</title>
+  <desc id="desc">Read the complete CRL. Issuer, signing key, scope and CRL number. Read the delta CRL. Base number, delta number and validity. Check compatibility. Match scope and signer, then compare numbers. Evaluate certificate status. Apply changes and record the verifier decision</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">Read the complete CRL</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">Issuer, signing key, scope and CRL number</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">Read the delta CRL</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">Base number, delta number and validity</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">Check compatibility</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">Match scope and signer, then compare numbers</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">Evaluate certificate status</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">Apply changes and record the verifier decision</text>
+  </g>
+</svg>

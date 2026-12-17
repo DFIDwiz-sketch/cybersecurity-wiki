@@ -102,3 +102,7 @@ python3 certificate-revocation-lab.py
 - [RFC 9846 § 4.5.1.1](https://www.rfc-editor.org/info/rfc9846/), 2026년 7월. TLS 1.3 인증서 상태 확장. RFC 8446을 대체합니다.
 - 2025년 8월 [Let's Encrypt OCSP 종료](https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life.html)와 [Mozilla Firefox 142 CRLite 적용](https://blog.mozilla.org/en/firefox/crlite/).
 - OpenSSL 3.5 [ca](https://docs.openssl.org/3.5/man1/openssl-ca/), [crl](https://docs.openssl.org/3.5/man1/openssl-crl/), [verify](https://docs.openssl.org/3.5/man1/openssl-verify/).
+
+## 전체 목록과 델타 CRL 연결하기
+
+[델타 CRL 결합]({{ '/ko/wiki/x509-delta-crl-evidence/' | relative_url }})에서 목록 범위와 번호를 대조하고 클라이언트가 적용한 상태를 확인합니다.

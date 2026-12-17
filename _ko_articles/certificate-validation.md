@@ -211,3 +211,7 @@ openssl verify -no-CApath -no-CAstore -CAfile root.pem \
 ## 같은 최종 인증서의 대체 경로 비교하기
 
 [X.509 대체 인증 경로 조사]({{ '/ko/wiki/x509-alternate-chain-evidence/' | relative_url }})에서 교차 서명된 두 발급자 후보가 서로 다른 루트로 이어질 때를 비교합니다.
+
+## 해지 검사에 사용된 목록 확인하기
+
+[델타 CRL 결합]({{ '/ko/wiki/x509-delta-crl-evidence/' | relative_url }})에서 서명된 대조 목록으로 전체 목록만 사용한 결과와 델타를 적용한 결과를 비교합니다.

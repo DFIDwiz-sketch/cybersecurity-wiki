@@ -211,3 +211,7 @@ Compare the compression offer, the actual certificate message and the verificati
 ## Compare alternate paths for the same leaf
 
 [X.509 alternate chain evidence]({{ '/wiki/x509-alternate-chain-evidence/' | relative_url }}) follows two cross-signed issuer candidates to different trusted roots and compares client results.
+
+## Verify the list chosen during a revocation check
+
+See [delta CRL pairing]({{ '/wiki/x509-delta-crl-evidence/' | relative_url }}) for signed-list controls that separate base-only status from a decision that applies the delta.

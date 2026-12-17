@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">전체 CRL과 델타 CRL 결합 판단</title>
+  <desc id="desc">전체 CRL 읽기. 발급자, 서명 키, 범위와 CRL 번호. 델타 CRL 읽기. 기준 번호, 델타 번호와 유효 시각. 결합 가능 여부 확인. 범위·서명 키를 맞추고 번호를 비교. 인증서 상태 평가. 변경분을 반영하고 검증 결과를 기록</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">전체 CRL 읽기</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">발급자, 서명 키, 범위와 CRL 번호</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">델타 CRL 읽기</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">기준 번호, 델타 번호와 유효 시각</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">결합 가능 여부 확인</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">범위·서명 키를 맞추고 번호를 비교</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">인증서 상태 평가</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">변경분을 반영하고 검증 결과를 기록</text>
+  </g>
+</svg>
