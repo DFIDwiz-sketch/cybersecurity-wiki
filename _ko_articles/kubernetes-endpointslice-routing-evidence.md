@@ -100,3 +100,5 @@ python3 inspect_slices.py slice_cases.json
 - [Kubernetes v1.36 Service 프록시 · 동기화, Local 정책 및 종료 중인 엔드포인트](https://v1-36.docs.kubernetes.io/docs/reference/networking/virtual-ips/)
 
 [Kubernetes API watch 연속성]({{ '/ko/wiki/kubernetes-watch-continuity-evidence/' | relative_url }})에서 재연결 뒤 두 스냅샷 사이의 변경을 확인할 수 있는 조건을 살펴보세요.
+
+[Kubernetes Gateway API · HTTPRoute 상태와 실제 요청 확인하기]({{ '/ko/wiki/kubernetes-gateway-route-evidence/' | relative_url }})에서 HTTPRoute 연결과 백엔드 참조, 실제 요청 기록을 대조하는 방법을 살펴보세요.

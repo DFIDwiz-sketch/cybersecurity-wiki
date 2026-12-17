@@ -100,3 +100,5 @@ Reviewed **2026-11-27** against Kubernetes v1.36 documentation. Consult the vers
 - [Kubernetes v1.36 Service proxies · sync, Local policies and terminating endpoints](https://v1-36.docs.kubernetes.io/docs/reference/networking/virtual-ips/)
 
 Use [Kubernetes API watch continuity]({{ '/wiki/kubernetes-watch-continuity-evidence/' | relative_url }}) to determine whether changes between two snapshots can be observed after reconnecting.
+
+[Kubernetes Gateway API · Verify HTTPRoute Status and Traffic]({{ '/wiki/kubernetes-gateway-route-evidence/' | relative_url }}) shows how to trace an HTTPRoute's attachment, backend references, and observed requests.

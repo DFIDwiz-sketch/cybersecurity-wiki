@@ -135,3 +135,5 @@ Use [Kubernetes probe evidence]({{ '/wiki/kubernetes-probe-evidence/' | relative
 ## Trace the Service backend
 
 If a connection fails before a policy verdict is visible, use [EndpointSlice evidence]({{ '/wiki/kubernetes-endpointslice-routing-evidence/' | relative_url }}) to confirm the candidate backend port and node locality.
+
+[Kubernetes Gateway API · Verify HTTPRoute Status and Traffic]({{ '/wiki/kubernetes-gateway-route-evidence/' | relative_url }}) shows how to trace an HTTPRoute's attachment, backend references, and observed requests.

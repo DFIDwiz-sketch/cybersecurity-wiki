@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382" role="img" aria-labelledby="title desc">
+  <title id="title">HTTPRoute 연결에서 실제 요청까지</title>
+  <desc id="desc">HTTPRoute가 연결 요청. parentRefs와 리스너 이름 확인. 리스너가 연결 허용. allowedRoutes와 부모별 상태 확인. 백엔드 참조 검증. Service와 필요한 참조 승인 확인. 실제 요청 확인. 게이트웨이와 백엔드 요청 기록 대조</desc>
+  <rect width="360" height="382" rx="18" fill="#132238"/>
+  <path d="M180 78v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8m-6 73v26m-6-8 6 8 6-8" fill="none" stroke="#a5f3fc" stroke-width="2"/>
+  <rect x="15" y="14" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="40" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">HTTPRoute가 연결 요청</text>
+  <text x="180" y="61" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">parentRefs와 리스너 이름 확인</text>
+  <rect x="15" y="105" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="131" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">리스너가 연결 허용</text>
+  <text x="180" y="152" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">allowedRoutes와 부모별 상태 확인</text>
+  <rect x="15" y="196" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="222" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">백엔드 참조 검증</text>
+  <text x="180" y="243" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">Service와 필요한 참조 승인 확인</text>
+  <rect x="15" y="287" width="330" height="64" rx="9" fill="#213955" stroke="#6284ad"/>
+  <text x="180" y="313" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">실제 요청 확인</text>
+  <text x="180" y="334" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13">게이트웨이와 백엔드 요청 기록 대조</text>
+</svg>

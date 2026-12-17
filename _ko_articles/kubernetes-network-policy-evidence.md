@@ -135,3 +135,5 @@ kubectl -n shop get endpointslices -l kubernetes.io/service-name=orders -o yaml
 ## Service 백엔드 확인하기
 
 정책 판정이 보이기 전에 연결이 실패했다면 [EndpointSlice 증거]({{ '/ko/wiki/kubernetes-endpointslice-routing-evidence/' | relative_url }})에서 후보 포트와 노드별 선택 범위를 확인하세요.
+
+[Kubernetes Gateway API · HTTPRoute 상태와 실제 요청 확인하기]({{ '/ko/wiki/kubernetes-gateway-route-evidence/' | relative_url }})에서 HTTPRoute 연결과 백엔드 참조, 실제 요청 기록을 대조하는 방법을 살펴보세요.
