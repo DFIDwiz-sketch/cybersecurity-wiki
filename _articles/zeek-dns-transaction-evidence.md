@@ -93,3 +93,7 @@ Reviewed December 3, 2026.
 
 - Zeek, [dns.log](https://docs.zeek.org/en/current/reference/logs/dns.html), [DNS::Info fields](https://docs.zeek.org/en/current/scripts/base/protocols/dns/main.zeek.html) and [conn.log](https://docs.zeek.org/en/current/reference/logs/conn.html). Upstream 9.0 documentation at review. Confirm schema and policies on the installed sensor.
 - IETF, [RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html), March 2016, and [RFC 2308](https://www.rfc-editor.org/rfc/rfc2308.html), March 1998. TCP transport for DNS and negative response semantics.
+
+## Compare the network record with endpoint evidence
+
+Use [Sysmon Event 22]({{ '/wiki/sysmon-dns-query-evidence/' | relative_url }}) to attribute a lookup on Windows before correlating it with Zeek observations.

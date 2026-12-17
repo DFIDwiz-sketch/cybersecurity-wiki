@@ -344,3 +344,7 @@ Windows 선택적 기능을 도입한다면 [내장형 Sysmon 전환]({{ '/ko/wi
 ## 파일 생성 시각 변경 조사로 이어가기
 
 [Sysmon 이벤트 2로 파일 생성 시각 변경 조사하기]({{ '/ko/wiki/sysmon-file-creation-time-evidence/' | relative_url }})
+
+## 프로세스가 조회한 DNS 이름 확인하기
+
+[Sysmon 이벤트 22]({{ '/ko/wiki/sysmon-dns-query-evidence/' | relative_url }})를 원본 프로세스에 연결하고 리졸버·패킷·연결 기록을 별도로 대조합니다.

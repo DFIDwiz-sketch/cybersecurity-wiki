@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="418" viewBox="0 0 360 418" role="img" aria-labelledby="title desc">
+  <title id="title">Sysmon DNS 기록과 독립 증거 연결하기</title>
+  <desc id="desc">단말 이벤트 22. 프로세스 GUID, 질의 이름, 기록된 결과. 프로세스 증거 연결. 같은 원본 호스트와 ProcessGuid. 독립된 관측 기록 비교. 리졸버나 센서가 그 질의를 봤나요?. 응답을 사용했는지 확인. 연결과 앱 로그에서 별도 활동을 확인</desc>
+  <rect width="360" height="418" rx="18" fill="#101b2c"/>
+  <path d="M180 95v25m-6-7 6 7 6-7M180 195v25m-6-7 6 7 6-7M180 295v25m-6-7 6 7 6-7" fill="none" stroke="#90caf9" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="14" y="25" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="53" font-size="17" font-weight="700" fill="#eef6ff">단말 이벤트 22</text>
+    <text x="180" y="76" font-size="12" fill="#d4e5fb">프로세스 GUID, 질의 이름, 기록된 결과</text>
+    <rect x="14" y="125" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="153" font-size="17" font-weight="700" fill="#eef6ff">프로세스 증거 연결</text>
+    <text x="180" y="176" font-size="12" fill="#d4e5fb">같은 원본 호스트와 ProcessGuid</text>
+    <rect x="14" y="225" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="253" font-size="17" font-weight="700" fill="#eef6ff">독립된 관측 기록 비교</text>
+    <text x="180" y="276" font-size="12" fill="#d4e5fb">리졸버나 센서가 그 질의를 봤나요?</text>
+    <rect x="14" y="325" width="332" height="70" rx="10" fill="#1d3351" stroke="#4e7097"/>
+    <text x="180" y="353" font-size="17" font-weight="700" fill="#eef6ff">응답을 사용했는지 확인</text>
+    <text x="180" y="376" font-size="12" fill="#d4e5fb">연결과 앱 로그에서 별도 활동을 확인</text>
+  </g>
+</svg>

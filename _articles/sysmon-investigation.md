@@ -344,3 +344,7 @@ Use [Windows kernel driver evidence]({{ '/wiki/windows-driver-load-evidence/' | 
 ## Investigate recorded file creation-time changes
 
 [Sysmon Event 2 file creation-time evidence]({{ '/wiki/sysmon-file-creation-time-evidence/' | relative_url }})
+
+## Process DNS queries
+
+Link [Sysmon Event 22]({{ '/wiki/sysmon-dns-query-evidence/' | relative_url }}) to its source process, then compare the query with independent resolver, packet and connection evidence.

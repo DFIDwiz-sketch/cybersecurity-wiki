@@ -93,3 +93,7 @@ python3 review_zeek_dns.py --dns-json |
 
 - Zeek의 [dns.log](https://docs.zeek.org/en/current/reference/logs/dns.html), [DNS::Info 필드](https://docs.zeek.org/en/current/scripts/base/protocols/dns/main.zeek.html), [conn.log](https://docs.zeek.org/en/current/reference/logs/conn.html). 검토 시점의 업스트림 9.0 문서입니다. 설치된 센서의 스키마와 정책을 확인하세요.
 - IETF의 [RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html)(2016년 3월, DNS의 TCP 전송)과 [RFC 2308](https://www.rfc-editor.org/rfc/rfc2308.html)(1998년 3월, DNS 부정 응답 의미).
+
+## 네트워크 기록을 단말 증거와 비교하기
+
+[Sysmon 이벤트 22]({{ '/ko/wiki/sysmon-dns-query-evidence/' | relative_url }})로 Windows에서 이름을 조회한 프로세스를 확인한 뒤 Zeek의 관측과 비교합니다.
